@@ -63,7 +63,7 @@ nav_order: 2
 
 | **日期** | **章节** | **作业（第七章习题）** |
 | :--- | :--- | :--- |
-| 12月16日 | 点估计、最大似然估计 <br> [**课件**{: .label .label-blue }](../assets/docs/Chap7-Lecture_V2.pdf) [**HTML版**{: .label .label-blue }](../assets/lecture_note_HTML/Chap7.html) [**要点**{: .label .label-purple }](../assets/docs/Chap7-Note1.pdf)| **HW 6**{: .label .label-green } 2(2,3), 3, 10, 11 <br>**HW 5 due**{: .label .label-red } [**LaTeX模板**{: .label .label-template }](../assets/docs/assignment-5-template.tex) |
+| ~~12月16日~~<br>12月17日<br>第6-8节<br>西202 | 点估计、最大似然估计 <br> [**课件**{: .label .label-blue }](../assets/docs/Chap7-Lecture_V2.pdf) [**HTML版**{: .label .label-blue }](../assets/lecture_note_HTML/Chap7.html) [**要点**{: .label .label-purple }](../assets/docs/Chap7-Note1.pdf)| **HW 6**{: .label .label-green } 2(2,3), 3, 10, 11 <br>**HW 5 due**{: .label .label-red } [**LaTeX模板**{: .label .label-template }](../assets/docs/assignment-5-template.tex) |
 | 12月23日 | 估计量的评选标准 <br>  [**要点**{: .label .label-purple }](../assets/docs/Chap7-Note2.pdf) [**练习**{: .label .label-yellow }](../assets/docs/Chap7-Test.pdf)[**练习答案**{: .label .label-yellow }](../assets/docs/Chap7-Test-With-Answer.pdf)| **HW 6**{: .label .label-green } 2(2,3), 3, 10, 11  |
 
 ## 复习与总结
