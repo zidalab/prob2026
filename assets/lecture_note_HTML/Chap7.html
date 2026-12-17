@@ -89,17 +89,45 @@ body { background:#fff; }
 .reveal .position-content > :last-child { margin-bottom:0; }
 
 /* Migrated chapters: readable lecture layout. Reveal alone scales the 16:9 viewport. */
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .slide-content { font-size:28px; line-height:1.45; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) p { line-height:1.45; margin:0 0 12px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) li { line-height:1.45; margin:0 0 12px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) h3 { font-size:30px; margin:0 0 16px; color:var(--teal); }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .katex { font-size:1em; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .katex-display { margin:14px 0; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .katex-display > .katex { white-space:normal; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .columns { gap:40px; align-items:start; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .column { padding:0; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) img { display:block; margin:12px auto; max-height:320px; object-fit:contain; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .slide-content { font-size:28px; line-height:1.45; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) p { line-height:1.45; margin:0 0 12px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) li { line-height:1.45; margin:0 0 12px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) h3 { font-size:30px; margin:0 0 16px; color:var(--teal); }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex { font-size:1em; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex-display { margin:14px 0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .katex-display > .katex { white-space:normal; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .columns { gap:40px; align-items:start; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .column { padding:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) img { display:block; margin:12px auto; max-height:320px; object-fit:contain; }
 .reveal .course-plot { display:block; width:100%; max-height:400px; margin:8px auto; }
+/* Compact offline explorer; all styles stay inside the CDF widget. */
+.reveal .cdf-region { font-size:16px; line-height:1.35; border:1px solid #c8deda; border-radius:5px; padding:12px 12px 8px; background:#fff; }
+.reveal .cdf-region-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; color:var(--teal); font-weight:600; margin-bottom:4px; }
+.reveal .cdf-region button { font:inherit; font-size:13px; line-height:1.4; color:var(--ink); border:1px solid #c8deda; background:#fff; border-radius:3px; padding:4px 6px; cursor:pointer; white-space:nowrap; }
+.reveal .cdf-region button:hover { background:var(--pale); border-color:var(--teal); }
+.reveal .cdf-region button:focus-visible,.reveal .cdf-region-chart:focus-visible { outline:2px solid var(--teal); outline-offset:2px; }
+.reveal .cdf-region-presets button[aria-pressed="true"] { background:var(--teal); border-color:var(--teal); color:#fff; }
+.reveal .cdf-region-chart { display:block; width:100%; height:auto; max-height:none; touch-action:none; cursor:crosshair; }
+.reveal .cdf-region-chart text { font-family:LectureSans,Georgia,serif; font-size:18px; fill:var(--ink); }
+.reveal .cdf-region-areas [data-region] { stroke:transparent; stroke-width:2.5; }
+.reveal .cdf-region-areas [data-region="outside"] { fill:#f1f4f5; }
+.reveal .cdf-region-areas [data-region="center"] { fill:#edf2f1; }
+.reveal .cdf-region-areas [data-region="upper"],.reveal .cdf-region-areas [data-region="right"] { fill:#dfefec; }
+.reveal .cdf-region-areas [data-region="both"] { fill:#bbdbd4; }
+.reveal .cdf-region-areas [data-region].is-active { stroke:var(--teal); fill:#c8e6df; }
+.reveal .cdf-region-boundaries { fill:none; stroke:#8eb8b1; stroke-width:1.3; stroke-dasharray:4 4; }
+.reveal .cdf-region-axes { fill:none; stroke:var(--muted); stroke-width:1.5; }
+.reveal .cdf-region-ticks path { stroke:var(--muted); stroke-width:1.2; }
+.reveal .cdf-region-label { text-anchor:middle; font-size:18px; }
+.reveal .cdf-region-probability { fill:#b45632; stroke:white; stroke-width:1.5; }
+.reveal .cdf-region-probe path { fill:none; stroke:#b45632; stroke-width:1.5; stroke-dasharray:4 3; }
+.reveal .cdf-region-probe circle { fill:#fff; stroke:#b45632; stroke-width:2.5; }
+.reveal .cdf-region-readout { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 10px; background:var(--pale); border-left:3px solid var(--teal); font-variant-numeric:tabular-nums; margin:3px 0 8px; }
+.reveal .cdf-region-readout strong { color:var(--teal); font-size:19px; }
+.reveal .cdf-region-presets { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:5px 0; font-size:13px; }
+.reveal .cdf-region-presets > span:first-child { margin-right:3px; color:var(--muted); }
+.reveal .cdf-region-point-key { color:#a44f30; font-size:12px; margin-left:auto; }
+.reveal .cdf-region-help { margin-top:7px; color:var(--muted); font-size:12px; }
 .reveal .plot-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px 24px; }
 .reveal .plot-grid .course-plot { max-height:210px; }
 .reveal .plot-grid.three { grid-template-columns:1fr; gap:8px; }
@@ -107,19 +135,19 @@ body { background:#fff; }
 .reveal .plot-grid .course-plot text { font-size:32px; }
 
 /* Migrated chapters: emphasis and explicit teaching steps; Chapter 3 retains its theme. */
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) strong { font-weight:700; color:var(--teal); }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .component { border-radius:4px; margin:12px 0; padding:12px 20px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .component-example { border:1px solid #cddfdc; border-left:4px solid var(--teal); background:#f0f7f6; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .component-label { font-size:21px; font-weight:700; margin-bottom:8px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .fragment { margin-bottom:0; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .component > .fragment:last-child > :last-child { margin-bottom:0; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .column > .component:first-child { margin-top:0; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"]) .component strong { color:inherit; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"])[data-type="section"] .card { max-width:850px; padding:12px 20px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) strong { font-weight:700; color:var(--teal); }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component { border-radius:4px; margin:12px 0; padding:12px 20px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component-example { border:1px solid #cddfdc; border-left:4px solid var(--teal); background:#f0f7f6; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component-label { font-size:21px; font-weight:700; margin-bottom:8px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .fragment { margin-bottom:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component > .fragment:last-child > :last-child { margin-bottom:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .column > .component:first-child { margin-top:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"]) .component strong { color:inherit; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card { max-width:850px; padding:12px 20px; }
 
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"])[data-type="section"] .card { display:flex; align-items:center; gap:24px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"])[data-type="section"] .card .label { margin:0; min-width:32px; }
-.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"])[data-type="section"] .card p { margin:0; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card { display:flex; align-items:center; gap:24px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card .label { margin:0; min-width:32px; }
+.reveal .slide:is([data-chapter="1"],[data-chapter="2"],[data-chapter="4"],[data-chapter="5"],[data-chapter="6"],[data-chapter="7"],[data-kind="standalone"])[data-type="section"] .card p { margin:0; }
 .reveal .slide#ch02-p091 img { max-height:210px; }
 
 
@@ -136,10 +164,17 @@ body { background:#fff; }
 /* Chapter 6: native statistical plots and source portraits. */
 .reveal .slide[data-chapter="6"] .course-plot { max-height:300px; }
 .reveal .slide[data-chapter="6"] img { max-height:260px; }
+.reveal #ch06-p018-1 .column:last-child { flex:1.86; align-self:center; }
+.reveal #ch06-p018-1 .column:not(:last-child) svg { max-height:245px !important; }
+.reveal #ch06-p018-1 .column:not(:last-child) text:not(:last-child) { font-size:14px; }
+
+/* A single chart spans the full standalone column, including the Poisson wrapper. */
+.reveal .slide[data-kind="standalone"] .plot-grid > .course-plot:only-child { grid-column:1 / -1; max-height:400px; }
+.reveal .slide[data-kind="standalone"] .plot-grid > .course-plot:only-child text { font-size:36px; }
 </style>
 </head>
 <body>
-<div class="reveal"><div class="slides"><section class="slide" id="ch07-p001" data-type="title" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<div class="reveal"><div class="slides"><section class="slide" id="ch07-p001" data-type="title" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>第七章 · 参数估计</h2>
 <div class="slide-content "><p>概率论与数理统计 · 2026</p>
@@ -147,7 +182,7 @@ body { background:#fff; }
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p002" data-type="normal" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<section class="slide" id="ch07-p002" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>参数估计的知识架构</h2>
 <div class="slide-content "><div class="columns"><div class="column"><div class="component component-definition definition"><div class="component-label label">点估计</div><ul>
@@ -171,10 +206,10 @@ body { background:#fff; }
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p003" data-type="normal" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<section class="slide" id="ch07-p003" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>点估计 · Point Estimation</h2>
-<div class="slide-content "><div class="component component-definition definition"><div class="component-label label">目标</div><p>用一个**统计量（单个数值）**来估计未知参数。</p>
+<div class="slide-content "><div class="component component-definition definition"><div class="component-label label">目标</div><p>用一个<strong>统计量</strong>来估计未知参数。</p>
 </div><div class="fragment"><h3>基本思想</h3>
 <ul>
 <li>设总体分布含未知参数 $\theta$。</li>
@@ -185,14 +220,14 @@ body { background:#fff; }
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p003-1" data-type="normal" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<section class="slide" id="ch07-p003-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>常见点估计方法</h2>
 <div class="slide-content "><div class="columns"><div class="column"><div class="component component-note note"><div class="component-label label">矩估计 · Method of Moments</div><ul>
 <li>用样本矩代替理论矩。</li>
 <li>思想直观，计算简单。</li>
 </ul>
-</div></div><div class="column"><div class="fragment"><div class="component component-note note"><div class="component-label label">最大似然估计 · MLE</div><ul>
+</div></div><div class="column"><div class="fragment"><div class="component component-note note"><div class="component-label label">最大似然估计 · Maximum Likelihood Estimation (MLE)</div><ul>
 <li>选择使样本出现概率最大的参数值。</li>
 <li>理论地位最高、应用最广。</li>
 </ul>
@@ -200,13 +235,13 @@ body { background:#fff; }
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p004" data-type="normal" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<section class="slide" id="ch07-p004" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>区间估计 · Interval Estimation</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">目标</div><p>给出一个<strong>区间</strong>，并说明参数落在该区间内的<strong>可信程度</strong>。</p>
 </div><div class="fragment"><h3>置信区间的基本形式</h3>
 <p>$$
-P\bigl(\theta\in[L(X),U(X)]\bigr)=1-\alpha.
+P\bigl\{\theta\in[L(X),U(X)]\bigr\}=1-\alpha.
 $$</p>
 <ul>
 <li>$[L,U]$：置信区间。</li>
@@ -216,7 +251,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p004-1" data-type="normal" data-chapter="7" data-source="content/chap07/01-estimation-overview.md">
+<section class="slide" id="ch07-p004-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/01-estimation-overview.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>常见置信区间与构造方法</h2>
 <div class="slide-content "><div class="columns"><div class="column"><h3>常见置信区间类型</h3>
@@ -241,17 +276,17 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p005" data-type="section" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p005" data-type="section" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>第一节 · 点估计</h2>
-<div class="slide-content "><div class="component component-card card"><div class="component-label label">01</div><p>一、点估计问题的提法</p>
-</div><div class="fragment"><div class="component component-card card"><div class="component-label label">02</div><p>二、估计量的求法</p>
-</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">03</div><p>三、小结</p>
+<div class="slide-content "><div class="component component-card card"><div class="component-label label">01</div><p>点估计问题的提法</p>
+</div><div class="fragment"><div class="component component-card card"><div class="component-label label">02</div><p>估计量的求法</p>
+</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">03</div><p>小结</p>
 </div></div><aside class="notes"><p>来源：第七章原课件第 5 页。</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p006" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p006" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>点估计问题的提法</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">定义</div><p>设总体 $X$ 的分布函数形式已知，但它的一个或多个参数为未知。借助于总体 $X$ 的一个样本来估计总体未知参数的值的问题，称为<strong>点估计问题</strong>。</p>
@@ -260,7 +295,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p007" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p007" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>着火次数：用样本均值估计参数</h2>
 <div class="slide-content "><p>$$
@@ -276,7 +311,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p008" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p008" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>估计量与估计值</h2>
 <div class="slide-content "><p>设总体 $X$ 的分布函数 $F(x;\theta)$ 形式已知，$\theta$ 是待估参数。$X_1,\ldots,X_n$ 是一个样本，$x_1,\ldots,x_n$ 是相应的一个样本值。</p>
@@ -292,7 +327,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p009" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p009" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>估计量的求法</h2>
 <div class="slide-content "><p>由于估计量是样本的函数，是随机变量，故对不同的样本值，得到的参数值往往不同。如何求估计量是关键问题。</p>
@@ -302,7 +337,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p010" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p010" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>矩估计法：总体与待估参数</h2>
 <div class="slide-content "><p>设 $X$ 为连续型随机变量，其概率密度为</p>
@@ -319,7 +354,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p011" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p011" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>总体矩与样本矩</h2>
 <div class="slide-content "><div class="columns"><div class="column"><p><strong>连续型</strong></p>
@@ -339,7 +374,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p012" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p012" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>矩估计法的定义与做法</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">定义</div><p>用样本矩来估计总体矩，用样本矩的连续函数来估计总体矩的连续函数，这种估计法称为<strong>矩估计法</strong>。</p>
@@ -354,7 +389,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p013" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p013" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀分布：端点的矩估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 3</div><p>设总体 $X$ 在 $[0,\theta]$ 上服从均匀分布，其中 $\theta&gt;0$ 未知。$(X_1,\ldots,X_n)$ 是来自总体 $X$ 的样本，求 $\theta$ 的估计量。</p>
@@ -369,7 +404,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p014" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p014" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀分布：两个端点的矩方程</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 4</div><p>设总体 $X$ 在 $[a,b]$ 上服从均匀分布，其中 $a,b$ 未知。$(X_1,\ldots,X_n)$ 是来自总体 $X$ 的样本，求 $a,b$ 的估计量。</p>
@@ -381,7 +416,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p014-1" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p014-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>两个端点：令总体矩等于样本矩</h2>
 <div class="slide-content "><p>令</p>
@@ -395,7 +430,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p015" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p015" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>两个端点：求解矩估计量</h2>
 <div class="slide-content "><p>$$
@@ -409,7 +444,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p016" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p016" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>几何分布：参数的矩估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 5</div><p>设总体 $X$ 服从几何分布，其分布律为</p>
@@ -428,7 +463,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p017" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p017" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均值与方差的矩估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 6</div><p>设总体 $X$ 的均值 $\mu$ 和方差 $\sigma^2$ 都存在，且 $\sigma^2&gt;0$，但均为未知。$X_1,\ldots,X_n$ 是一个样本，求 $\mu,\sigma^2$ 的矩估计量。</p>
@@ -443,7 +478,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p017-1" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p017-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均值与方差：解矩方程</h2>
 <div class="slide-content "><p>解方程组得到矩估计量分别为</p>
@@ -457,7 +492,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p018" data-type="normal" data-chapter="7" data-source="content/chap07/02-moment-estimation.md">
+<section class="slide" id="ch07-p018" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/02-moment-estimation.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均值与方差：矩估计的表达式</h2>
 <div class="slide-content "><div class="component component-important important"><div class="component-label label">重点</div><p>总体均值与方差的矩估计量的表达式<strong>不因不同的总体分布而异</strong>。</p>
@@ -471,7 +506,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p019" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p019" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最大似然估计：离散型总体</h2>
 <div class="slide-content "><p>设总体 $X$ 属离散型，分布律为</p>
@@ -488,7 +523,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p020" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p020" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>离散型总体：样本似然函数</h2>
 <div class="slide-content "><p>设 $x_1,\ldots,x_n$ 为相应于样本 $X_1,\ldots,X_n$ 的一个样本值。</p>
@@ -504,7 +539,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p021" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p021" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最大似然估计法的定义</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">定义</div><p>得到样本值 $x_1,\ldots,x_n$ 时，选取使似然函数 $L(\theta)$ <strong>取得最大值</strong>的 $\hat\theta$ 作为未知参数 $\theta$ 的估计值。</p>
@@ -521,7 +556,80 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p022" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p021-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
+<div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
+<h2>0–1 分布的似然函数</h2>
+<div class="slide-content "><div class="component component-example example"><div class="component-label label">例</div><p>设 $X$ 服从 0–1 分布，$P\{X=1\}=p$，$P\{X=0\}=1-p$，其中 $0\le p\le 1$。</p>
+<p>从该总体独立抽样 5 次，依次得到</p>
+<p>$$
+(x_1,x_2,x_3,x_4,x_5)=(1,0,1,1,0).
+$$</p>
+<p>$p$ 取何值时，观察到这组有序样本的概率最大？</p>
+</div><div class="fragment"><p><strong>解</strong>　由于各次抽样相互独立，将 5 个观测值对应的概率相乘，得到</p>
+<p>$$
+L(p)=p\cdot(1-p)\cdot p\cdot p\cdot(1-p).
+$$</p>
+</div><div class="fragment"><p>样本中有 3 个 $1$ 和 2 个 $0$，所以似然函数为</p>
+<p>$$
+L(p)=p^3(1-p)^2,\qquad 0\le p\le 1.
+$$</p>
+</div><aside class="notes"><p>如果只记录 5 次中有 3 次取到 1，就要考虑所有可能的排列。本例记录了具体顺序，所以不乘组合数。</p>
+</aside></div>
+<footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
+</section>
+<section class="slide" id="ch07-p021-2" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
+<div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
+<h2>从似然曲线读出最大似然估计值</h2>
+<div class="slide-content "><p>固定样本值 $(1,0,1,1,0)$，让 $p$ 从 $0$ 变到 $1$，观察 $L(p)=p^3(1-p)^2$ 的变化。</p>
+<svg class="course-plot" viewBox="0 0 1000 440" role="img" aria-label="L(p)" xmlns="http://www.w3.org/2000/svg"><title>L(p)</title><rect width="1000" height="440" fill="#fff"/><g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="24" fill="#152d3b"><text x="85" y="30" font-weight="600">L(p)</text><line x1="85" y1="378" x2="970" y2="378" stroke="#dbe5e8" /><text x="73" y="386" text-anchor="end">0</text><line x1="85" y1="297.75" x2="970" y2="297.75" stroke="#dbe5e8" /><text x="73" y="305.75" text-anchor="end">0.01</text><line x1="85" y1="217.5" x2="970" y2="217.5" stroke="#dbe5e8" /><text x="73" y="225.5" text-anchor="end">0.02</text><line x1="85" y1="137.25" x2="970" y2="137.25" stroke="#dbe5e8" /><text x="73" y="145.25" text-anchor="end">0.03</text><line x1="85" y1="57" x2="970" y2="57" stroke="#dbe5e8" /><text x="73" y="65" text-anchor="end">0.04</text><text x="85" y="409" text-anchor="middle">0</text><text x="173.5" y="409" text-anchor="middle">0.1</text><text x="262" y="409" text-anchor="middle">0.2</text><text x="350.50000000000006" y="409" text-anchor="middle">0.3</text><text x="439" y="409" text-anchor="middle">0.4</text><text x="527.5" y="409" text-anchor="middle">0.5</text><text x="616.0000000000001" y="409" text-anchor="middle">0.6</text><text x="704.5000000000001" y="409" text-anchor="middle">0.7</text><text x="793" y="409" text-anchor="middle">0.8</text><text x="881.5" y="409" text-anchor="middle">0.9</text><text x="970" y="409" text-anchor="middle">1</text><line x1="85" y1="378" x2="970" y2="378" stroke="#647781" /><line x1="85" y1="57" x2="85" y2="378" stroke="#647781" /><path d="M85.00,378.00 L87.21,378.00 L89.42,378.00 L91.64,378.00 L93.85,377.99 L96.06,377.98 L98.28,377.97 L100.49,377.96 L102.70,377.94 L104.91,377.91 L107.13,377.88 L109.34,377.84 L111.55,377.80 L113.76,377.74 L115.97,377.68 L118.19,377.61 L120.40,377.53 L122.61,377.44 L124.82,377.33 L127.04,377.22 L129.25,377.09 L131.46,376.96 L133.68,376.81 L135.89,376.64 L138.10,376.47 L140.31,376.28 L142.53,376.07 L144.74,375.85 L146.95,375.62 L149.16,375.37 L151.38,375.10 L153.59,374.82 L155.80,374.52 L158.01,374.21 L160.23,373.87 L162.44,373.52 L164.65,373.16 L166.86,372.77 L169.07,372.36 L171.29,371.94 L173.50,371.50 L175.71,371.04 L177.93,370.56 L180.14,370.06 L182.35,369.54 L184.56,369.00 L186.78,368.44 L188.99,367.86 L191.20,367.26 L193.41,366.64 L195.63,366.00 L197.84,365.34 L200.05,364.66 L202.26,363.95 L204.48,363.23 L206.69,362.48 L208.90,361.71 L211.11,360.93 L213.32,360.12 L215.54,359.28 L217.75,358.43 L219.96,357.56 L222.18,356.66 L224.39,355.75 L226.60,354.81 L228.81,353.85 L231.03,352.87 L233.24,351.86 L235.45,350.84 L237.66,349.79 L239.88,348.73 L242.09,347.64 L244.30,346.53 L246.51,345.40 L248.72,344.25 L250.94,343.08 L253.15,341.89 L255.36,340.67 L257.58,339.44 L259.79,338.19 L262.00,336.91 L264.21,335.62 L266.42,334.30 L268.64,332.97 L270.85,331.62 L273.06,330.24 L275.27,328.85 L277.49,327.44 L279.70,326.01 L281.91,324.56 L284.13,323.10 L286.34,321.61 L288.55,320.11 L290.76,318.59 L292.98,317.05 L295.19,315.49 L297.40,313.92 L299.61,312.33 L301.82,310.73 L304.04,309.11 L306.25,307.47 L308.46,305.81 L310.68,304.15 L312.89,302.46 L315.10,300.76 L317.31,299.05 L319.52,297.32 L321.74,295.58 L323.95,293.83 L326.16,292.06 L328.38,290.28 L330.59,288.48 L332.80,286.68 L335.01,284.86 L337.22,283.03 L339.44,281.19 L341.65,279.34 L343.86,277.47 L346.07,275.60 L348.29,273.72 L350.50,271.83 L352.71,269.93 L354.93,268.02 L357.14,266.10 L359.35,264.18 L361.56,262.24 L363.77,260.31 L365.99,258.36 L368.20,256.41 L370.41,254.45 L372.63,252.48 L374.84,250.51 L377.05,248.54 L379.26,246.56 L381.48,244.58 L383.69,242.59 L385.90,240.61 L388.11,238.61 L390.32,236.62 L392.54,234.63 L394.75,232.63 L396.96,230.63 L399.18,228.63 L401.39,226.64 L403.60,224.64 L405.81,222.64 L408.02,220.65 L410.24,218.66 L412.45,216.66 L414.66,214.68 L416.88,212.69 L419.09,210.71 L421.30,208.73 L423.51,206.76 L425.73,204.79 L427.94,202.82 L430.15,200.87 L432.36,198.92 L434.57,196.97 L436.79,195.03 L439.00,193.10 L441.21,191.18 L443.43,189.27 L445.64,187.36 L447.85,185.47 L450.06,183.58 L452.27,181.71 L454.49,179.84 L456.70,177.99 L458.91,176.15 L461.13,174.32 L463.34,172.50 L465.55,170.70 L467.76,168.91 L469.98,167.13 L472.19,165.37 L474.40,163.62 L476.61,161.89 L478.82,160.17 L481.04,158.47 L483.25,156.79 L485.46,155.12 L487.68,153.47 L489.89,151.84 L492.10,150.22 L494.31,148.63 L496.53,147.05 L498.74,145.50 L500.95,143.96 L503.16,142.44 L505.38,140.95 L507.59,139.47 L509.80,138.02 L512.01,136.59 L514.22,135.18 L516.44,133.79 L518.65,132.43 L520.86,131.09 L523.08,129.78 L525.29,128.49 L527.50,127.22 L529.71,125.98 L531.92,124.76 L534.14,123.57 L536.35,122.41 L538.56,121.27 L540.78,120.16 L542.99,119.08 L545.20,118.02 L547.41,116.99 L549.63,115.99 L551.84,115.02 L554.05,114.08 L556.26,113.17 L558.48,112.29 L560.69,111.43 L562.90,110.61 L565.11,109.82 L567.33,109.06 L569.54,108.33 L571.75,107.63 L573.96,106.96 L576.18,106.33 L578.39,105.73 L580.60,105.16 L582.81,104.62 L585.02,104.11 L587.24,103.64 L589.45,103.21 L591.66,102.80 L593.88,102.43 L596.09,102.10 L598.30,101.80 L600.51,101.53 L602.73,101.30 L604.94,101.10 L607.15,100.94 L609.36,100.82 L611.57,100.73 L613.79,100.67 L616.00,100.66 L618.21,100.67 L620.42,100.73 L622.64,100.82 L624.85,100.95 L627.06,101.11 L629.27,101.31 L631.49,101.55 L633.70,101.82 L635.91,102.13 L638.13,102.48 L640.34,102.87 L642.55,103.29 L644.76,103.75 L646.98,104.25 L649.19,104.79 L651.40,105.36 L653.61,105.97 L655.83,106.62 L658.04,107.30 L660.25,108.03 L662.46,108.79 L664.68,109.58 L666.89,110.42 L669.10,111.29 L671.31,112.20 L673.52,113.15 L675.74,114.13 L677.95,115.16 L680.16,116.22 L682.38,117.31 L684.59,118.44 L686.80,119.61 L689.01,120.82 L691.23,122.06 L693.44,123.34 L695.65,124.65 L697.86,126.00 L700.07,127.39 L702.29,128.81 L704.50,130.27 L706.71,131.76 L708.92,133.29 L711.14,134.85 L713.35,136.44 L715.56,138.08 L717.77,139.74 L719.99,141.44 L722.20,143.17 L724.41,144.93 L726.63,146.73 L728.84,148.56 L731.05,150.42 L733.26,152.31 L735.48,154.23 L737.69,156.19 L739.90,158.17 L742.11,160.18 L744.33,162.23 L746.54,164.30 L748.75,166.40 L750.96,168.53 L753.17,170.69 L755.39,172.88 L757.60,175.09 L759.81,177.33 L762.02,179.59 L764.24,181.88 L766.45,184.19 L768.66,186.53 L770.88,188.89 L773.09,191.27 L775.30,193.68 L777.51,196.11 L779.73,198.56 L781.94,201.02 L784.15,203.51 L786.36,206.02 L788.58,208.55 L790.79,211.09 L793.00,213.65 L795.21,216.22 L797.43,218.82 L799.64,221.42 L801.85,224.04 L804.06,226.67 L806.27,229.32 L808.49,231.97 L810.70,234.64 L812.91,237.31 L815.13,240.00 L817.34,242.69 L819.55,245.39 L821.76,248.09 L823.98,250.80 L826.19,253.52 L828.40,256.23 L830.61,258.95 L832.82,261.67 L835.04,264.39 L837.25,267.11 L839.46,269.83 L841.67,272.54 L843.89,275.25 L846.10,277.95 L848.31,280.65 L850.52,283.34 L852.74,286.02 L854.95,288.69 L857.16,291.35 L859.38,294.00 L861.59,296.63 L863.80,299.25 L866.01,301.85 L868.23,304.44 L870.44,307.00 L872.65,309.55 L874.86,312.07 L877.08,314.57 L879.29,317.05 L881.50,319.50 L883.71,321.92 L885.93,324.32 L888.14,326.68 L890.35,329.02 L892.56,331.32 L894.77,333.58 L896.99,335.81 L899.20,338.01 L901.41,340.16 L903.63,342.27 L905.84,344.34 L908.05,346.37 L910.26,348.35 L912.48,350.29 L914.69,352.17 L916.90,354.00 L919.11,355.79 L921.32,357.51 L923.54,359.19 L925.75,360.80 L927.96,362.35 L930.17,363.85 L932.39,365.28 L934.60,366.64 L936.81,367.94 L939.02,369.17 L941.24,370.32 L943.45,371.41 L945.66,372.42 L947.88,373.35 L950.09,374.21 L952.30,374.98 L954.51,375.67 L956.73,376.27 L958.94,376.79 L961.15,377.22 L963.36,377.56 L965.58,377.80 L967.79,377.95 L970.00,378.00" fill="none" stroke="#007a78" stroke-width="3.5"/><line x1="616" y1="100.656" x2="616" y2="378" stroke="#b45632" stroke-width="2.5" stroke-dasharray="8 6"/><circle cx="616" cy="100.656" r="7" fill="#b45632"/><text x="616" y="81.656" fill="#b45632" font-weight="600" text-anchor="middle">L(0.6) = 0.03456</text><text x="995" y="360" text-anchor="end">p</text></g></svg><div class="fragment"><p>曲线最高点的横坐标就是 <strong>$p$ 的最大似然估计值</strong> $\hat p=0.6$，恰好等于样本中 $1$ 的频率 $\frac35$。</p>
+</div><aside class="notes"><p>先请学生分别读出最高点的横、纵坐标。若要验证，可用 $L&#39;(p)=p^2(1-p)(3-5p)$，它在 $p=0.6$ 处由正变负。</p>
+</aside></div>
+<footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
+</section>
+<section class="slide" id="ch07-p021-3" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
+<div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
+<h2>样本容量从 5 增至 20，估计值会变吗？</h2>
+<div class="slide-content "><div class="component component-example example"><div class="component-label label">续例</div><p>在前 5 次观测的基础上，再独立抽样 15 次。按观测顺序，每行列出 10 个样本值。</p>
+<p>$$
+\begin{array}{cccccccccc}
+1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 \\
+0 &amp; 0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; 1
+\end{array}
+$$</p>
+</div><div class="fragment"><p>前 5 次中有 3 个 $1$，全部 20 次中有 12 个 $1$。两组样本的似然函数分别为</p>
+<p>$$
+\begin{aligned}
+L_5(p)&amp;=p^3(1-p)^2,\\
+L_{20}(p)&amp;=p^{12}(1-p)^8=\bigl[L_5(p)\bigr]^4.
+\end{aligned}
+$$</p>
+</div><div class="fragment"><p>由于 $L_5(p)\ge 0$，取四次方不改变最大值的位置。两组样本的最大似然估计值相同。</p>
+<p>$$
+\hat p_5=\frac35=0.6,\qquad \hat p_{20}=\frac{12}{20}=0.6.
+$$</p>
+</div><aside class="notes"><p>请学生数一数新增的 15 个观测值中有几个 1。这里特意让两组样本中 1 的频率相同，便于单独观察样本容量的影响。一般情况下，增加观测后估计值也可能变化。</p>
+</aside></div>
+<footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
+</section>
+<section class="slide" id="ch07-p021-4" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
+<div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
+<h2>20 个观测值的似然曲线</h2>
+<div class="slide-content "><p>$L_{20}(p)=p^{12}(1-p)^8$ 仍在 $p=0.6$ 处取得最大值。图中纵坐标放大了 $10^6$ 倍。</p>
+<svg class="course-plot" viewBox="0 0 1000 440" role="img" aria-label="10⁶ L(p)" xmlns="http://www.w3.org/2000/svg"><title>10⁶ L(p)</title><rect width="1000" height="440" fill="#fff"/><g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="24" fill="#152d3b"><text x="85" y="30" font-weight="600">10⁶ L(p)</text><line x1="85" y1="378" x2="970" y2="378" stroke="#dbe5e8" /><text x="73" y="386" text-anchor="end">0</text><line x1="85" y1="297.75" x2="970" y2="297.75" stroke="#dbe5e8" /><text x="73" y="305.75" text-anchor="end">0.5</text><line x1="85" y1="217.5" x2="970" y2="217.5" stroke="#dbe5e8" /><text x="73" y="225.5" text-anchor="end">1</text><line x1="85" y1="137.25" x2="970" y2="137.25" stroke="#dbe5e8" /><text x="73" y="145.25" text-anchor="end">1.5</text><line x1="85" y1="57" x2="970" y2="57" stroke="#dbe5e8" /><text x="73" y="65" text-anchor="end">2</text><text x="85" y="409" text-anchor="middle">0</text><text x="173.5" y="409" text-anchor="middle">0.1</text><text x="262" y="409" text-anchor="middle">0.2</text><text x="350.50000000000006" y="409" text-anchor="middle">0.3</text><text x="439" y="409" text-anchor="middle">0.4</text><text x="527.5" y="409" text-anchor="middle">0.5</text><text x="616.0000000000001" y="409" text-anchor="middle">0.6</text><text x="704.5000000000001" y="409" text-anchor="middle">0.7</text><text x="793" y="409" text-anchor="middle">0.8</text><text x="881.5" y="409" text-anchor="middle">0.9</text><text x="970" y="409" text-anchor="middle">1</text><line x1="85" y1="378" x2="970" y2="378" stroke="#647781" /><line x1="85" y1="57" x2="85" y2="378" stroke="#647781" /><path d="M85.00,378.00 L87.21,378.00 L89.42,378.00 L91.64,378.00 L93.85,378.00 L96.06,378.00 L98.28,378.00 L100.49,378.00 L102.70,378.00 L104.91,378.00 L107.13,378.00 L109.34,378.00 L111.55,378.00 L113.76,378.00 L115.97,378.00 L118.19,378.00 L120.40,378.00 L122.61,378.00 L124.82,378.00 L127.04,378.00 L129.25,378.00 L131.46,378.00 L133.68,378.00 L135.89,378.00 L138.10,378.00 L140.31,378.00 L142.53,378.00 L144.74,378.00 L146.95,378.00 L149.16,378.00 L151.38,378.00 L153.59,378.00 L155.80,378.00 L158.01,378.00 L160.23,378.00 L162.44,378.00 L164.65,378.00 L166.86,378.00 L169.07,378.00 L171.29,378.00 L173.50,378.00 L175.71,378.00 L177.93,378.00 L180.14,378.00 L182.35,378.00 L184.56,378.00 L186.78,378.00 L188.99,378.00 L191.20,378.00 L193.41,378.00 L195.63,378.00 L197.84,378.00 L200.05,378.00 L202.26,378.00 L204.48,378.00 L206.69,378.00 L208.90,378.00 L211.11,378.00 L213.32,378.00 L215.54,378.00 L217.75,377.99 L219.96,377.99 L222.18,377.99 L224.39,377.99 L226.60,377.99 L228.81,377.99 L231.03,377.98 L233.24,377.98 L235.45,377.98 L237.66,377.98 L239.88,377.97 L242.09,377.97 L244.30,377.96 L246.51,377.96 L248.72,377.95 L250.94,377.94 L253.15,377.93 L255.36,377.92 L257.58,377.91 L259.79,377.90 L262.00,377.89 L264.21,377.88 L266.42,377.86 L268.64,377.84 L270.85,377.82 L273.06,377.80 L275.27,377.77 L277.49,377.75 L279.70,377.72 L281.91,377.68 L284.13,377.65 L286.34,377.61 L288.55,377.57 L290.76,377.52 L292.98,377.47 L295.19,377.41 L297.40,377.35 L299.61,377.28 L301.82,377.21 L304.04,377.13 L306.25,377.04 L308.46,376.95 L310.68,376.85 L312.89,376.74 L315.10,376.62 L317.31,376.50 L319.52,376.36 L321.74,376.21 L323.95,376.06 L326.16,375.89 L328.38,375.71 L330.59,375.51 L332.80,375.31 L335.01,375.09 L337.22,374.85 L339.44,374.60 L341.65,374.33 L343.86,374.05 L346.07,373.75 L348.29,373.42 L350.50,373.08 L352.71,372.72 L354.93,372.34 L357.14,371.93 L359.35,371.50 L361.56,371.05 L363.77,370.57 L365.99,370.07 L368.20,369.54 L370.41,368.98 L372.63,368.39 L374.84,367.78 L377.05,367.13 L379.26,366.45 L381.48,365.74 L383.69,364.99 L385.90,364.21 L388.11,363.39 L390.32,362.54 L392.54,361.65 L394.75,360.72 L396.96,359.75 L399.18,358.74 L401.39,357.69 L403.60,356.59 L405.81,355.46 L408.02,354.28 L410.24,353.05 L412.45,351.78 L414.66,350.46 L416.88,349.10 L419.09,347.69 L421.30,346.23 L423.51,344.72 L425.73,343.17 L427.94,341.56 L430.15,339.90 L432.36,338.20 L434.57,336.44 L436.79,334.63 L439.00,332.77 L441.21,330.86 L443.43,328.90 L445.64,326.89 L447.85,324.83 L450.06,322.71 L452.27,320.55 L454.49,318.33 L456.70,316.07 L458.91,313.76 L461.13,311.40 L463.34,308.99 L465.55,306.53 L467.76,304.03 L469.98,301.49 L472.19,298.90 L474.40,296.26 L476.61,293.59 L478.82,290.88 L481.04,288.12 L483.25,285.33 L485.46,282.51 L487.68,279.65 L489.89,276.76 L492.10,273.84 L494.31,270.89 L496.53,267.91 L498.74,264.91 L500.95,261.89 L503.16,258.85 L505.38,255.80 L507.59,252.73 L509.80,249.65 L512.01,246.56 L514.22,243.47 L516.44,240.37 L518.65,237.27 L520.86,234.17 L523.08,231.08 L525.29,228.00 L527.50,224.94 L529.71,221.88 L531.92,218.85 L534.14,215.83 L536.35,212.85 L538.56,209.89 L540.78,206.96 L542.99,204.07 L545.20,201.22 L547.41,198.40 L549.63,195.64 L551.84,192.92 L554.05,190.26 L556.26,187.65 L558.48,185.09 L560.69,182.61 L562.90,180.18 L565.11,177.83 L567.33,175.55 L569.54,173.34 L571.75,171.21 L573.96,169.16 L576.18,167.20 L578.39,165.32 L580.60,163.54 L582.81,161.84 L585.02,160.24 L587.24,158.74 L589.45,157.34 L591.66,156.04 L593.88,154.85 L596.09,153.76 L598.30,152.78 L600.51,151.91 L602.73,151.15 L604.94,150.51 L607.15,149.98 L609.36,149.57 L611.57,149.27 L613.79,149.09 L616.00,149.03 L618.21,149.09 L620.42,149.27 L622.64,149.57 L624.85,149.99 L627.06,150.53 L629.27,151.19 L631.49,151.97 L633.70,152.86 L635.91,153.88 L638.13,155.01 L640.34,156.26 L642.55,157.62 L644.76,159.09 L646.98,160.68 L649.19,162.37 L651.40,164.18 L653.61,166.09 L655.83,168.10 L658.04,170.21 L660.25,172.42 L662.46,174.73 L664.68,177.13 L666.89,179.62 L669.10,182.19 L671.31,184.85 L673.52,187.59 L675.74,190.40 L677.95,193.29 L680.16,196.25 L682.38,199.27 L684.59,202.36 L686.80,205.50 L689.01,208.70 L691.23,211.95 L693.44,215.24 L695.65,218.57 L697.86,221.95 L700.07,225.35 L702.29,228.79 L704.50,232.25 L706.71,235.73 L708.92,239.22 L711.14,242.73 L713.35,246.25 L715.56,249.77 L717.77,253.29 L719.99,256.80 L722.20,260.31 L724.41,263.81 L726.63,267.29 L728.84,270.75 L731.05,274.19 L733.26,277.59 L735.48,280.97 L737.69,284.32 L739.90,287.63 L742.11,290.89 L744.33,294.12 L746.54,297.29 L748.75,300.42 L750.96,303.50 L753.17,306.52 L755.39,309.49 L757.60,312.40 L759.81,315.24 L762.02,318.03 L764.24,320.75 L766.45,323.40 L768.66,325.99 L770.88,328.51 L773.09,330.95 L775.30,333.33 L777.51,335.64 L779.73,337.87 L781.94,340.04 L784.15,342.13 L786.36,344.15 L788.58,346.09 L790.79,347.96 L793.00,349.76 L795.21,351.49 L797.43,353.15 L799.64,354.74 L801.85,356.26 L804.06,357.71 L806.27,359.09 L808.49,360.40 L810.70,361.65 L812.91,362.84 L815.13,363.96 L817.34,365.03 L819.55,366.03 L821.76,366.98 L823.98,367.87 L826.19,368.71 L828.40,369.49 L830.61,370.23 L832.82,370.91 L835.04,371.55 L837.25,372.15 L839.46,372.70 L841.67,373.21 L843.89,373.69 L846.10,374.12 L848.31,374.52 L850.52,374.89 L852.74,375.23 L854.95,375.54 L857.16,375.82 L859.38,376.07 L861.59,376.30 L863.80,376.51 L866.01,376.70 L868.23,376.87 L870.44,377.02 L872.65,377.15 L874.86,377.27 L877.08,377.37 L879.29,377.47 L881.50,377.55 L883.71,377.62 L885.93,377.68 L888.14,377.73 L890.35,377.78 L892.56,377.82 L894.77,377.85 L896.99,377.88 L899.20,377.90 L901.41,377.92 L903.63,377.94 L905.84,377.95 L908.05,377.96 L910.26,377.97 L912.48,377.98 L914.69,377.98 L916.90,377.99 L919.11,377.99 L921.32,377.99 L923.54,378.00 L925.75,378.00 L927.96,378.00 L930.17,378.00 L932.39,378.00 L934.60,378.00 L936.81,378.00 L939.02,378.00 L941.24,378.00 L943.45,378.00 L945.66,378.00 L947.88,378.00 L950.09,378.00 L952.30,378.00 L954.51,378.00 L956.73,378.00 L958.94,378.00 L961.15,378.00 L963.36,378.00 L965.58,378.00 L967.79,378.00 L970.00,378.00" fill="none" stroke="#007a78" stroke-width="3.5"/><line x1="616" y1="149.0345404887859" x2="616" y2="378" stroke="#b45632" stroke-width="2.5" stroke-dasharray="8 6"/><circle cx="616" cy="149.0345404887859" r="7" fill="#b45632"/><text x="616" y="130.0345404887859" fill="#b45632" font-weight="600" text-anchor="middle">L(0.6) ≈ 1.4266 × 10⁻⁶</text><text x="995" y="360" text-anchor="end">p</text></g></svg><div class="fragment"><p>$L_5(0.6)=0.03456$，约为 $L_{20}(0.6)$ 的 $2.4$ 万倍。怎样在同一张图上比较曲线的形状？</p>
+</div><aside class="notes"><p>前 5 次按指定顺序出现的最大概率为 $0.03456$。要让全部 20 次都按指定顺序出现，最大概率约为 $1.43\times10^{-6}$。两者对应不同的事件，不能用峰高判断哪一组估计得更精确。</p>
+</aside></div>
+<footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
+</section>
+<section class="slide" id="ch07-p021-5" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
+<div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
+<h2>样本中 1 的频率相同时，样本容量越大，似然曲线越窄</h2>
+<div class="slide-content "><p>各自除以峰值得到<strong>相对似然</strong> $R_n(p)=L_n(p)/L_n(0.6)$，此时 $R_{20}(p)=[R_5(p)]^4$。</p>
+<svg class="course-plot" viewBox="0 0 1000 440" role="img" aria-label="相对似然 Rₙ(p)" xmlns="http://www.w3.org/2000/svg"><title>相对似然 Rₙ(p)</title><rect width="1000" height="440" fill="#fff"/><g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="24" fill="#152d3b"><text x="85" y="30" font-weight="600">相对似然 Rₙ(p)</text><line x1="85" y1="378" x2="970" y2="378" stroke="#dbe5e8" /><text x="73" y="386" text-anchor="end">0</text><line x1="85" y1="297.75" x2="970" y2="297.75" stroke="#dbe5e8" /><text x="73" y="305.75" text-anchor="end">0.25</text><line x1="85" y1="217.5" x2="970" y2="217.5" stroke="#dbe5e8" /><text x="73" y="225.5" text-anchor="end">0.5</text><line x1="85" y1="137.25" x2="970" y2="137.25" stroke="#dbe5e8" /><text x="73" y="145.25" text-anchor="end">0.75</text><line x1="85" y1="57" x2="970" y2="57" stroke="#dbe5e8" /><text x="73" y="65" text-anchor="end">1</text><text x="85" y="409" text-anchor="middle">0</text><text x="173.5" y="409" text-anchor="middle">0.1</text><text x="262" y="409" text-anchor="middle">0.2</text><text x="350.50000000000006" y="409" text-anchor="middle">0.3</text><text x="439" y="409" text-anchor="middle">0.4</text><text x="527.5" y="409" text-anchor="middle">0.5</text><text x="616.0000000000001" y="409" text-anchor="middle">0.6</text><text x="704.5000000000001" y="409" text-anchor="middle">0.7</text><text x="793" y="409" text-anchor="middle">0.8</text><text x="881.5" y="409" text-anchor="middle">0.9</text><text x="970" y="409" text-anchor="middle">1</text><line x1="85" y1="378" x2="970" y2="378" stroke="#647781" /><line x1="85" y1="57" x2="85" y2="378" stroke="#647781" /><path d="M85.00,378.00 L87.21,378.00 L89.42,378.00 L91.64,378.00 L93.85,377.99 L96.06,377.98 L98.28,377.97 L100.49,377.95 L102.70,377.93 L104.91,377.90 L107.13,377.86 L109.34,377.82 L111.55,377.76 L113.76,377.70 L115.97,377.63 L118.19,377.55 L120.40,377.45 L122.61,377.35 L124.82,377.23 L127.04,377.10 L129.25,376.95 L131.46,376.79 L133.68,376.62 L135.89,376.43 L138.10,376.23 L140.31,376.01 L142.53,375.77 L144.74,375.52 L146.95,375.24 L149.16,374.96 L151.38,374.65 L153.59,374.32 L155.80,373.97 L158.01,373.61 L160.23,373.22 L162.44,372.82 L164.65,372.39 L166.86,371.95 L169.07,371.48 L171.29,370.99 L173.50,370.48 L175.71,369.94 L177.93,369.39 L180.14,368.81 L182.35,368.21 L184.56,367.58 L186.78,366.94 L188.99,366.27 L191.20,365.57 L193.41,364.85 L195.63,364.11 L197.84,363.34 L200.05,362.55 L202.26,361.74 L204.48,360.90 L206.69,360.04 L208.90,359.15 L211.11,358.24 L213.32,357.30 L215.54,356.34 L217.75,355.35 L219.96,354.34 L222.18,353.30 L224.39,352.24 L226.60,351.16 L228.81,350.04 L231.03,348.91 L233.24,347.75 L235.45,346.56 L237.66,345.35 L239.88,344.12 L242.09,342.86 L244.30,341.58 L246.51,340.27 L248.72,338.94 L250.94,337.58 L253.15,336.20 L255.36,334.80 L257.58,333.37 L259.79,331.92 L262.00,330.44 L264.21,328.95 L266.42,327.43 L268.64,325.88 L270.85,324.32 L273.06,322.73 L275.27,321.12 L277.49,319.48 L279.70,317.83 L281.91,316.15 L284.13,314.45 L286.34,312.74 L288.55,311.00 L290.76,309.24 L292.98,307.46 L295.19,305.66 L297.40,303.84 L299.61,302.00 L301.82,300.14 L304.04,298.26 L306.25,296.37 L308.46,294.45 L310.68,292.52 L312.89,290.57 L315.10,288.60 L317.31,286.62 L319.52,284.62 L321.74,282.61 L323.95,280.58 L326.16,278.53 L328.38,276.47 L330.59,274.39 L332.80,272.30 L335.01,270.20 L337.22,268.08 L339.44,265.95 L341.65,263.81 L343.86,261.65 L346.07,259.48 L348.29,257.31 L350.50,255.12 L352.71,252.92 L354.93,250.71 L357.14,248.49 L359.35,246.26 L361.56,244.02 L363.77,241.78 L365.99,239.53 L368.20,237.27 L370.41,235.00 L372.63,232.73 L374.84,230.45 L377.05,228.16 L379.26,225.87 L381.48,223.58 L383.69,221.28 L385.90,218.98 L388.11,216.67 L390.32,214.37 L392.54,212.06 L394.75,209.75 L396.96,207.44 L399.18,205.12 L401.39,202.81 L403.60,200.50 L405.81,198.19 L408.02,195.88 L410.24,193.57 L412.45,191.27 L414.66,188.97 L416.88,186.67 L419.09,184.38 L421.30,182.09 L423.51,179.80 L425.73,177.52 L427.94,175.25 L430.15,172.99 L432.36,170.73 L434.57,168.48 L436.79,166.23 L439.00,164.00 L441.21,161.78 L443.43,159.56 L445.64,157.36 L447.85,155.16 L450.06,152.98 L452.27,150.81 L454.49,148.65 L456.70,146.51 L458.91,144.38 L461.13,142.26 L463.34,140.16 L465.55,138.07 L467.76,136.00 L469.98,133.94 L472.19,131.90 L474.40,129.88 L476.61,127.87 L478.82,125.89 L481.04,123.92 L483.25,121.97 L485.46,120.04 L487.68,118.13 L489.89,116.24 L492.10,114.37 L494.31,112.53 L496.53,110.70 L498.74,108.90 L500.95,107.12 L503.16,105.36 L505.38,103.63 L507.59,101.93 L509.80,100.25 L512.01,98.59 L514.22,96.96 L516.44,95.35 L518.65,93.78 L520.86,92.23 L523.08,90.70 L525.29,89.21 L527.50,87.74 L529.71,86.31 L531.92,84.90 L534.14,83.52 L536.35,82.18 L538.56,80.86 L540.78,79.57 L542.99,78.32 L545.20,77.10 L547.41,75.91 L549.63,74.75 L551.84,73.63 L554.05,72.54 L556.26,71.48 L558.48,70.46 L560.69,69.48 L562.90,68.52 L565.11,67.61 L567.33,66.73 L569.54,65.88 L571.75,65.07 L573.96,64.30 L576.18,63.57 L578.39,62.87 L580.60,62.21 L582.81,61.59 L585.02,61.00 L587.24,60.46 L589.45,59.95 L591.66,59.48 L593.88,59.06 L596.09,58.67 L598.30,58.32 L600.51,58.01 L602.73,57.75 L604.94,57.52 L607.15,57.33 L609.36,57.19 L611.57,57.08 L613.79,57.02 L616.00,57.00 L618.21,57.02 L620.42,57.08 L622.64,57.19 L624.85,57.34 L627.06,57.53 L629.27,57.76 L631.49,58.03 L633.70,58.35 L635.91,58.71 L638.13,59.12 L640.34,59.56 L642.55,60.05 L644.76,60.58 L646.98,61.16 L649.19,61.78 L651.40,62.44 L653.61,63.15 L655.83,63.90 L658.04,64.69 L660.25,65.53 L662.46,66.41 L664.68,67.33 L666.89,68.30 L669.10,69.31 L671.31,70.36 L673.52,71.46 L675.74,72.60 L677.95,73.78 L680.16,75.01 L682.38,76.28 L684.59,77.59 L686.80,78.94 L689.01,80.34 L691.23,81.77 L693.44,83.25 L695.65,84.77 L697.86,86.34 L700.07,87.94 L702.29,89.59 L704.50,91.27 L706.71,93.00 L708.92,94.77 L711.14,96.58 L713.35,98.42 L715.56,100.31 L717.77,102.24 L719.99,104.20 L722.20,106.20 L724.41,108.24 L726.63,110.32 L728.84,112.44 L731.05,114.59 L733.26,116.78 L735.48,119.01 L737.69,121.27 L739.90,123.57 L742.11,125.90 L744.33,128.26 L746.54,130.66 L748.75,133.10 L750.96,135.56 L753.17,138.06 L755.39,140.59 L757.60,143.15 L759.81,145.74 L762.02,148.36 L764.24,151.01 L766.45,153.68 L768.66,156.39 L770.88,159.12 L773.09,161.88 L775.30,164.67 L777.51,167.48 L779.73,170.31 L781.94,173.17 L784.15,176.05 L786.36,178.95 L788.58,181.87 L790.79,184.81 L793.00,187.78 L795.21,190.76 L797.43,193.76 L799.64,196.77 L801.85,199.81 L804.06,202.85 L806.27,205.91 L808.49,208.99 L810.70,212.07 L812.91,215.17 L815.13,218.28 L817.34,221.39 L819.55,224.52 L821.76,227.65 L823.98,230.78 L826.19,233.92 L828.40,237.07 L830.61,240.21 L832.82,243.36 L835.04,246.51 L837.25,249.66 L839.46,252.80 L841.67,255.94 L843.89,259.08 L846.10,262.21 L848.31,265.33 L850.52,268.44 L852.74,271.54 L854.95,274.63 L857.16,277.71 L859.38,280.78 L861.59,283.82 L863.80,286.85 L866.01,289.86 L868.23,292.86 L870.44,295.82 L872.65,298.77 L874.86,301.69 L877.08,304.59 L879.29,307.45 L881.50,310.29 L883.71,313.09 L885.93,315.87 L888.14,318.60 L890.35,321.31 L892.56,323.97 L894.77,326.59 L896.99,329.17 L899.20,331.71 L901.41,334.20 L903.63,336.65 L905.84,339.05 L908.05,341.39 L910.26,343.68 L912.48,345.92 L914.69,348.10 L916.90,350.23 L919.11,352.29 L921.32,354.29 L923.54,356.22 L925.75,358.09 L927.96,359.89 L930.17,361.62 L932.39,363.27 L934.60,364.85 L936.81,366.35 L939.02,367.78 L941.24,369.12 L943.45,370.37 L945.66,371.54 L947.88,372.62 L950.09,373.61 L952.30,374.50 L954.51,375.30 L956.73,376.00 L958.94,376.60 L961.15,377.10 L963.36,377.49 L965.58,377.77 L967.79,377.94 L970.00,378.00" fill="none" stroke="#007a78" stroke-width="3.5"/><text x="960" y="82" text-anchor="end" fill="#007a78">n = 5</text><circle cx="439" cy="163.99999999999994" r="6" fill="#007a78"/><text x="427" y="153.99999999999994" text-anchor="end" fill="#007a78" font-weight="600">66.7%</text><path d="M85.00,378.00 L87.21,378.00 L89.42,378.00 L91.64,378.00 L93.85,378.00 L96.06,378.00 L98.28,378.00 L100.49,378.00 L102.70,378.00 L104.91,378.00 L107.13,378.00 L109.34,378.00 L111.55,378.00 L113.76,378.00 L115.97,378.00 L118.19,378.00 L120.40,378.00 L122.61,378.00 L124.82,378.00 L127.04,378.00 L129.25,378.00 L131.46,378.00 L133.68,378.00 L135.89,378.00 L138.10,378.00 L140.31,378.00 L142.53,378.00 L144.74,378.00 L146.95,378.00 L149.16,378.00 L151.38,378.00 L153.59,378.00 L155.80,378.00 L158.01,378.00 L160.23,378.00 L162.44,378.00 L164.65,378.00 L166.86,378.00 L169.07,378.00 L171.29,378.00 L173.50,378.00 L175.71,378.00 L177.93,378.00 L180.14,378.00 L182.35,378.00 L184.56,378.00 L186.78,378.00 L188.99,378.00 L191.20,378.00 L193.41,378.00 L195.63,378.00 L197.84,378.00 L200.05,378.00 L202.26,378.00 L204.48,378.00 L206.69,378.00 L208.90,378.00 L211.11,378.00 L213.32,377.99 L215.54,377.99 L217.75,377.99 L219.96,377.99 L222.18,377.99 L224.39,377.99 L226.60,377.98 L228.81,377.98 L231.03,377.98 L233.24,377.97 L235.45,377.97 L237.66,377.97 L239.88,377.96 L242.09,377.95 L244.30,377.95 L246.51,377.94 L248.72,377.93 L250.94,377.92 L253.15,377.91 L255.36,377.89 L257.58,377.88 L259.79,377.86 L262.00,377.85 L264.21,377.82 L266.42,377.80 L268.64,377.78 L270.85,377.75 L273.06,377.72 L275.27,377.68 L277.49,377.65 L279.70,377.60 L281.91,377.56 L284.13,377.51 L286.34,377.45 L288.55,377.39 L290.76,377.32 L292.98,377.25 L295.19,377.17 L297.40,377.09 L299.61,376.99 L301.82,376.89 L304.04,376.78 L306.25,376.66 L308.46,376.53 L310.68,376.39 L312.89,376.23 L315.10,376.07 L317.31,375.89 L319.52,375.70 L321.74,375.50 L323.95,375.28 L326.16,375.04 L328.38,374.79 L330.59,374.52 L332.80,374.23 L335.01,373.92 L337.22,373.59 L339.44,373.23 L341.65,372.86 L343.86,372.46 L346.07,372.04 L348.29,371.58 L350.50,371.11 L352.71,370.60 L354.93,370.06 L357.14,369.49 L359.35,368.89 L361.56,368.26 L363.77,367.59 L365.99,366.88 L368.20,366.14 L370.41,365.36 L372.63,364.53 L374.84,363.67 L377.05,362.76 L379.26,361.81 L381.48,360.81 L383.69,359.76 L385.90,358.67 L388.11,357.52 L390.32,356.32 L392.54,355.07 L394.75,353.77 L396.96,352.41 L399.18,351.00 L401.39,349.52 L403.60,347.99 L405.81,346.40 L408.02,344.74 L410.24,343.02 L412.45,341.24 L414.66,339.40 L416.88,337.48 L419.09,335.51 L421.30,333.46 L423.51,331.35 L425.73,329.16 L427.94,326.91 L430.15,324.59 L432.36,322.20 L434.57,319.73 L436.79,317.20 L439.00,314.59 L441.21,311.91 L443.43,309.17 L445.64,306.34 L447.85,303.45 L450.06,300.49 L452.27,297.46 L454.49,294.35 L456.70,291.18 L458.91,287.94 L461.13,284.63 L463.34,281.25 L465.55,277.81 L467.76,274.30 L469.98,270.73 L472.19,267.10 L474.40,263.41 L476.61,259.66 L478.82,255.86 L481.04,252.00 L483.25,248.08 L485.46,244.12 L487.68,240.11 L489.89,236.06 L492.10,231.97 L494.31,227.83 L496.53,223.66 L498.74,219.46 L500.95,215.22 L503.16,210.96 L505.38,206.68 L507.59,202.38 L509.80,198.06 L512.01,193.73 L514.22,189.39 L516.44,185.04 L518.65,180.70 L520.86,176.36 L523.08,172.03 L525.29,167.71 L527.50,163.41 L529.71,159.13 L531.92,154.88 L534.14,150.65 L536.35,146.46 L538.56,142.31 L540.78,138.21 L542.99,134.16 L545.20,130.16 L547.41,126.21 L549.63,122.34 L551.84,118.53 L554.05,114.79 L556.26,111.13 L558.48,107.55 L560.69,104.07 L562.90,100.67 L565.11,97.37 L567.33,94.17 L569.54,91.08 L571.75,88.09 L573.96,85.22 L576.18,82.47 L578.39,79.84 L580.60,77.33 L582.81,74.96 L585.02,72.71 L587.24,70.61 L589.45,68.65 L591.66,66.82 L593.88,65.15 L596.09,63.63 L598.30,62.25 L600.51,61.03 L602.73,59.97 L604.94,59.07 L607.15,58.33 L609.36,57.75 L611.57,57.33 L613.79,57.08 L616.00,57.00 L618.21,57.08 L620.42,57.34 L622.64,57.75 L624.85,58.34 L627.06,59.10 L629.27,60.02 L631.49,61.11 L633.70,62.37 L635.91,63.79 L638.13,65.38 L640.34,67.13 L642.55,69.03 L644.76,71.10 L646.98,73.32 L649.19,75.70 L651.40,78.23 L653.61,80.90 L655.83,83.72 L658.04,86.69 L660.25,89.79 L662.46,93.02 L664.68,96.38 L666.89,99.87 L669.10,103.48 L671.31,107.21 L673.52,111.05 L675.74,115.00 L677.95,119.05 L680.16,123.19 L682.38,127.43 L684.59,131.76 L686.80,136.17 L689.01,140.65 L691.23,145.20 L693.44,149.82 L695.65,154.49 L697.86,159.22 L700.07,163.99 L702.29,168.81 L704.50,173.66 L706.71,178.54 L708.92,183.44 L711.14,188.36 L713.35,193.29 L715.56,198.22 L717.77,203.16 L719.99,208.09 L722.20,213.01 L724.41,217.91 L726.63,222.79 L728.84,227.64 L731.05,232.46 L733.26,237.24 L735.48,241.97 L737.69,246.66 L739.90,251.30 L742.11,255.88 L744.33,260.40 L746.54,264.85 L748.75,269.24 L750.96,273.55 L753.17,277.79 L755.39,281.95 L757.60,286.03 L759.81,290.02 L762.02,293.92 L764.24,297.73 L766.45,301.45 L768.66,305.08 L770.88,308.61 L773.09,312.04 L775.30,315.38 L777.51,318.61 L779.73,321.75 L781.94,324.78 L784.15,327.71 L786.36,330.54 L788.58,333.27 L790.79,335.89 L793.00,338.42 L795.21,340.84 L797.43,343.16 L799.64,345.39 L801.85,347.52 L804.06,349.55 L806.27,351.49 L808.49,353.33 L810.70,355.08 L812.91,356.75 L815.13,358.32 L817.34,359.81 L819.55,361.22 L821.76,362.55 L823.98,363.80 L826.19,364.97 L828.40,366.07 L830.61,367.10 L832.82,368.07 L835.04,368.96 L837.25,369.80 L839.46,370.57 L841.67,371.29 L843.89,371.95 L846.10,372.56 L848.31,373.13 L850.52,373.64 L852.74,374.12 L854.95,374.55 L857.16,374.94 L859.38,375.30 L861.59,375.62 L863.80,375.91 L866.01,376.18 L868.23,376.41 L870.44,376.62 L872.65,376.81 L874.86,376.97 L877.08,377.12 L879.29,377.25 L881.50,377.36 L883.71,377.46 L885.93,377.55 L888.14,377.62 L890.35,377.69 L892.56,377.74 L894.77,377.79 L896.99,377.83 L899.20,377.86 L901.41,377.89 L903.63,377.91 L905.84,377.93 L908.05,377.95 L910.26,377.96 L912.48,377.97 L914.69,377.98 L916.90,377.98 L919.11,377.99 L921.32,377.99 L923.54,377.99 L925.75,378.00 L927.96,378.00 L930.17,378.00 L932.39,378.00 L934.60,378.00 L936.81,378.00 L939.02,378.00 L941.24,378.00 L943.45,378.00 L945.66,378.00 L947.88,378.00 L950.09,378.00 L952.30,378.00 L954.51,378.00 L956.73,378.00 L958.94,378.00 L961.15,378.00 L963.36,378.00 L965.58,378.00 L967.79,378.00 L970.00,378.00" fill="none" stroke="#b45632" stroke-width="3.5"/><text x="960" y="122" text-anchor="end" fill="#b45632">n = 20</text><circle cx="439" cy="314.5925925925926" r="6" fill="#b45632"/><text x="427" y="304.5925925925926" text-anchor="end" fill="#b45632" font-weight="600">19.8%</text><line x1="616" y1="57" x2="616" y2="378" stroke="#b45632" stroke-width="2.5" stroke-dasharray="8 6"/><circle cx="616" cy="57" r="7" fill="#b45632"/><text x="616" y="38" fill="#b45632" font-weight="600" text-anchor="middle">p = 0.6</text><text x="995" y="360" text-anchor="end">p</text></g></svg><div class="fragment"><p>当 $p$ 从 $0.6$ 变到 $0.4$ 时，$n=5$ 的似然降至峰值的 $66.7\%$，$n=20$ 的则降至 $19.8\%$。</p>
+</div><aside class="notes"><p>本例中 $R_{20}(p)=[R_5(p)]^4$。在 $p=0.4$ 处，$R_5(0.4)=2/3$，$R_{20}(0.4)=(2/3)^4=16/81$。相对似然衡量给定参数值与最佳拟合值相比，样本对它的支持程度。</p>
+</aside></div>
+<footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
+</section>
+<section class="slide" id="ch07-p022" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最大似然估计：连续型总体</h2>
 <div class="slide-content "><p>设总体 $X$ 属连续型，概率密度为 $f(x;\theta)$。$\theta$ 为待估参数，$\theta\in\Theta$，$\Theta$ 是参数可能的取值范围。</p>
@@ -534,7 +642,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p023" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p023" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>连续型总体：样本似然函数</h2>
 <div class="slide-content "><p>随机点 $(X_1,\ldots,X_n)$ 落在点 $(x_1,\ldots,x_n)$ 的邻域（边长分别为 $\mathrm dx_1,\ldots,\mathrm dx_n$ 的 $n$ 维立方体）内的概率近似地为</p>
@@ -548,7 +656,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p023-1" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p023-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>连续型总体：最大似然估计</h2>
 <div class="slide-content "><p>若</p>
@@ -561,15 +669,15 @@ $$</p>
 </div></div><div class="column"><div class="component component-note note"><div class="component-label label">最大似然估计量</div><p>$$
 \hat\theta(X_1,\ldots,X_n)
 $$</p>
-</div></div></div></div><aside class="notes"><p>来源：第七章原课件第 23 页。</p>
+</div></div></div></div><div class="fragment"><p>最大似然估计法是由<strong>费舍尔</strong>引进的。</p>
+</div><aside class="notes"><p>来源：第七章原课件第 23 页。</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p024" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p024" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>求最大似然估计量的步骤</h2>
-<div class="slide-content "><p>最大似然估计法是由<strong>费舍尔</strong>引进的。</p>
-<div class="fragment"><p><strong>一、写出似然函数</strong></p>
+<div class="slide-content "><div class="fragment"><p><strong>一、写出似然函数</strong></p>
 <p>$$
 L(\theta)=\prod_{i=1}^np(x_i;\theta)\quad\text{或}\quad L(\theta)=\prod_{i=1}^nf(x_i;\theta).
 $$</p>
@@ -581,7 +689,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p025" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p025" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>对数似然方程与方程组</h2>
 <div class="slide-content "><p><strong>三、对 $\theta$ 求导，并令其为零</strong></p>
@@ -598,7 +706,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p026" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p026" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>二项分布：写出似然函数</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 7</div><p>设 $X\sim B(1,p)$，$X_1,\ldots,X_n$ 是来自 $X$ 的一个样本，求 $p$ 的最大似然估计量。</p>
@@ -613,7 +721,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p027" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p027" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>二项分布：求解最大似然估计</h2>
 <div class="slide-content "><p>$$
@@ -633,7 +741,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p028" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p028" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>泊松分布：写出似然函数</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 8</div><p>设 $X$ 服从参数为 $\lambda&gt;0$ 的泊松分布，$X_1,\ldots,X_n$ 是来自 $X$ 的一个样本，求 $\lambda$ 的最大似然估计量。</p>
@@ -650,7 +758,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p029" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p029" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>泊松分布：求解最大似然估计</h2>
 <div class="slide-content "><p>$$
@@ -670,7 +778,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p030" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p030" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>正态分布：写出似然函数</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 9</div><p>设总体 $X\sim N(\mu,\sigma^2)$，$\mu,\sigma^2$ 为未知参数，$x_1,\ldots,x_n$ 是来自 $X$ 的一个样本值，求 $\mu,\sigma^2$ 的最大似然估计量。</p>
@@ -686,7 +794,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p031" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p031" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>正态分布：对数似然方程组</h2>
 <div class="slide-content "><p>$$
@@ -700,7 +808,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p031-1" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p031-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>正态分布：展开方程组</h2>
 <div class="slide-content "><p>对数似然方程组为</p>
@@ -711,7 +819,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p032" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p032" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>正态分布：求解参数估计</h2>
 <div class="slide-content "><p>由 $\frac1{\sigma^2}[\sum_{i=1}^nx_i-n\mu]=0$ 解得</p>
@@ -731,7 +839,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p033" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p033" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀分布：端点的最大似然估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 10</div><p>设总体 $X$ 在 $[a,b]$ 上服从均匀分布，其中 $a,b$ 未知。$x_1,\ldots,x_n$ 是来自 $X$ 的一个样本值，求 $a,b$ 的最大似然估计量。</p>
@@ -747,7 +855,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p034" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p034" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀分布：在约束范围内最大化</h2>
 <div class="slide-content "><p>$a\le x_1,\ldots,x_n\le b$ 等价于 $a\le x_{(l)},x_{(h)}\le b$。</p>
@@ -763,7 +871,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p035" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p035" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀分布：最大似然估计的结果</h2>
 <div class="slide-content "><p>似然函数 $L(a,b)$ 在 $a=x_{(l)},b=x_{(h)}$ 时，取到最大值 $(x_{(h)}-x_{(l)})^{-n}$。</p>
@@ -777,7 +885,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p036" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p036" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最大似然估计的性质：不变性</h2>
 <div class="slide-content "><div class="component component-theorem theorem"><div class="component-label label">定理</div><p>设 $\theta$ 的函数 $u=u(\theta)$（$\theta\in\Theta$）具有单值反函数 $\theta=\theta(u)$（$u\in U$）。</p>
@@ -794,7 +902,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p036-1" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p036-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>不变性：变换参数</h2>
 <div class="slide-content "><p>$x_1,\ldots,x_n$ 是来自总体 $X$ 的一个样本值。</p>
@@ -811,7 +919,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p037" data-type="normal" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p037" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>不变性：标准差的最大似然估计</h2>
 <div class="slide-content "><p>此性质可以推广到总体分布中含有多个未知参数的情况。</p>
@@ -828,7 +936,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p038" data-type="summary" data-chapter="7" data-source="content/chap07/03-maximum-likelihood.md">
+<section class="slide" id="ch07-p038" data-type="summary" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/03-maximum-likelihood.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>点估计：小结</h2>
 <div class="slide-content "><div class="columns"><div class="column"><div class="component component-definition definition"><div class="component-label label">矩估计法</div><p>用样本矩估计总体矩。</p>
@@ -841,7 +949,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p039" data-type="question" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p039" data-type="question" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>随堂练习 9 · 均匀分布的参数估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">随堂练习 9</div><p>设总体 $X$ 的概率密度为</p>
@@ -857,7 +965,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p040" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p040" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 9：矩估计</h2>
 <div class="slide-content "><p><strong>解</strong>　计算矩估计量：</p>
@@ -873,7 +981,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p040-1" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p040-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 9：最大似然估计</h2>
 <div class="slide-content "><p>似然函数为</p>
@@ -894,7 +1002,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p041" data-type="question" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p041" data-type="question" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>随堂练习 10 · 参数估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">随堂练习 10</div><p>设总体 $X$ 的概率密度为</p>
@@ -910,7 +1018,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p042" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p042" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 10：矩估计与似然函数</h2>
 <div class="slide-content "><p><strong>解</strong>　计算矩估计量：</p>
@@ -929,7 +1037,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p042-1" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p042-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 10：求解最大似然估计</h2>
 <div class="slide-content "><p>对数似然：</p>
@@ -948,7 +1056,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p043" data-type="question" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p043" data-type="question" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>随堂练习 11 · 分段密度的参数估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">随堂练习 11</div><p>设总体 $X$ 的概率密度为</p>
@@ -965,7 +1073,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p044" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p044" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 11：矩估计</h2>
 <div class="slide-content "><p><strong>解</strong>　计算矩估计量：</p>
@@ -981,7 +1089,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p044-1" data-type="normal" data-chapter="7" data-source="content/chap07/04-classroom-exercises.md">
+<section class="slide" id="ch07-p044-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/04-classroom-exercises.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 11：最大似然估计</h2>
 <div class="slide-content "><p>若有 $k$ 个样本落在 $(0,2)$ 内，其余 $n-k$ 个落在 $[2,4]$ 内，则</p>
@@ -1002,20 +1110,20 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p045" data-type="section" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p045" data-type="section" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>第三节 · 估计量的评选标准</h2>
-<div class="slide-content "><div class="component component-card card"><div class="component-label label">01</div><p>一、问题的提出</p>
-</div><div class="fragment"><div class="component component-card card"><div class="component-label label">02</div><p>二、无偏性</p>
-</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">03</div><p>三、有效性</p>
-</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">04</div><p>四、相合性</p>
-</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">05</div><p>五、小结</p>
+<div class="slide-content "><div class="component component-card card"><div class="component-label label">01</div><p>问题的提出</p>
+</div><div class="fragment"><div class="component component-card card"><div class="component-label label">02</div><p>无偏性</p>
+</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">03</div><p>有效性</p>
+</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">04</div><p>相合性</p>
+</div></div><div class="fragment"><div class="component component-card card"><div class="component-label label">05</div><p>小结</p>
 </div></div><aside class="notes"><p>来源：第七章原课件第 45 页。</p>
 <p>原 PPT 此处编号为第三节；附件未含第二节的完整内容，保持原稿节次。</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p046" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p046" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>问题的提出：如何选择估计量？</h2>
 <div class="slide-content "><p>对于同一个参数，用不同的估计方法求出的估计量可能不相同，如第一节的例 4 和例 10。</p>
@@ -1029,7 +1137,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p047" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p047" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>无偏性的定义</h2>
 <div class="slide-content "><p>$X_1,\ldots,X_n$ 为总体 $X$ 的一个样本，$\theta\in\Theta$ 是包含在总体分布中的待估参数，$\Theta$ 是参数的取值范围。</p>
@@ -1043,7 +1151,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p048" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p048" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本矩：总体矩的无偏估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 1</div><p>设总体 $X$ 的 $k$ 阶矩 $\mu_k=E(X^k)$（$k\ge1$）存在。$X_1,\ldots,X_n$ 是一个样本。</p>
@@ -1059,7 +1167,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p049" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p049" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本均值的无偏性</h2>
 <div class="slide-content "><p>$k$ 阶样本矩 $A_k$ 是 $k$ 阶总体矩 $\mu_k$ 的无偏估计。</p>
@@ -1068,7 +1176,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p050" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p050" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>方差的矩估计为什么有偏？</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 2</div><p>对于均值 $\mu$、方差 $\sigma^2&gt;0$ 都存在的总体，若二者均为未知，则</p>
@@ -1084,7 +1192,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p050-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p050-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>有偏性：计算估计量的期望</h2>
 <div class="slide-content "><p>$$
@@ -1101,7 +1209,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p051" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p051" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>方差估计的无偏化</h2>
 <div class="slide-content "><p>$$
@@ -1117,7 +1225,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p051-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p051-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本方差的无偏估计</h2>
 <div class="slide-content "><p>因为</p>
@@ -1130,7 +1238,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p052" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p052" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀总体：两种无偏估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 3</div><p>设总体 $X$ 在 $[0,\theta]$ 上服从均匀分布，参数 $\theta&gt;0$。$X_1,\ldots,X_n$ 是来自总体的样本。</p>
@@ -1144,7 +1252,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p052-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p052-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本最大值的概率密度</h2>
 <div class="slide-content "><p>令 $X_h=\max(X_1,\ldots,X_n)$，其概率密度为</p>
@@ -1155,7 +1263,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p053" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p053" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本最大值：构造无偏估计</h2>
 <div class="slide-content "><p>所以</p>
@@ -1171,7 +1279,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p054" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p054" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>指数总体：两种无偏估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 4</div><p>设总体 $X$ 服从参数为 $\theta&gt;0$ 的指数分布，概率密度为</p>
@@ -1188,7 +1296,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p055" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p055" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>指数总体：样本最小值的无偏化</h2>
 <div class="slide-content "><p>$Z=\min(X_1,\ldots,X_n)$ 服从参数为 $\frac\theta n$ 的指数分布，概率密度为</p>
@@ -1204,36 +1312,36 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p056" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p056" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>指数样本的最小值：分布推导</h2>
 <div class="slide-content "><p>$X_1,\ldots,X_n\overset{\mathrm{iid}}\sim\operatorname{Exp}(\theta)$，</p>
 <p>$$
-f(x;\theta)=\frac1\theta e^{-x/\theta},\quad F(x)=P(X\le x)=1-e^{-x/\theta},\quad x&gt;0.
+f(x;\theta)=\frac1\theta e^{-x/\theta},\quad F(x)=P\{X\le x\}=1-e^{-x/\theta},\quad x&gt;0.
 $$</p>
 <p>令 $Z=\min(X_1,\ldots,X_n)$。对任意 $z&gt;0$，</p>
 <div class="fragment"><p>$$
-\begin{aligned}P(Z&gt;z)&amp;=P\bigl(\min(X_1,\ldots,X_n)&gt;z\bigr)\\&amp;=P(X_1&gt;z,\ldots,X_n&gt;z)\\&amp;=\prod_{i=1}^nP(X_i&gt;z)\quad\text{（独立）}.\end{aligned}
+\begin{aligned}P\{Z&gt;z\}&amp;=P\bigl\{\min(X_1,\ldots,X_n)&gt;z\bigr\}\\&amp;=P\{X_1&gt;z,\ldots,X_n&gt;z\}\\&amp;=\prod_{i=1}^nP\{X_i&gt;z\}\quad\text{（独立）}.\end{aligned}
 $$</p>
 </div><aside class="notes"><p>来源：第七章原课件第 56 页。</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p056-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p056-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最小值的生存概率与分布函数</h2>
 <div class="slide-content "><p>$$
-\begin{aligned}P(Z&gt;z)&amp;=(P(X&gt;z))^n=(1-F(z))^n\\&amp;=(e^{-z/\theta})^n=e^{-nz/\theta}.\end{aligned}
+\begin{aligned}P\{Z&gt;z\}&amp;=(P\{X&gt;z\})^n=(1-F(z))^n\\&amp;=(e^{-z/\theta})^n=e^{-nz/\theta}.\end{aligned}
 $$</p>
 <div class="fragment"><p>因此</p>
 <p>$$
-F_Z(z)=P(Z\le z)=1-P(Z&gt;z)=1-e^{-nz/\theta},\qquad z&gt;0.
+F_Z(z)=P\{Z\le z\}=1-P\{Z&gt;z\}=1-e^{-nz/\theta},\qquad z&gt;0.
 $$</p>
 </div><aside class="notes"><p>来源：第七章原课件第 56 页。</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p056-2" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p056-2" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>最小值：密度与数学期望</h2>
 <div class="slide-content "><p>对 $z&gt;0$ 求导得密度</p>
@@ -1248,7 +1356,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p057" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p057" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>有效性的定义</h2>
 <div class="slide-content "><p>比较参数 $\theta$ 的两个无偏估计量 $\hat\theta_1,\hat\theta_2$。在样本容量 $n$ 相同的情况下，若 $\hat\theta_1$ 的观察值在真值 $\theta$ 附近更密集，则认为它更有效。</p>
@@ -1262,7 +1370,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p058" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p058" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>指数总体：比较估计量的有效性</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 5</div><p>续例 4。证明当 $n&gt;1$ 时，$\theta$ 的无偏估计量 $\overline X$ 较 $nZ$ 有效。</p>
@@ -1278,7 +1386,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p059" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p059" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀总体：比较两种无偏估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 6</div><p>续例 3。已证明</p>
@@ -1298,7 +1406,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p059-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p059-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本最大值的数学期望</h2>
 <div class="slide-content "><p>又因为</p>
@@ -1310,7 +1418,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p060" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p060" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均匀总体：最大值估计量的方差</h2>
 <div class="slide-content "><p>$$
@@ -1328,7 +1436,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p061" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p061" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>相合性的定义</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">定义</div><p>若 $\hat\theta=\hat\theta(X_1,\ldots,X_n)$ 为参数 $\theta$ 的估计量，对于任意 $\theta\in\Theta$，当 $n\to\infty$ 时，</p>
@@ -1342,7 +1450,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p061-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p061-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>矩估计量的相合性</h2>
 <div class="slide-content "><p>若待估参数</p>
@@ -1359,7 +1467,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p062" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p062" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>均值与方差估计量的相合性</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">例 7</div><p>证明样本均值 $\overline X$ 是总体均值 $\mu$ 的相合估计量，样本方差</p>
@@ -1375,7 +1483,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p062-1" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p062-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>样本均值的相合性：大数定律</h2>
 <div class="slide-content "><p><strong>证明</strong>　由大数定律知，对于任意 $\varepsilon&gt;0$，</p>
@@ -1387,7 +1495,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p063" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p063" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>二阶中心矩的依概率收敛</h2>
 <div class="slide-content "><p>$$
@@ -1402,7 +1510,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p064" data-type="normal" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p064" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>总体方差的两个相合估计量</h2>
 <div class="slide-content "><p>$$
@@ -1422,7 +1530,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p065" data-type="summary" data-chapter="7" data-source="content/chap07/05-estimator-criteria.md">
+<section class="slide" id="ch07-p065" data-type="summary" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/05-estimator-criteria.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>估计量的评选标准：小结</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">三个标准</div><p><strong>无偏性 · 有效性 · 相合性</strong></p>
@@ -1433,7 +1541,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p066" data-type="question" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p066" data-type="question" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>课后作业第 10 题：无偏估计</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">原题编号 5</div><p>设 $X_1,\ldots,X_n$ 为来自总体 $X$ 的一个样本，$\overline X,S^2$ 分别为样本均值和样本方差，$E(X)=\mu,D(X)=\sigma^2$。</p>
@@ -1446,7 +1554,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p066-1" data-type="normal" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p066-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>课后题：相邻样本差平方的期望</h2>
 <div class="slide-content "><p><strong>解（1）</strong></p>
@@ -1462,7 +1570,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p066-2" data-type="normal" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p066-2" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>课后题：总体均值平方的无偏估计</h2>
 <div class="slide-content "><p><strong>解（2）</strong></p>
@@ -1478,7 +1586,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p067" data-type="question" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p067" data-type="question" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>课后练习 4：矩估计与无偏性</h2>
 <div class="slide-content "><div class="component component-example example"><div class="component-label label">课后练习 4</div><p>设总体 $X$ 的概率密度为</p>
@@ -1494,7 +1602,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p068" data-type="normal" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p068" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 4：求矩估计量</h2>
 <div class="slide-content "><p><strong>解（1）</strong>　先求数学期望：</p>
@@ -1509,7 +1617,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p068-1" data-type="normal" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p068-1" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 4：计算二阶矩与方差</h2>
 <div class="slide-content "><p><strong>解（2）</strong>　判断 $4\overline X^2$ 是否为 $\theta^2$ 的无偏估计量。</p>
@@ -1525,7 +1633,7 @@ $$</p>
 </aside></div>
 <footer class="slide-footer"><span>Zida Li · 2026</span><span></span></footer>
 </section>
-<section class="slide" id="ch07-p068-2" data-type="normal" data-chapter="7" data-source="content/chap07/06-homework.md">
+<section class="slide" id="ch07-p068-2" data-type="normal" data-chapter="7" data-kind="chapter" data-deck="chap7" data-source="content/chap07/06-homework.md">
 <div class="chapter-label">概率论与数理统计 · 第7章 · 参数估计</div>
 <h2>练习 4：判断无偏性</h2>
 <div class="slide-content "><p>又</p>
@@ -1582,12 +1690,12 @@ const RevealOfflineKaTeX = {
 </script>
 <script>!function(t,e){"object"==typeof exports&&"undefined"!=typeof module?module.exports=e():"function"==typeof define&&define.amd?define(e):(t="undefined"!=typeof globalThis?globalThis:t||self).RevealNotes=e()}(this,(function(){"use strict";function t(){return{async:!1,baseUrl:null,breaks:!1,extensions:null,gfm:!0,headerIds:!0,headerPrefix:"",highlight:null,hooks:null,langPrefix:"language-",mangle:!0,pedantic:!1,renderer:null,sanitize:!1,sanitizer:null,silent:!1,smartypants:!1,tokenizer:null,walkTokens:null,xhtml:!1}}let e={async:!1,baseUrl:null,breaks:!1,extensions:null,gfm:!0,headerIds:!0,headerPrefix:"",highlight:null,hooks:null,langPrefix:"language-",mangle:!0,pedantic:!1,renderer:null,sanitize:!1,sanitizer:null,silent:!1,smartypants:!1,tokenizer:null,walkTokens:null,xhtml:!1};const n=/[&<>"']/,i=new RegExp(n.source,"g"),s=/[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/,r=new RegExp(s.source,"g"),a={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"},o=t=>a[t];function l(t,e){if(e){if(n.test(t))return t.replace(i,o)}else if(s.test(t))return t.replace(r,o);return t}const c=/&(#(?:\d+)|(?:#x[0-9A-Fa-f]+)|(?:\w+));?/gi;function p(t){return t.replace(c,((t,e)=>"colon"===(e=e.toLowerCase())?":":"#"===e.charAt(0)?"x"===e.charAt(1)?String.fromCharCode(parseInt(e.substring(2),16)):String.fromCharCode(+e.substring(1)):""))}const u=/(^|[^\[])\^/g;function d(t,e){t="string"==typeof t?t:t.source,e=e||"";const n={replace:(e,i)=>(i=(i=i.source||i).replace(u,"$1"),t=t.replace(e,i),n),getRegex:()=>new RegExp(t,e)};return n}const h=/[^\w:]/g,g=/^$|^[a-z][a-z0-9+.-]*:|^[?#]/i;function m(t,e,n){if(t){let t;try{t=decodeURIComponent(p(n)).replace(h,"").toLowerCase()}catch(t){return null}if(0===t.indexOf("javascript:")||0===t.indexOf("vbscript:")||0===t.indexOf("data:"))return null}e&&!g.test(n)&&(n=function(t,e){f[" "+t]||(k.test(t)?f[" "+t]=t+"/":f[" "+t]=v(t,"/",!0));t=f[" "+t];const n=-1===t.indexOf(":");return"//"===e.substring(0,2)?n?e:t.replace(w,"$1")+e:"/"===e.charAt(0)?n?e:t.replace(x,"$1")+e:t+e}(e,n));try{n=encodeURI(n).replace(/%25/g,"%")}catch(t){return null}return n}const f={},k=/^[^:]+:\/*[^/]*$/,w=/^([^:]+:)[\s\S]*$/,x=/^([^:]+:\/*[^/]*)[\s\S]*$/;const b={exec:function(){}};function y(t,e){const n=t.replace(/\|/g,((t,e,n)=>{let i=!1,s=e;for(;--s>=0&&"\\"===n[s];)i=!i;return i?"|":" |"})).split(/ \|/);let i=0;if(n[0].trim()||n.shift(),n.length>0&&!n[n.length-1].trim()&&n.pop(),n.length>e)n.splice(e);else for(;n.length<e;)n.push("");for(;i<n.length;i++)n[i]=n[i].trim().replace(/\\\|/g,"|");return n}function v(t,e,n){const i=t.length;if(0===i)return"";let s=0;for(;s<i;){const r=t.charAt(i-s-1);if(r!==e||n){if(r===e||!n)break;s++}else s++}return t.slice(0,i-s)}function S(t,e){if(e<1)return"";let n="";for(;e>1;)1&e&&(n+=t),e>>=1,t+=t;return n+t}function T(t,e,n,i){const s=e.href,r=e.title?l(e.title):null,a=t[1].replace(/\\([\[\]])/g,"$1");if("!"!==t[0].charAt(0)){i.state.inLink=!0;const t={type:"link",raw:n,href:s,title:r,text:a,tokens:i.inlineTokens(a)};return i.state.inLink=!1,t}return{type:"image",raw:n,href:s,title:r,text:l(a)}}class _{constructor(t){this.options=t||e}space(t){const e=this.rules.block.newline.exec(t);if(e&&e[0].length>0)return{type:"space",raw:e[0]}}code(t){const e=this.rules.block.code.exec(t);if(e){const t=e[0].replace(/^ {1,4}/gm,"");return{type:"code",raw:e[0],codeBlockStyle:"indented",text:this.options.pedantic?t:v(t,"\n")}}}fences(t){const e=this.rules.block.fences.exec(t);if(e){const t=e[0],n=function(t,e){const n=t.match(/^(\s+)(?:```)/);if(null===n)return e;const i=n[1];return e.split("\n").map((t=>{const e=t.match(/^\s+/);if(null===e)return t;const[n]=e;return n.length>=i.length?t.slice(i.length):t})).join("\n")}(t,e[3]||"");return{type:"code",raw:t,lang:e[2]?e[2].trim().replace(this.rules.inline._escapes,"$1"):e[2],text:n}}}heading(t){const e=this.rules.block.heading.exec(t);if(e){let t=e[2].trim();if(/#$/.test(t)){const e=v(t,"#");this.options.pedantic?t=e.trim():e&&!/ $/.test(e)||(t=e.trim())}return{type:"heading",raw:e[0],depth:e[1].length,text:t,tokens:this.lexer.inline(t)}}}hr(t){const e=this.rules.block.hr.exec(t);if(e)return{type:"hr",raw:e[0]}}blockquote(t){const e=this.rules.block.blockquote.exec(t);if(e){const t=e[0].replace(/^ *>[ \t]?/gm,""),n=this.lexer.state.top;this.lexer.state.top=!0;const i=this.lexer.blockTokens(t);return this.lexer.state.top=n,{type:"blockquote",raw:e[0],tokens:i,text:t}}}list(t){let e=this.rules.block.list.exec(t);if(e){let n,i,s,r,a,o,l,c,p,u,d,h,g=e[1].trim();const m=g.length>1,f={type:"list",raw:"",ordered:m,start:m?+g.slice(0,-1):"",loose:!1,items:[]};g=m?`\\d{1,9}\\${g.slice(-1)}`:`\\${g}`,this.options.pedantic&&(g=m?g:"[*+-]");const k=new RegExp(`^( {0,3}${g})((?:[\t ][^\\n]*)?(?:\\n|$))`);for(;t&&(h=!1,e=k.exec(t))&&!this.rules.block.hr.test(t);){if(n=e[0],t=t.substring(n.length),c=e[2].split("\n",1)[0].replace(/^\t+/,(t=>" ".repeat(3*t.length))),p=t.split("\n",1)[0],this.options.pedantic?(r=2,d=c.trimLeft()):(r=e[2].search(/[^ ]/),r=r>4?1:r,d=c.slice(r),r+=e[1].length),o=!1,!c&&/^ *$/.test(p)&&(n+=p+"\n",t=t.substring(p.length+1),h=!0),!h){const e=new RegExp(`^ {0,${Math.min(3,r-1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ \t][^\\n]*)?(?:\\n|$))`),i=new RegExp(`^ {0,${Math.min(3,r-1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`),s=new RegExp(`^ {0,${Math.min(3,r-1)}}(?:\`\`\`|~~~)`),a=new RegExp(`^ {0,${Math.min(3,r-1)}}#`);for(;t&&(u=t.split("\n",1)[0],p=u,this.options.pedantic&&(p=p.replace(/^ {1,4}(?=( {4})*[^ ])/g,"  ")),!s.test(p))&&!a.test(p)&&!e.test(p)&&!i.test(t);){if(p.search(/[^ ]/)>=r||!p.trim())d+="\n"+p.slice(r);else{if(o)break;if(c.search(/[^ ]/)>=4)break;if(s.test(c))break;if(a.test(c))break;if(i.test(c))break;d+="\n"+p}o||p.trim()||(o=!0),n+=u+"\n",t=t.substring(u.length+1),c=p.slice(r)}}f.loose||(l?f.loose=!0:/\n *\n *$/.test(n)&&(l=!0)),this.options.gfm&&(i=/^\[[ xX]\] /.exec(d),i&&(s="[ ] "!==i[0],d=d.replace(/^\[[ xX]\] +/,""))),f.items.push({type:"list_item",raw:n,task:!!i,checked:s,loose:!1,text:d}),f.raw+=n}f.items[f.items.length-1].raw=n.trimRight(),f.items[f.items.length-1].text=d.trimRight(),f.raw=f.raw.trimRight();const w=f.items.length;for(a=0;a<w;a++)if(this.lexer.state.top=!1,f.items[a].tokens=this.lexer.blockTokens(f.items[a].text,[]),!f.loose){const t=f.items[a].tokens.filter((t=>"space"===t.type)),e=t.length>0&&t.some((t=>/\n.*\n/.test(t.raw)));f.loose=e}if(f.loose)for(a=0;a<w;a++)f.items[a].loose=!0;return f}}html(t){const e=this.rules.block.html.exec(t);if(e){const t={type:"html",raw:e[0],pre:!this.options.sanitizer&&("pre"===e[1]||"script"===e[1]||"style"===e[1]),text:e[0]};if(this.options.sanitize){const n=this.options.sanitizer?this.options.sanitizer(e[0]):l(e[0]);t.type="paragraph",t.text=n,t.tokens=this.lexer.inline(n)}return t}}def(t){const e=this.rules.block.def.exec(t);if(e){const t=e[1].toLowerCase().replace(/\s+/g," "),n=e[2]?e[2].replace(/^<(.*)>$/,"$1").replace(this.rules.inline._escapes,"$1"):"",i=e[3]?e[3].substring(1,e[3].length-1).replace(this.rules.inline._escapes,"$1"):e[3];return{type:"def",tag:t,raw:e[0],href:n,title:i}}}table(t){const e=this.rules.block.table.exec(t);if(e){const t={type:"table",header:y(e[1]).map((t=>({text:t}))),align:e[2].replace(/^ *|\| *$/g,"").split(/ *\| */),rows:e[3]&&e[3].trim()?e[3].replace(/\n[ \t]*$/,"").split("\n"):[]};if(t.header.length===t.align.length){t.raw=e[0];let n,i,s,r,a=t.align.length;for(n=0;n<a;n++)/^ *-+: *$/.test(t.align[n])?t.align[n]="right":/^ *:-+: *$/.test(t.align[n])?t.align[n]="center":/^ *:-+ *$/.test(t.align[n])?t.align[n]="left":t.align[n]=null;for(a=t.rows.length,n=0;n<a;n++)t.rows[n]=y(t.rows[n],t.header.length).map((t=>({text:t})));for(a=t.header.length,i=0;i<a;i++)t.header[i].tokens=this.lexer.inline(t.header[i].text);for(a=t.rows.length,i=0;i<a;i++)for(r=t.rows[i],s=0;s<r.length;s++)r[s].tokens=this.lexer.inline(r[s].text);return t}}}lheading(t){const e=this.rules.block.lheading.exec(t);if(e)return{type:"heading",raw:e[0],depth:"="===e[2].charAt(0)?1:2,text:e[1],tokens:this.lexer.inline(e[1])}}paragraph(t){const e=this.rules.block.paragraph.exec(t);if(e){const t="\n"===e[1].charAt(e[1].length-1)?e[1].slice(0,-1):e[1];return{type:"paragraph",raw:e[0],text:t,tokens:this.lexer.inline(t)}}}text(t){const e=this.rules.block.text.exec(t);if(e)return{type:"text",raw:e[0],text:e[0],tokens:this.lexer.inline(e[0])}}escape(t){const e=this.rules.inline.escape.exec(t);if(e)return{type:"escape",raw:e[0],text:l(e[1])}}tag(t){const e=this.rules.inline.tag.exec(t);if(e)return!this.lexer.state.inLink&&/^<a /i.test(e[0])?this.lexer.state.inLink=!0:this.lexer.state.inLink&&/^<\/a>/i.test(e[0])&&(this.lexer.state.inLink=!1),!this.lexer.state.inRawBlock&&/^<(pre|code|kbd|script)(\s|>)/i.test(e[0])?this.lexer.state.inRawBlock=!0:this.lexer.state.inRawBlock&&/^<\/(pre|code|kbd|script)(\s|>)/i.test(e[0])&&(this.lexer.state.inRawBlock=!1),{type:this.options.sanitize?"text":"html",raw:e[0],inLink:this.lexer.state.inLink,inRawBlock:this.lexer.state.inRawBlock,text:this.options.sanitize?this.options.sanitizer?this.options.sanitizer(e[0]):l(e[0]):e[0]}}link(t){const e=this.rules.inline.link.exec(t);if(e){const t=e[2].trim();if(!this.options.pedantic&&/^</.test(t)){if(!/>$/.test(t))return;const e=v(t.slice(0,-1),"\\");if((t.length-e.length)%2==0)return}else{const t=function(t,e){if(-1===t.indexOf(e[1]))return-1;const n=t.length;let i=0,s=0;for(;s<n;s++)if("\\"===t[s])s++;else if(t[s]===e[0])i++;else if(t[s]===e[1]&&(i--,i<0))return s;return-1}(e[2],"()");if(t>-1){const n=(0===e[0].indexOf("!")?5:4)+e[1].length+t;e[2]=e[2].substring(0,t),e[0]=e[0].substring(0,n).trim(),e[3]=""}}let n=e[2],i="";if(this.options.pedantic){const t=/^([^'"]*[^\s])\s+(['"])(.*)\2/.exec(n);t&&(n=t[1],i=t[3])}else i=e[3]?e[3].slice(1,-1):"";return n=n.trim(),/^</.test(n)&&(n=this.options.pedantic&&!/>$/.test(t)?n.slice(1):n.slice(1,-1)),T(e,{href:n?n.replace(this.rules.inline._escapes,"$1"):n,title:i?i.replace(this.rules.inline._escapes,"$1"):i},e[0],this.lexer)}}reflink(t,e){let n;if((n=this.rules.inline.reflink.exec(t))||(n=this.rules.inline.nolink.exec(t))){let t=(n[2]||n[1]).replace(/\s+/g," ");if(t=e[t.toLowerCase()],!t){const t=n[0].charAt(0);return{type:"text",raw:t,text:t}}return T(n,t,n[0],this.lexer)}}emStrong(t,e,n=""){let i=this.rules.inline.emStrong.lDelim.exec(t);if(!i)return;if(i[3]&&n.match(/[\p{L}\p{N}]/u))return;const s=i[1]||i[2]||"";if(!s||s&&(""===n||this.rules.inline.punctuation.exec(n))){const n=i[0].length-1;let s,r,a=n,o=0;const l="*"===i[0][0]?this.rules.inline.emStrong.rDelimAst:this.rules.inline.emStrong.rDelimUnd;for(l.lastIndex=0,e=e.slice(-1*t.length+n);null!=(i=l.exec(e));){if(s=i[1]||i[2]||i[3]||i[4]||i[5]||i[6],!s)continue;if(r=s.length,i[3]||i[4]){a+=r;continue}if((i[5]||i[6])&&n%3&&!((n+r)%3)){o+=r;continue}if(a-=r,a>0)continue;r=Math.min(r,r+a+o);const e=t.slice(0,n+i.index+(i[0].length-s.length)+r);if(Math.min(n,r)%2){const t=e.slice(1,-1);return{type:"em",raw:e,text:t,tokens:this.lexer.inlineTokens(t)}}const l=e.slice(2,-2);return{type:"strong",raw:e,text:l,tokens:this.lexer.inlineTokens(l)}}}}codespan(t){const e=this.rules.inline.code.exec(t);if(e){let t=e[2].replace(/\n/g," ");const n=/[^ ]/.test(t),i=/^ /.test(t)&&/ $/.test(t);return n&&i&&(t=t.substring(1,t.length-1)),t=l(t,!0),{type:"codespan",raw:e[0],text:t}}}br(t){const e=this.rules.inline.br.exec(t);if(e)return{type:"br",raw:e[0]}}del(t){const e=this.rules.inline.del.exec(t);if(e)return{type:"del",raw:e[0],text:e[2],tokens:this.lexer.inlineTokens(e[2])}}autolink(t,e){const n=this.rules.inline.autolink.exec(t);if(n){let t,i;return"@"===n[2]?(t=l(this.options.mangle?e(n[1]):n[1]),i="mailto:"+t):(t=l(n[1]),i=t),{type:"link",raw:n[0],text:t,href:i,tokens:[{type:"text",raw:t,text:t}]}}}url(t,e){let n;if(n=this.rules.inline.url.exec(t)){let t,i;if("@"===n[2])t=l(this.options.mangle?e(n[0]):n[0]),i="mailto:"+t;else{let e;do{e=n[0],n[0]=this.rules.inline._backpedal.exec(n[0])[0]}while(e!==n[0]);t=l(n[0]),i="www."===n[1]?"http://"+n[0]:n[0]}return{type:"link",raw:n[0],text:t,href:i,tokens:[{type:"text",raw:t,text:t}]}}}inlineText(t,e){const n=this.rules.inline.text.exec(t);if(n){let t;return t=this.lexer.state.inRawBlock?this.options.sanitize?this.options.sanitizer?this.options.sanitizer(n[0]):l(n[0]):n[0]:l(this.options.smartypants?e(n[0]):n[0]),{type:"text",raw:n[0],text:t}}}}const z={newline:/^(?: *(?:\n|$))+/,code:/^( {4}[^\n]+(?:\n(?: *(?:\n|$))*)?)+/,fences:/^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/,hr:/^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/,heading:/^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/,blockquote:/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/,list:/^( {0,3}bull)([ \t][^\n]+?)?(?:\n|$)/,html:"^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n *)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n *)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n *)+\\n|$))",def:/^ {0,3}\[(label)\]: *(?:\n *)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n *)?| *\n *)(title))? *(?:\n+|$)/,table:b,lheading:/^((?:.|\n(?!\n))+?)\n {0,3}(=+|-+) *(?:\n+|$)/,_paragraph:/^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/,text:/^[^\n]+/,_label:/(?!\s*\])(?:\\.|[^\[\]\\])+/,_title:/(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/};z.def=d(z.def).replace("label",z._label).replace("title",z._title).getRegex(),z.bullet=/(?:[*+-]|\d{1,9}[.)])/,z.listItemStart=d(/^( *)(bull) */).replace("bull",z.bullet).getRegex(),z.list=d(z.list).replace(/bull/g,z.bullet).replace("hr","\\n+(?=\\1?(?:(?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$))").replace("def","\\n+(?="+z.def.source+")").getRegex(),z._tag="address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|section|source|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul",z._comment=/<!--(?!-?>)[\s\S]*?(?:-->|$)/,z.html=d(z.html,"i").replace("comment",z._comment).replace("tag",z._tag).replace("attribute",/ +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(),z.paragraph=d(z._paragraph).replace("hr",z.hr).replace("heading"," {0,3}#{1,6} ").replace("|lheading","").replace("|table","").replace("blockquote"," {0,3}>").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",z._tag).getRegex(),z.blockquote=d(z.blockquote).replace("paragraph",z.paragraph).getRegex(),z.normal={...z},z.gfm={...z.normal,table:"^ *([^\\n ].*\\|.*)\\n {0,3}(?:\\| *)?(:?-+:? *(?:\\| *:?-+:? *)*)(?:\\| *)?(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)"},z.gfm.table=d(z.gfm.table).replace("hr",z.hr).replace("heading"," {0,3}#{1,6} ").replace("blockquote"," {0,3}>").replace("code"," {4}[^\\n]").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",z._tag).getRegex(),z.gfm.paragraph=d(z._paragraph).replace("hr",z.hr).replace("heading"," {0,3}#{1,6} ").replace("|lheading","").replace("table",z.gfm.table).replace("blockquote"," {0,3}>").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",z._tag).getRegex(),z.pedantic={...z.normal,html:d("^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:\"[^\"]*\"|'[^']*'|\\s[^'\"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))").replace("comment",z._comment).replace(/tag/g,"(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(),def:/^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/,heading:/^(#{1,6})(.*)(?:\n+|$)/,fences:b,lheading:/^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/,paragraph:d(z.normal._paragraph).replace("hr",z.hr).replace("heading"," *#{1,6} *[^\n]").replace("lheading",z.lheading).replace("blockquote"," {0,3}>").replace("|fences","").replace("|list","").replace("|html","").getRegex()};const $={escape:/^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/,autolink:/^<(scheme:[^\s\x00-\x1f<>]*|email)>/,url:b,tag:"^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>",link:/^!?\[(label)\]\(\s*(href)(?:\s+(title))?\s*\)/,reflink:/^!?\[(label)\]\[(ref)\]/,nolink:/^!?\[(ref)\](?:\[\])?/,reflinkSearch:"reflink|nolink(?!\\()",emStrong:{lDelim:/^(?:\*+(?:([punct_])|[^\s*]))|^_+(?:([punct*])|([^\s_]))/,rDelimAst:/^(?:[^_*\\]|\\.)*?\_\_(?:[^_*\\]|\\.)*?\*(?:[^_*\\]|\\.)*?(?=\_\_)|(?:[^*\\]|\\.)+(?=[^*])|[punct_](\*+)(?=[\s]|$)|(?:[^punct*_\s\\]|\\.)(\*+)(?=[punct_\s]|$)|[punct_\s](\*+)(?=[^punct*_\s])|[\s](\*+)(?=[punct_])|[punct_](\*+)(?=[punct_])|(?:[^punct*_\s\\]|\\.)(\*+)(?=[^punct*_\s])/,rDelimUnd:/^(?:[^_*\\]|\\.)*?\*\*(?:[^_*\\]|\\.)*?\_(?:[^_*\\]|\\.)*?(?=\*\*)|(?:[^_\\]|\\.)+(?=[^_])|[punct*](\_+)(?=[\s]|$)|(?:[^punct*_\s\\]|\\.)(\_+)(?=[punct*\s]|$)|[punct*\s](\_+)(?=[^punct*_\s])|[\s](\_+)(?=[punct*])|[punct*](\_+)(?=[punct*])/},code:/^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/,br:/^( {2,}|\\)\n(?!\s*$)/,del:b,text:/^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/,punctuation:/^([\spunctuation])/};function E(t){return t.replace(/---/g,"—").replace(/--/g,"–").replace(/(^|[-\u2014/(\[{"\s])'/g,"$1‘").replace(/'/g,"’").replace(/(^|[-\u2014/(\[{\u2018\s])"/g,"$1“").replace(/"/g,"”").replace(/\.{3}/g,"…")}function A(t){let e,n,i="";const s=t.length;for(e=0;e<s;e++)n=t.charCodeAt(e),Math.random()>.5&&(n="x"+n.toString(16)),i+="&#"+n+";";return i}$._punctuation="!\"#$%&'()+\\-.,/:;<=>?@\\[\\]`^{|}~",$.punctuation=d($.punctuation).replace(/punctuation/g,$._punctuation).getRegex(),$.blockSkip=/\[[^\]]*?\]\([^\)]*?\)|`[^`]*?`|<[^>]*?>/g,$.escapedEmSt=/(?:^|[^\\])(?:\\\\)*\\[*_]/g,$._comment=d(z._comment).replace("(?:--\x3e|$)","--\x3e").getRegex(),$.emStrong.lDelim=d($.emStrong.lDelim).replace(/punct/g,$._punctuation).getRegex(),$.emStrong.rDelimAst=d($.emStrong.rDelimAst,"g").replace(/punct/g,$._punctuation).getRegex(),$.emStrong.rDelimUnd=d($.emStrong.rDelimUnd,"g").replace(/punct/g,$._punctuation).getRegex(),$._escapes=/\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/g,$._scheme=/[a-zA-Z][a-zA-Z0-9+.-]{1,31}/,$._email=/[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/,$.autolink=d($.autolink).replace("scheme",$._scheme).replace("email",$._email).getRegex(),$._attribute=/\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/,$.tag=d($.tag).replace("comment",$._comment).replace("attribute",$._attribute).getRegex(),$._label=/(?:\[(?:\\.|[^\[\]\\])*\]|\\.|`[^`]*`|[^\[\]\\`])*?/,$._href=/<(?:\\.|[^\n<>\\])+>|[^\s\x00-\x1f]*/,$._title=/"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/,$.link=d($.link).replace("label",$._label).replace("href",$._href).replace("title",$._title).getRegex(),$.reflink=d($.reflink).replace("label",$._label).replace("ref",z._label).getRegex(),$.nolink=d($.nolink).replace("ref",z._label).getRegex(),$.reflinkSearch=d($.reflinkSearch,"g").replace("reflink",$.reflink).replace("nolink",$.nolink).getRegex(),$.normal={...$},$.pedantic={...$.normal,strong:{start:/^__|\*\*/,middle:/^__(?=\S)([\s\S]*?\S)__(?!_)|^\*\*(?=\S)([\s\S]*?\S)\*\*(?!\*)/,endAst:/\*\*(?!\*)/g,endUnd:/__(?!_)/g},em:{start:/^_|\*/,middle:/^()\*(?=\S)([\s\S]*?\S)\*(?!\*)|^_(?=\S)([\s\S]*?\S)_(?!_)/,endAst:/\*(?!\*)/g,endUnd:/_(?!_)/g},link:d(/^!?\[(label)\]\((.*?)\)/).replace("label",$._label).getRegex(),reflink:d(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label",$._label).getRegex()},$.gfm={...$.normal,escape:d($.escape).replace("])","~|])").getRegex(),_extended_email:/[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/,url:/^((?:ftp|https?):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/,_backpedal:/(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/,del:/^(~~?)(?=[^\s~])([\s\S]*?[^\s~])\1(?=[^~]|$)/,text:/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|https?:\/\/|ftp:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/},$.gfm.url=d($.gfm.url,"i").replace("email",$.gfm._extended_email).getRegex(),$.breaks={...$.gfm,br:d($.br).replace("{2,}","*").getRegex(),text:d($.gfm.text).replace("\\b_","\\b_| {2,}\\n").replace(/\{2,\}/g,"*").getRegex()};class R{constructor(t){this.tokens=[],this.tokens.links=Object.create(null),this.options=t||e,this.options.tokenizer=this.options.tokenizer||new _,this.tokenizer=this.options.tokenizer,this.tokenizer.options=this.options,this.tokenizer.lexer=this,this.inlineQueue=[],this.state={inLink:!1,inRawBlock:!1,top:!0};const n={block:z.normal,inline:$.normal};this.options.pedantic?(n.block=z.pedantic,n.inline=$.pedantic):this.options.gfm&&(n.block=z.gfm,this.options.breaks?n.inline=$.breaks:n.inline=$.gfm),this.tokenizer.rules=n}static get rules(){return{block:z,inline:$}}static lex(t,e){return new R(e).lex(t)}static lexInline(t,e){return new R(e).inlineTokens(t)}lex(t){let e;for(t=t.replace(/\r\n|\r/g,"\n"),this.blockTokens(t,this.tokens);e=this.inlineQueue.shift();)this.inlineTokens(e.src,e.tokens);return this.tokens}blockTokens(t,e=[]){let n,i,s,r;for(t=this.options.pedantic?t.replace(/\t/g,"    ").replace(/^ +$/gm,""):t.replace(/^( *)(\t+)/gm,((t,e,n)=>e+"    ".repeat(n.length)));t;)if(!(this.options.extensions&&this.options.extensions.block&&this.options.extensions.block.some((i=>!!(n=i.call({lexer:this},t,e))&&(t=t.substring(n.raw.length),e.push(n),!0)))))if(n=this.tokenizer.space(t))t=t.substring(n.raw.length),1===n.raw.length&&e.length>0?e[e.length-1].raw+="\n":e.push(n);else if(n=this.tokenizer.code(t))t=t.substring(n.raw.length),i=e[e.length-1],!i||"paragraph"!==i.type&&"text"!==i.type?e.push(n):(i.raw+="\n"+n.raw,i.text+="\n"+n.text,this.inlineQueue[this.inlineQueue.length-1].src=i.text);else if(n=this.tokenizer.fences(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.heading(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.hr(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.blockquote(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.list(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.html(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.def(t))t=t.substring(n.raw.length),i=e[e.length-1],!i||"paragraph"!==i.type&&"text"!==i.type?this.tokens.links[n.tag]||(this.tokens.links[n.tag]={href:n.href,title:n.title}):(i.raw+="\n"+n.raw,i.text+="\n"+n.raw,this.inlineQueue[this.inlineQueue.length-1].src=i.text);else if(n=this.tokenizer.table(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.lheading(t))t=t.substring(n.raw.length),e.push(n);else{if(s=t,this.options.extensions&&this.options.extensions.startBlock){let e=1/0;const n=t.slice(1);let i;this.options.extensions.startBlock.forEach((function(t){i=t.call({lexer:this},n),"number"==typeof i&&i>=0&&(e=Math.min(e,i))})),e<1/0&&e>=0&&(s=t.substring(0,e+1))}if(this.state.top&&(n=this.tokenizer.paragraph(s)))i=e[e.length-1],r&&"paragraph"===i.type?(i.raw+="\n"+n.raw,i.text+="\n"+n.text,this.inlineQueue.pop(),this.inlineQueue[this.inlineQueue.length-1].src=i.text):e.push(n),r=s.length!==t.length,t=t.substring(n.raw.length);else if(n=this.tokenizer.text(t))t=t.substring(n.raw.length),i=e[e.length-1],i&&"text"===i.type?(i.raw+="\n"+n.raw,i.text+="\n"+n.text,this.inlineQueue.pop(),this.inlineQueue[this.inlineQueue.length-1].src=i.text):e.push(n);else if(t){const e="Infinite loop on byte: "+t.charCodeAt(0);if(this.options.silent){console.error(e);break}throw new Error(e)}}return this.state.top=!0,e}inline(t,e=[]){return this.inlineQueue.push({src:t,tokens:e}),e}inlineTokens(t,e=[]){let n,i,s,r,a,o,l=t;if(this.tokens.links){const t=Object.keys(this.tokens.links);if(t.length>0)for(;null!=(r=this.tokenizer.rules.inline.reflinkSearch.exec(l));)t.includes(r[0].slice(r[0].lastIndexOf("[")+1,-1))&&(l=l.slice(0,r.index)+"["+S("a",r[0].length-2)+"]"+l.slice(this.tokenizer.rules.inline.reflinkSearch.lastIndex))}for(;null!=(r=this.tokenizer.rules.inline.blockSkip.exec(l));)l=l.slice(0,r.index)+"["+S("a",r[0].length-2)+"]"+l.slice(this.tokenizer.rules.inline.blockSkip.lastIndex);for(;null!=(r=this.tokenizer.rules.inline.escapedEmSt.exec(l));)l=l.slice(0,r.index+r[0].length-2)+"++"+l.slice(this.tokenizer.rules.inline.escapedEmSt.lastIndex),this.tokenizer.rules.inline.escapedEmSt.lastIndex--;for(;t;)if(a||(o=""),a=!1,!(this.options.extensions&&this.options.extensions.inline&&this.options.extensions.inline.some((i=>!!(n=i.call({lexer:this},t,e))&&(t=t.substring(n.raw.length),e.push(n),!0)))))if(n=this.tokenizer.escape(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.tag(t))t=t.substring(n.raw.length),i=e[e.length-1],i&&"text"===n.type&&"text"===i.type?(i.raw+=n.raw,i.text+=n.text):e.push(n);else if(n=this.tokenizer.link(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.reflink(t,this.tokens.links))t=t.substring(n.raw.length),i=e[e.length-1],i&&"text"===n.type&&"text"===i.type?(i.raw+=n.raw,i.text+=n.text):e.push(n);else if(n=this.tokenizer.emStrong(t,l,o))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.codespan(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.br(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.del(t))t=t.substring(n.raw.length),e.push(n);else if(n=this.tokenizer.autolink(t,A))t=t.substring(n.raw.length),e.push(n);else if(this.state.inLink||!(n=this.tokenizer.url(t,A))){if(s=t,this.options.extensions&&this.options.extensions.startInline){let e=1/0;const n=t.slice(1);let i;this.options.extensions.startInline.forEach((function(t){i=t.call({lexer:this},n),"number"==typeof i&&i>=0&&(e=Math.min(e,i))})),e<1/0&&e>=0&&(s=t.substring(0,e+1))}if(n=this.tokenizer.inlineText(s,E))t=t.substring(n.raw.length),"_"!==n.raw.slice(-1)&&(o=n.raw.slice(-1)),a=!0,i=e[e.length-1],i&&"text"===i.type?(i.raw+=n.raw,i.text+=n.text):e.push(n);else if(t){const e="Infinite loop on byte: "+t.charCodeAt(0);if(this.options.silent){console.error(e);break}throw new Error(e)}}else t=t.substring(n.raw.length),e.push(n);return e}}class L{constructor(t){this.options=t||e}code(t,e,n){const i=(e||"").match(/\S*/)[0];if(this.options.highlight){const e=this.options.highlight(t,i);null!=e&&e!==t&&(n=!0,t=e)}return t=t.replace(/\n$/,"")+"\n",i?'<pre><code class="'+this.options.langPrefix+l(i)+'">'+(n?t:l(t,!0))+"</code></pre>\n":"<pre><code>"+(n?t:l(t,!0))+"</code></pre>\n"}blockquote(t){return`<blockquote>\n${t}</blockquote>\n`}html(t){return t}heading(t,e,n,i){if(this.options.headerIds){return`<h${e} id="${this.options.headerPrefix+i.slug(n)}">${t}</h${e}>\n`}return`<h${e}>${t}</h${e}>\n`}hr(){return this.options.xhtml?"<hr/>\n":"<hr>\n"}list(t,e,n){const i=e?"ol":"ul";return"<"+i+(e&&1!==n?' start="'+n+'"':"")+">\n"+t+"</"+i+">\n"}listitem(t){return`<li>${t}</li>\n`}checkbox(t){return"<input "+(t?'checked="" ':"")+'disabled="" type="checkbox"'+(this.options.xhtml?" /":"")+"> "}paragraph(t){return`<p>${t}</p>\n`}table(t,e){return e&&(e=`<tbody>${e}</tbody>`),"<table>\n<thead>\n"+t+"</thead>\n"+e+"</table>\n"}tablerow(t){return`<tr>\n${t}</tr>\n`}tablecell(t,e){const n=e.header?"th":"td";return(e.align?`<${n} align="${e.align}">`:`<${n}>`)+t+`</${n}>\n`}strong(t){return`<strong>${t}</strong>`}em(t){return`<em>${t}</em>`}codespan(t){return`<code>${t}</code>`}br(){return this.options.xhtml?"<br/>":"<br>"}del(t){return`<del>${t}</del>`}link(t,e,n){if(null===(t=m(this.options.sanitize,this.options.baseUrl,t)))return n;let i='<a href="'+t+'"';return e&&(i+=' title="'+e+'"'),i+=">"+n+"</a>",i}image(t,e,n){if(null===(t=m(this.options.sanitize,this.options.baseUrl,t)))return n;let i=`<img src="${t}" alt="${n}"`;return e&&(i+=` title="${e}"`),i+=this.options.xhtml?"/>":">",i}text(t){return t}}class I{strong(t){return t}em(t){return t}codespan(t){return t}del(t){return t}html(t){return t}text(t){return t}link(t,e,n){return""+n}image(t,e,n){return""+n}br(){return""}}class M{constructor(){this.seen={}}serialize(t){return t.toLowerCase().trim().replace(/<[!\/a-z].*?>/gi,"").replace(/[\u2000-\u206F\u2E00-\u2E7F\\'!"#$%&()*+,./:;<=>?@[\]^`{|}~]/g,"").replace(/\s/g,"-")}getNextSafeSlug(t,e){let n=t,i=0;if(this.seen.hasOwnProperty(n)){i=this.seen[t];do{i++,n=t+"-"+i}while(this.seen.hasOwnProperty(n))}return e||(this.seen[t]=i,this.seen[n]=0),n}slug(t,e={}){const n=this.serialize(t);return this.getNextSafeSlug(n,e.dryrun)}}class C{constructor(t){this.options=t||e,this.options.renderer=this.options.renderer||new L,this.renderer=this.options.renderer,this.renderer.options=this.options,this.textRenderer=new I,this.slugger=new M}static parse(t,e){return new C(e).parse(t)}static parseInline(t,e){return new C(e).parseInline(t)}parse(t,e=!0){let n,i,s,r,a,o,l,c,u,d,h,g,m,f,k,w,x,b,y,v="";const S=t.length;for(n=0;n<S;n++)if(d=t[n],this.options.extensions&&this.options.extensions.renderers&&this.options.extensions.renderers[d.type]&&(y=this.options.extensions.renderers[d.type].call({parser:this},d),!1!==y||!["space","hr","heading","code","table","blockquote","list","html","paragraph","text"].includes(d.type)))v+=y||"";else switch(d.type){case"space":continue;case"hr":v+=this.renderer.hr();continue;case"heading":v+=this.renderer.heading(this.parseInline(d.tokens),d.depth,p(this.parseInline(d.tokens,this.textRenderer)),this.slugger);continue;case"code":v+=this.renderer.code(d.text,d.lang,d.escaped);continue;case"table":for(c="",l="",r=d.header.length,i=0;i<r;i++)l+=this.renderer.tablecell(this.parseInline(d.header[i].tokens),{header:!0,align:d.align[i]});for(c+=this.renderer.tablerow(l),u="",r=d.rows.length,i=0;i<r;i++){for(o=d.rows[i],l="",a=o.length,s=0;s<a;s++)l+=this.renderer.tablecell(this.parseInline(o[s].tokens),{header:!1,align:d.align[s]});u+=this.renderer.tablerow(l)}v+=this.renderer.table(c,u);continue;case"blockquote":u=this.parse(d.tokens),v+=this.renderer.blockquote(u);continue;case"list":for(h=d.ordered,g=d.start,m=d.loose,r=d.items.length,u="",i=0;i<r;i++)k=d.items[i],w=k.checked,x=k.task,f="",k.task&&(b=this.renderer.checkbox(w),m?k.tokens.length>0&&"paragraph"===k.tokens[0].type?(k.tokens[0].text=b+" "+k.tokens[0].text,k.tokens[0].tokens&&k.tokens[0].tokens.length>0&&"text"===k.tokens[0].tokens[0].type&&(k.tokens[0].tokens[0].text=b+" "+k.tokens[0].tokens[0].text)):k.tokens.unshift({type:"text",text:b}):f+=b),f+=this.parse(k.tokens,m),u+=this.renderer.listitem(f,x,w);v+=this.renderer.list(u,h,g);continue;case"html":v+=this.renderer.html(d.text);continue;case"paragraph":v+=this.renderer.paragraph(this.parseInline(d.tokens));continue;case"text":for(u=d.tokens?this.parseInline(d.tokens):d.text;n+1<S&&"text"===t[n+1].type;)d=t[++n],u+="\n"+(d.tokens?this.parseInline(d.tokens):d.text);v+=e?this.renderer.paragraph(u):u;continue;default:{const t='Token with "'+d.type+'" type was not found.';if(this.options.silent)return void console.error(t);throw new Error(t)}}return v}parseInline(t,e){e=e||this.renderer;let n,i,s,r="";const a=t.length;for(n=0;n<a;n++)if(i=t[n],this.options.extensions&&this.options.extensions.renderers&&this.options.extensions.renderers[i.type]&&(s=this.options.extensions.renderers[i.type].call({parser:this},i),!1!==s||!["escape","html","link","image","strong","em","codespan","br","del","text"].includes(i.type)))r+=s||"";else switch(i.type){case"escape":case"text":r+=e.text(i.text);break;case"html":r+=e.html(i.text);break;case"link":r+=e.link(i.href,i.title,this.parseInline(i.tokens,e));break;case"image":r+=e.image(i.href,i.title,i.text);break;case"strong":r+=e.strong(this.parseInline(i.tokens,e));break;case"em":r+=e.em(this.parseInline(i.tokens,e));break;case"codespan":r+=e.codespan(i.text);break;case"br":r+=e.br();break;case"del":r+=e.del(this.parseInline(i.tokens,e));break;default:{const t='Token with "'+i.type+'" type was not found.';if(this.options.silent)return void console.error(t);throw new Error(t)}}return r}}class q{constructor(t){this.options=t||e}static passThroughHooks=new Set(["preprocess","postprocess"]);preprocess(t){return t}postprocess(t){return t}}function P(t,e){return(n,i,s)=>{"function"==typeof i&&(s=i,i=null);const r={...i},a=function(t,e,n){return i=>{if(i.message+="\nPlease report this to https://github.com/markedjs/marked.",t){const t="<p>An error occurred:</p><pre>"+l(i.message+"",!0)+"</pre>";return e?Promise.resolve(t):n?void n(null,t):t}if(e)return Promise.reject(i);if(!n)throw i;n(i)}}((i={...N.defaults,...r}).silent,i.async,s);if(null==n)return a(new Error("marked(): input parameter is undefined or null"));if("string"!=typeof n)return a(new Error("marked(): input parameter is of type "+Object.prototype.toString.call(n)+", string expected"));if(function(t){t&&t.sanitize&&!t.silent&&console.warn("marked(): sanitize and sanitizer parameters are deprecated since version 0.7.0, should not be used and will be removed in the future. Read more here: https://marked.js.org/#/USING_ADVANCED.md#options")}(i),i.hooks&&(i.hooks.options=i),s){const r=i.highlight;let o;try{i.hooks&&(n=i.hooks.preprocess(n)),o=t(n,i)}catch(t){return a(t)}const l=function(t){let n;if(!t)try{i.walkTokens&&N.walkTokens(o,i.walkTokens),n=e(o,i),i.hooks&&(n=i.hooks.postprocess(n))}catch(e){t=e}return i.highlight=r,t?a(t):s(null,n)};if(!r||r.length<3)return l();if(delete i.highlight,!o.length)return l();let c=0;return N.walkTokens(o,(function(t){"code"===t.type&&(c++,setTimeout((()=>{r(t.text,t.lang,(function(e,n){if(e)return l(e);null!=n&&n!==t.text&&(t.text=n,t.escaped=!0),c--,0===c&&l()}))}),0))})),void(0===c&&l())}if(i.async)return Promise.resolve(i.hooks?i.hooks.preprocess(n):n).then((e=>t(e,i))).then((t=>i.walkTokens?Promise.all(N.walkTokens(t,i.walkTokens)).then((()=>t)):t)).then((t=>e(t,i))).then((t=>i.hooks?i.hooks.postprocess(t):t)).catch(a);try{i.hooks&&(n=i.hooks.preprocess(n));const s=t(n,i);i.walkTokens&&N.walkTokens(s,i.walkTokens);let r=e(s,i);return i.hooks&&(r=i.hooks.postprocess(r)),r}catch(t){return a(t)}}}function N(t,e,n){return P(R.lex,C.parse)(t,e,n)}N.options=N.setOptions=function(t){var n;return N.defaults={...N.defaults,...t},n=N.defaults,e=n,N},N.getDefaults=t,N.defaults=e,N.use=function(...t){const e=N.defaults.extensions||{renderers:{},childTokens:{}};t.forEach((t=>{const n={...t};if(n.async=N.defaults.async||n.async||!1,t.extensions&&(t.extensions.forEach((t=>{if(!t.name)throw new Error("extension name required");if(t.renderer){const n=e.renderers[t.name];e.renderers[t.name]=n?function(...e){let i=t.renderer.apply(this,e);return!1===i&&(i=n.apply(this,e)),i}:t.renderer}if(t.tokenizer){if(!t.level||"block"!==t.level&&"inline"!==t.level)throw new Error("extension level must be 'block' or 'inline'");e[t.level]?e[t.level].unshift(t.tokenizer):e[t.level]=[t.tokenizer],t.start&&("block"===t.level?e.startBlock?e.startBlock.push(t.start):e.startBlock=[t.start]:"inline"===t.level&&(e.startInline?e.startInline.push(t.start):e.startInline=[t.start]))}t.childTokens&&(e.childTokens[t.name]=t.childTokens)})),n.extensions=e),t.renderer){const e=N.defaults.renderer||new L;for(const n in t.renderer){const i=e[n];e[n]=(...s)=>{let r=t.renderer[n].apply(e,s);return!1===r&&(r=i.apply(e,s)),r}}n.renderer=e}if(t.tokenizer){const e=N.defaults.tokenizer||new _;for(const n in t.tokenizer){const i=e[n];e[n]=(...s)=>{let r=t.tokenizer[n].apply(e,s);return!1===r&&(r=i.apply(e,s)),r}}n.tokenizer=e}if(t.hooks){const e=N.defaults.hooks||new q;for(const n in t.hooks){const i=e[n];q.passThroughHooks.has(n)?e[n]=s=>{if(N.defaults.async)return Promise.resolve(t.hooks[n].call(e,s)).then((t=>i.call(e,t)));const r=t.hooks[n].call(e,s);return i.call(e,r)}:e[n]=(...s)=>{let r=t.hooks[n].apply(e,s);return!1===r&&(r=i.apply(e,s)),r}}n.hooks=e}if(t.walkTokens){const e=N.defaults.walkTokens;n.walkTokens=function(n){let i=[];return i.push(t.walkTokens.call(this,n)),e&&(i=i.concat(e.call(this,n))),i}}N.setOptions(n)}))},N.walkTokens=function(t,e){let n=[];for(const i of t)switch(n=n.concat(e.call(N,i)),i.type){case"table":for(const t of i.header)n=n.concat(N.walkTokens(t.tokens,e));for(const t of i.rows)for(const i of t)n=n.concat(N.walkTokens(i.tokens,e));break;case"list":n=n.concat(N.walkTokens(i.items,e));break;default:N.defaults.extensions&&N.defaults.extensions.childTokens&&N.defaults.extensions.childTokens[i.type]?N.defaults.extensions.childTokens[i.type].forEach((function(t){n=n.concat(N.walkTokens(i[t],e))})):i.tokens&&(n=n.concat(N.walkTokens(i.tokens,e)))}return n},N.parseInline=P(R.lexInline,C.parseInline),N.Parser=C,N.parser=C.parse,N.Renderer=L,N.TextRenderer=I,N.Lexer=R,N.lexer=R.lex,N.Tokenizer=_,N.Slugger=M,N.Hooks=q,N.parse=N,N.options,N.setOptions,N.use,N.walkTokens,N.parseInline,C.parse,R.lex;return()=>{let t,e,n=null;function i(){if(n&&!n.closed)n.focus();else{if(n=window.open("about:blank","reveal.js - Notes","width=1100,height=700"),n.marked=N,n.document.write("\x3c!--\n\tNOTE: You need to build the notes plugin after making changes to this file.\n--\x3e\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\n\t\t<title>reveal.js - Speaker View</title>\n\n\t\t<style>\n\t\t\tbody {\n\t\t\t\tfont-family: Helvetica;\n\t\t\t\tfont-size: 18px;\n\t\t\t}\n\n\t\t\t#current-slide,\n\t\t\t#upcoming-slide,\n\t\t\t#speaker-controls {\n\t\t\t\tpadding: 6px;\n\t\t\t\tbox-sizing: border-box;\n\t\t\t\t-moz-box-sizing: border-box;\n\t\t\t}\n\n\t\t\t#current-slide iframe,\n\t\t\t#upcoming-slide iframe {\n\t\t\t\twidth: 100%;\n\t\t\t\theight: 100%;\n\t\t\t\tborder: 1px solid #ddd;\n\t\t\t}\n\n\t\t\t#current-slide .label,\n\t\t\t#upcoming-slide .label {\n\t\t\t\tposition: absolute;\n\t\t\t\ttop: 10px;\n\t\t\t\tleft: 10px;\n\t\t\t\tz-index: 2;\n\t\t\t}\n\n\t\t\t#connection-status {\n\t\t\t\tposition: absolute;\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 0;\n\t\t\t\twidth: 100%;\n\t\t\t\theight: 100%;\n\t\t\t\tz-index: 20;\n\t\t\t\tpadding: 30% 20% 20% 20%;\n\t\t\t\tfont-size: 18px;\n\t\t\t\tcolor: #222;\n\t\t\t\tbackground: #fff;\n\t\t\t\ttext-align: center;\n\t\t\t\tbox-sizing: border-box;\n\t\t\t\tline-height: 1.4;\n\t\t\t}\n\n\t\t\t.overlay-element {\n\t\t\t\theight: 34px;\n\t\t\t\tline-height: 34px;\n\t\t\t\tpadding: 0 10px;\n\t\t\t\ttext-shadow: none;\n\t\t\t\tbackground: rgba( 220, 220, 220, 0.8 );\n\t\t\t\tcolor: #222;\n\t\t\t\tfont-size: 14px;\n\t\t\t}\n\n\t\t\t.overlay-element.interactive:hover {\n\t\t\t\tbackground: rgba( 220, 220, 220, 1 );\n\t\t\t}\n\n\t\t\t#current-slide {\n\t\t\t\tposition: absolute;\n\t\t\t\twidth: 60%;\n\t\t\t\theight: 100%;\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 0;\n\t\t\t\tpadding-right: 0;\n\t\t\t}\n\n\t\t\t#upcoming-slide {\n\t\t\t\tposition: absolute;\n\t\t\t\twidth: 40%;\n\t\t\t\theight: 40%;\n\t\t\t\tright: 0;\n\t\t\t\ttop: 0;\n\t\t\t}\n\n\t\t\t/* Speaker controls */\n\t\t\t#speaker-controls {\n\t\t\t\tposition: absolute;\n\t\t\t\ttop: 40%;\n\t\t\t\tright: 0;\n\t\t\t\twidth: 40%;\n\t\t\t\theight: 60%;\n\t\t\t\toverflow: auto;\n\t\t\t\tfont-size: 18px;\n\t\t\t}\n\n\t\t\t\t.speaker-controls-time.hidden,\n\t\t\t\t.speaker-controls-notes.hidden {\n\t\t\t\t\tdisplay: none;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .label,\n\t\t\t\t.speaker-controls-pace .label,\n\t\t\t\t.speaker-controls-notes .label {\n\t\t\t\t\ttext-transform: uppercase;\n\t\t\t\t\tfont-weight: normal;\n\t\t\t\t\tfont-size: 0.66em;\n\t\t\t\t\tcolor: #666;\n\t\t\t\t\tmargin: 0;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time, .speaker-controls-pace {\n\t\t\t\t\tborder-bottom: 1px solid rgba( 200, 200, 200, 0.5 );\n\t\t\t\t\tmargin-bottom: 10px;\n\t\t\t\t\tpadding: 10px 16px;\n\t\t\t\t\tpadding-bottom: 20px;\n\t\t\t\t\tcursor: pointer;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .reset-button {\n\t\t\t\t\topacity: 0;\n\t\t\t\t\tfloat: right;\n\t\t\t\t\tcolor: #666;\n\t\t\t\t\ttext-decoration: none;\n\t\t\t\t}\n\t\t\t\t.speaker-controls-time:hover .reset-button {\n\t\t\t\t\topacity: 1;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .timer,\n\t\t\t\t.speaker-controls-time .clock {\n\t\t\t\t\twidth: 50%;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .timer,\n\t\t\t\t.speaker-controls-time .clock,\n\t\t\t\t.speaker-controls-time .pacing .hours-value,\n\t\t\t\t.speaker-controls-time .pacing .minutes-value,\n\t\t\t\t.speaker-controls-time .pacing .seconds-value {\n\t\t\t\t\tfont-size: 1.9em;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .timer {\n\t\t\t\t\tfloat: left;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .clock {\n\t\t\t\t\tfloat: right;\n\t\t\t\t\ttext-align: right;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time span.mute {\n\t\t\t\t\topacity: 0.3;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .pacing-title {\n\t\t\t\t\tmargin-top: 5px;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .pacing.ahead {\n\t\t\t\t\tcolor: blue;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .pacing.on-track {\n\t\t\t\t\tcolor: green;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-time .pacing.behind {\n\t\t\t\t\tcolor: red;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-notes {\n\t\t\t\t\tpadding: 10px 16px;\n\t\t\t\t}\n\n\t\t\t\t.speaker-controls-notes .value {\n\t\t\t\t\tmargin-top: 5px;\n\t\t\t\t\tline-height: 1.4;\n\t\t\t\t\tfont-size: 1.2em;\n\t\t\t\t}\n\n\t\t\t/* Layout selector */\n\t\t\t#speaker-layout {\n\t\t\t\tposition: absolute;\n\t\t\t\ttop: 10px;\n\t\t\t\tright: 10px;\n\t\t\t\tcolor: #222;\n\t\t\t\tz-index: 10;\n\t\t\t}\n\t\t\t\t#speaker-layout select {\n\t\t\t\t\tposition: absolute;\n\t\t\t\t\twidth: 100%;\n\t\t\t\t\theight: 100%;\n\t\t\t\t\ttop: 0;\n\t\t\t\t\tleft: 0;\n\t\t\t\t\tborder: 0;\n\t\t\t\t\tbox-shadow: 0;\n\t\t\t\t\tcursor: pointer;\n\t\t\t\t\topacity: 0;\n\n\t\t\t\t\tfont-size: 1em;\n\t\t\t\t\tbackground-color: transparent;\n\n\t\t\t\t\t-moz-appearance: none;\n\t\t\t\t\t-webkit-appearance: none;\n\t\t\t\t\t-webkit-tap-highlight-color: rgba(0, 0, 0, 0);\n\t\t\t\t}\n\n\t\t\t\t#speaker-layout select:focus {\n\t\t\t\t\toutline: none;\n\t\t\t\t\tbox-shadow: none;\n\t\t\t\t}\n\n\t\t\t.clear {\n\t\t\t\tclear: both;\n\t\t\t}\n\n\t\t\t/* Speaker layout: Wide */\n\t\t\tbody[data-speaker-layout=\"wide\"] #current-slide,\n\t\t\tbody[data-speaker-layout=\"wide\"] #upcoming-slide {\n\t\t\t\twidth: 50%;\n\t\t\t\theight: 45%;\n\t\t\t\tpadding: 6px;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"wide\"] #current-slide {\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 0;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"wide\"] #upcoming-slide {\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 50%;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"wide\"] #speaker-controls {\n\t\t\t\ttop: 45%;\n\t\t\t\tleft: 0;\n\t\t\t\twidth: 100%;\n\t\t\t\theight: 50%;\n\t\t\t\tfont-size: 1.25em;\n\t\t\t}\n\n\t\t\t/* Speaker layout: Tall */\n\t\t\tbody[data-speaker-layout=\"tall\"] #current-slide,\n\t\t\tbody[data-speaker-layout=\"tall\"] #upcoming-slide {\n\t\t\t\twidth: 45%;\n\t\t\t\theight: 50%;\n\t\t\t\tpadding: 6px;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"tall\"] #current-slide {\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 0;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"tall\"] #upcoming-slide {\n\t\t\t\ttop: 50%;\n\t\t\t\tleft: 0;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"tall\"] #speaker-controls {\n\t\t\t\tpadding-top: 40px;\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 45%;\n\t\t\t\twidth: 55%;\n\t\t\t\theight: 100%;\n\t\t\t\tfont-size: 1.25em;\n\t\t\t}\n\n\t\t\t/* Speaker layout: Notes only */\n\t\t\tbody[data-speaker-layout=\"notes-only\"] #current-slide,\n\t\t\tbody[data-speaker-layout=\"notes-only\"] #upcoming-slide {\n\t\t\t\tdisplay: none;\n\t\t\t}\n\n\t\t\tbody[data-speaker-layout=\"notes-only\"] #speaker-controls {\n\t\t\t\tpadding-top: 40px;\n\t\t\t\ttop: 0;\n\t\t\t\tleft: 0;\n\t\t\t\twidth: 100%;\n\t\t\t\theight: 100%;\n\t\t\t\tfont-size: 1.25em;\n\t\t\t}\n\n\t\t\t@media screen and (max-width: 1080px) {\n\t\t\t\tbody[data-speaker-layout=\"default\"] #speaker-controls {\n\t\t\t\t\tfont-size: 16px;\n\t\t\t\t}\n\t\t\t}\n\n\t\t\t@media screen and (max-width: 900px) {\n\t\t\t\tbody[data-speaker-layout=\"default\"] #speaker-controls {\n\t\t\t\t\tfont-size: 14px;\n\t\t\t\t}\n\t\t\t}\n\n\t\t\t@media screen and (max-width: 800px) {\n\t\t\t\tbody[data-speaker-layout=\"default\"] #speaker-controls {\n\t\t\t\t\tfont-size: 12px;\n\t\t\t\t}\n\t\t\t}\n\n\t\t</style>\n\t</head>\n\n\t<body>\n\n\t\t<div id=\"connection-status\">Loading speaker view...</div>\n\n\t\t<div id=\"current-slide\"></div>\n\t\t<div id=\"upcoming-slide\"><span class=\"overlay-element label\">Upcoming</span></div>\n\t\t<div id=\"speaker-controls\">\n\t\t\t<div class=\"speaker-controls-time\">\n\t\t\t\t<h4 class=\"label\">Time <span class=\"reset-button\">Click to Reset</span></h4>\n\t\t\t\t<div class=\"clock\">\n\t\t\t\t\t<span class=\"clock-value\">0:00 AM</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"timer\">\n\t\t\t\t\t<span class=\"hours-value\">00</span><span class=\"minutes-value\">:00</span><span class=\"seconds-value\">:00</span>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"clear\"></div>\n\n\t\t\t\t<h4 class=\"label pacing-title\" style=\"display: none\">Pacing – Time to finish current slide</h4>\n\t\t\t\t<div class=\"pacing\" style=\"display: none\">\n\t\t\t\t\t<span class=\"hours-value\">00</span><span class=\"minutes-value\">:00</span><span class=\"seconds-value\">:00</span>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"speaker-controls-notes hidden\">\n\t\t\t\t<h4 class=\"label\">Notes</h4>\n\t\t\t\t<div class=\"value\"></div>\n\t\t\t</div>\n\t\t</div>\n\t\t<div id=\"speaker-layout\" class=\"overlay-element interactive\">\n\t\t\t<span class=\"speaker-layout-label\"></span>\n\t\t\t<select class=\"speaker-layout-dropdown\"></select>\n\t\t</div>\n\n\t\t<script>\n\n\t\t\t(function() {\n\n\t\t\t\tvar notes,\n\t\t\t\t\tnotesValue,\n\t\t\t\t\tcurrentState,\n\t\t\t\t\tcurrentSlide,\n\t\t\t\t\tupcomingSlide,\n\t\t\t\t\tlayoutLabel,\n\t\t\t\t\tlayoutDropdown,\n\t\t\t\t\tpendingCalls = {},\n\t\t\t\t\tlastRevealApiCallId = 0,\n\t\t\t\t\tconnected = false\n\n\t\t\t\tvar connectionStatus = document.querySelector( '#connection-status' );\n\n\t\t\t\tvar SPEAKER_LAYOUTS = {\n\t\t\t\t\t'default': 'Default',\n\t\t\t\t\t'wide': 'Wide',\n\t\t\t\t\t'tall': 'Tall',\n\t\t\t\t\t'notes-only': 'Notes only'\n\t\t\t\t};\n\n\t\t\t\tsetupLayout();\n\n\t\t\t\tlet openerOrigin;\n\n\t\t\t\ttry {\n\t\t\t\t\topenerOrigin = window.opener.location.origin;\n\t\t\t\t}\n\t\t\t\tcatch ( error ) { console.warn( error ) }\n\n\t\t\t\t// In order to prevent XSS, the speaker view will only run if its\n\t\t\t\t// opener has the same origin as itself\n\t\t\t\tif( window.location.origin !== openerOrigin ) {\n\t\t\t\t\tconnectionStatus.innerHTML = 'Cross origin error.<br>The speaker window can only be opened from the same origin.';\n\t\t\t\t\treturn;\n\t\t\t\t}\n\n\t\t\t\tvar connectionTimeout = setTimeout( function() {\n\t\t\t\t\tconnectionStatus.innerHTML = 'Error connecting to main window.<br>Please try closing and reopening the speaker view.';\n\t\t\t\t}, 5000 );\n\n\t\t\t\twindow.addEventListener( 'message', function( event ) {\n\n\t\t\t\t\t// Validate the origin of all messages to avoid parsing messages\n\t\t\t\t\t// that aren't meant for us. Ignore when running off file:// so\n\t\t\t\t\t// that the speaker view continues to work without a web server.\n\t\t\t\t\tif( window.location.origin !== event.origin && window.location.origin !== 'file://' ) {\n\t\t\t\t\t\treturn\n\t\t\t\t\t}\n\n\t\t\t\t\tclearTimeout( connectionTimeout );\n\t\t\t\t\tconnectionStatus.style.display = 'none';\n\n\t\t\t\t\tvar data = JSON.parse( event.data );\n\n\t\t\t\t\t// The overview mode is only useful to the reveal.js instance\n\t\t\t\t\t// where navigation occurs so we don't sync it\n\t\t\t\t\tif( data.state ) delete data.state.overview;\n\n\t\t\t\t\t// Messages sent by the notes plugin inside of the main window\n\t\t\t\t\tif( data && data.namespace === 'reveal-notes' ) {\n\t\t\t\t\t\tif( data.type === 'connect' ) {\n\t\t\t\t\t\t\thandleConnectMessage( data );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse if( data.type === 'state' ) {\n\t\t\t\t\t\t\thandleStateMessage( data );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse if( data.type === 'return' ) {\n\t\t\t\t\t\t\tpendingCalls[data.callId](data.result);\n\t\t\t\t\t\t\tdelete pendingCalls[data.callId];\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t\t// Messages sent by the reveal.js inside of the current slide preview\n\t\t\t\t\telse if( data && data.namespace === 'reveal' ) {\n\t\t\t\t\t\tconst supportedEvents = [\n\t\t\t\t\t\t\t'slidechanged',\n\t\t\t\t\t\t\t'fragmentshown',\n\t\t\t\t\t\t\t'fragmenthidden',\n\t\t\t\t\t\t\t'paused',\n\t\t\t\t\t\t\t'resumed',\n\t\t\t\t\t\t\t'previewiframe',\n\t\t\t\t\t\t\t'previewimage',\n\t\t\t\t\t\t\t'previewvideo',\n\t\t\t\t\t\t\t'closeoverlay'\n\t\t\t\t\t\t];\n\n\t\t\t\t\t\tif( /ready/.test( data.eventName ) ) {\n\t\t\t\t\t\t\t// Send a message back to notify that the handshake is complete\n\t\t\t\t\t\t\twindow.opener.postMessage( JSON.stringify({ namespace: 'reveal-notes', type: 'connected'} ), '*' );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse if( supportedEvents.includes( data.eventName ) && currentState !== JSON.stringify( data.state ) ) {\n\t\t\t\t\t\t\tdispatchStateToMainWindow( data.state );\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\n\t\t\t\t} );\n\n\t\t\t\t/**\n\t\t\t\t * Updates the presentation in the main window to match the state\n\t\t\t\t * of the presentation in the notes window.\n\t\t\t\t */\n\t\t\t\tconst dispatchStateToMainWindow = debounce(( state ) => {\n\t\t\t\t\twindow.opener.postMessage( JSON.stringify({ method: 'setState', args: [ state ]} ), '*' );\n\t\t\t\t}, 500);\n\n\t\t\t\t/**\n\t\t\t\t * Asynchronously calls the Reveal.js API of the main frame.\n\t\t\t\t */\n\t\t\t\tfunction callRevealApi( methodName, methodArguments, callback ) {\n\n\t\t\t\t\tvar callId = ++lastRevealApiCallId;\n\t\t\t\t\tpendingCalls[callId] = callback;\n\t\t\t\t\twindow.opener.postMessage( JSON.stringify( {\n\t\t\t\t\t\tnamespace: 'reveal-notes',\n\t\t\t\t\t\ttype: 'call',\n\t\t\t\t\t\tcallId: callId,\n\t\t\t\t\t\tmethodName: methodName,\n\t\t\t\t\t\targuments: methodArguments\n\t\t\t\t\t} ), '*' );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Called when the main window is trying to establish a\n\t\t\t\t * connection.\n\t\t\t\t */\n\t\t\t\tfunction handleConnectMessage( data ) {\n\n\t\t\t\t\tif( connected === false ) {\n\t\t\t\t\t\tconnected = true;\n\n\t\t\t\t\t\tsetupIframes( data );\n\t\t\t\t\t\tsetupKeyboard();\n\t\t\t\t\t\tsetupNotes();\n\t\t\t\t\t\tsetupTimer();\n\t\t\t\t\t\tsetupHeartbeat();\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Called when the main window sends an updated state.\n\t\t\t\t */\n\t\t\t\tfunction handleStateMessage( data ) {\n\n\t\t\t\t\t// Store the most recently set state to avoid circular loops\n\t\t\t\t\t// applying the same state\n\t\t\t\t\tcurrentState = JSON.stringify( data.state );\n\n\t\t\t\t\t// No need for updating the notes in case of fragment changes\n\t\t\t\t\tif ( data.notes ) {\n\t\t\t\t\t\tnotes.classList.remove( 'hidden' );\n\t\t\t\t\t\tnotesValue.style.whiteSpace = data.whitespace;\n\t\t\t\t\t\tif( data.markdown ) {\n\t\t\t\t\t\t\tnotesValue.innerHTML = marked( data.notes );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse {\n\t\t\t\t\t\t\tnotesValue.innerHTML = data.notes;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t\telse {\n\t\t\t\t\t\tnotes.classList.add( 'hidden' );\n\t\t\t\t\t}\n\n\t\t\t\t\t// Don't show lightboxes in the upcoming slide\n\t\t\t\t\tconst { previewVideo, previewImage, previewIframe, ...upcomingState } = data.state;\n\n\t\t\t\t\t// Update the note slides\n\t\t\t\t\tcurrentSlide.contentWindow.postMessage( JSON.stringify({ method: 'setState', args: [ data.state ] }), '*' );\n\t\t\t\t\tupcomingSlide.contentWindow.postMessage( JSON.stringify({ method: 'setState', args: [ upcomingState ] }), '*' );\n\t\t\t\t\tupcomingSlide.contentWindow.postMessage( JSON.stringify({ method: 'next' }), '*' );\n\n\t\t\t\t}\n\n\t\t\t\t// Limit to max one state update per X ms\n\t\t\t\thandleStateMessage = debounce( handleStateMessage, 200 );\n\n\t\t\t\t/**\n\t\t\t\t * Forward keyboard events to the current slide window.\n\t\t\t\t * This enables keyboard events to work even if focus\n\t\t\t\t * isn't set on the current slide iframe.\n\t\t\t\t *\n\t\t\t\t * Block F5 default handling, it reloads and disconnects\n\t\t\t\t * the speaker notes window.\n\t\t\t\t */\n\t\t\t\tfunction setupKeyboard() {\n\n\t\t\t\t\tdocument.addEventListener( 'keydown', function( event ) {\n\t\t\t\t\t\tif( event.keyCode === 116 || ( event.metaKey && event.keyCode === 82 ) ) {\n\t\t\t\t\t\t\tevent.preventDefault();\n\t\t\t\t\t\t\treturn false;\n\t\t\t\t\t\t}\n\t\t\t\t\t\tcurrentSlide.contentWindow.postMessage( JSON.stringify({ method: 'triggerKey', args: [ event.keyCode ] }), '*' );\n\t\t\t\t\t} );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Creates the preview iframes.\n\t\t\t\t */\n\t\t\t\tfunction setupIframes( data ) {\n\n\t\t\t\t\tvar params = [\n\t\t\t\t\t\t'receiver',\n\t\t\t\t\t\t'progress=false',\n\t\t\t\t\t\t'history=false',\n\t\t\t\t\t\t'transition=none',\n\t\t\t\t\t\t'autoSlide=0',\n\t\t\t\t\t\t'backgroundTransition=none'\n\t\t\t\t\t].join( '&' );\n\n\t\t\t\t\tvar urlSeparator = /\\?/.test(data.url) ? '&' : '?';\n\t\t\t\t\tvar hash = '#/' + data.state.indexh + '/' + data.state.indexv;\n\t\t\t\t\tvar currentURL = data.url + urlSeparator + params + '&scrollActivationWidth=false&postMessageEvents=true' + hash;\n\t\t\t\t\tvar upcomingURL = data.url + urlSeparator + params + '&scrollActivationWidth=false&controls=false' + hash;\n\n\t\t\t\t\tcurrentSlide = document.createElement( 'iframe' );\n\t\t\t\t\tcurrentSlide.setAttribute( 'width', 1280 );\n\t\t\t\t\tcurrentSlide.setAttribute( 'height', 1024 );\n\t\t\t\t\tcurrentSlide.setAttribute( 'src', currentURL );\n\t\t\t\t\tdocument.querySelector( '#current-slide' ).appendChild( currentSlide );\n\n\t\t\t\t\tupcomingSlide = document.createElement( 'iframe' );\n\t\t\t\t\tupcomingSlide.setAttribute( 'width', 640 );\n\t\t\t\t\tupcomingSlide.setAttribute( 'height', 512 );\n\t\t\t\t\tupcomingSlide.setAttribute( 'src', upcomingURL );\n\t\t\t\t\tdocument.querySelector( '#upcoming-slide' ).appendChild( upcomingSlide );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Setup the notes UI.\n\t\t\t\t */\n\t\t\t\tfunction setupNotes() {\n\n\t\t\t\t\tnotes = document.querySelector( '.speaker-controls-notes' );\n\t\t\t\t\tnotesValue = document.querySelector( '.speaker-controls-notes .value' );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * We send out a heartbeat at all times to ensure we can\n\t\t\t\t * reconnect with the main presentation window after reloads.\n\t\t\t\t */\n\t\t\t\tfunction setupHeartbeat() {\n\n\t\t\t\t\tsetInterval( () => {\n\t\t\t\t\t\twindow.opener.postMessage( JSON.stringify({ namespace: 'reveal-notes', type: 'heartbeat'} ), '*' );\n\t\t\t\t\t}, 1000 );\n\n\t\t\t\t}\n\n\t\t\t\tfunction getTimings( callback ) {\n\n\t\t\t\t\tcallRevealApi( 'getSlidesAttributes', [], function ( slideAttributes ) {\n\t\t\t\t\t\tcallRevealApi( 'getConfig', [], function ( config ) {\n\t\t\t\t\t\t\tvar totalTime = config.totalTime;\n\t\t\t\t\t\t\tvar minTimePerSlide = config.minimumTimePerSlide || 0;\n\t\t\t\t\t\t\tvar defaultTiming = config.defaultTiming;\n\t\t\t\t\t\t\tif ((defaultTiming == null) && (totalTime == null)) {\n\t\t\t\t\t\t\t\tcallback(null);\n\t\t\t\t\t\t\t\treturn;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t// Setting totalTime overrides defaultTiming\n\t\t\t\t\t\t\tif (totalTime) {\n\t\t\t\t\t\t\t\tdefaultTiming = 0;\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tvar timings = [];\n\t\t\t\t\t\t\tfor ( var i in slideAttributes ) {\n\t\t\t\t\t\t\t\tvar slide = slideAttributes[ i ];\n\t\t\t\t\t\t\t\tvar timing = defaultTiming;\n\t\t\t\t\t\t\t\tif( slide.hasOwnProperty( 'data-timing' )) {\n\t\t\t\t\t\t\t\t\tvar t = slide[ 'data-timing' ];\n\t\t\t\t\t\t\t\t\ttiming = parseInt(t);\n\t\t\t\t\t\t\t\t\tif( isNaN(timing) ) {\n\t\t\t\t\t\t\t\t\t\tconsole.warn(\"Could not parse timing '\" + t + \"' of slide \" + i + \"; using default of \" + defaultTiming);\n\t\t\t\t\t\t\t\t\t\ttiming = defaultTiming;\n\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\ttimings.push(timing);\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tif ( totalTime ) {\n\t\t\t\t\t\t\t\t// After we've allocated time to individual slides, we summarize it and\n\t\t\t\t\t\t\t\t// subtract it from the total time\n\t\t\t\t\t\t\t\tvar remainingTime = totalTime - timings.reduce( function(a, b) { return a + b; }, 0 );\n\t\t\t\t\t\t\t\t// The remaining time is divided by the number of slides that have 0 seconds\n\t\t\t\t\t\t\t\t// allocated at the moment, giving the average time-per-slide on the remaining slides\n\t\t\t\t\t\t\t\tvar remainingSlides = (timings.filter( function(x) { return x == 0 }) ).length\n\t\t\t\t\t\t\t\tvar timePerSlide = Math.round( remainingTime / remainingSlides, 0 )\n\t\t\t\t\t\t\t\t// And now we replace every zero-value timing with that average\n\t\t\t\t\t\t\t\ttimings = timings.map( function(x) { return (x==0 ? timePerSlide : x) } );\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tvar slidesUnderMinimum = timings.filter( function(x) { return (x < minTimePerSlide) } ).length\n\t\t\t\t\t\t\tif ( slidesUnderMinimum ) {\n\t\t\t\t\t\t\t\tmessage = \"The pacing time for \" + slidesUnderMinimum + \" slide(s) is under the configured minimum of \" + minTimePerSlide + \" seconds. Check the data-timing attribute on individual slides, or consider increasing the totalTime or minimumTimePerSlide configuration options (or removing some slides).\";\n\t\t\t\t\t\t\t\talert(message);\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tcallback( timings );\n\t\t\t\t\t\t} );\n\t\t\t\t\t} );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Return the number of seconds allocated for presenting\n\t\t\t\t * all slides up to and including this one.\n\t\t\t\t */\n\t\t\t\tfunction getTimeAllocated( timings, callback ) {\n\n\t\t\t\t\tcallRevealApi( 'getSlidePastCount', [], function ( currentSlide ) {\n\t\t\t\t\t\tvar allocated = 0;\n\t\t\t\t\t\tfor (var i in timings.slice(0, currentSlide + 1)) {\n\t\t\t\t\t\t\tallocated += timings[i];\n\t\t\t\t\t\t}\n\t\t\t\t\t\tcallback( allocated );\n\t\t\t\t\t} );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Create the timer and clock and start updating them\n\t\t\t\t * at an interval.\n\t\t\t\t */\n\t\t\t\tfunction setupTimer() {\n\n\t\t\t\t\tvar start = new Date(),\n\t\t\t\t\ttimeEl = document.querySelector( '.speaker-controls-time' ),\n\t\t\t\t\tclockEl = timeEl.querySelector( '.clock-value' ),\n\t\t\t\t\thoursEl = timeEl.querySelector( '.hours-value' ),\n\t\t\t\t\tminutesEl = timeEl.querySelector( '.minutes-value' ),\n\t\t\t\t\tsecondsEl = timeEl.querySelector( '.seconds-value' ),\n\t\t\t\t\tpacingTitleEl = timeEl.querySelector( '.pacing-title' ),\n\t\t\t\t\tpacingEl = timeEl.querySelector( '.pacing' ),\n\t\t\t\t\tpacingHoursEl = pacingEl.querySelector( '.hours-value' ),\n\t\t\t\t\tpacingMinutesEl = pacingEl.querySelector( '.minutes-value' ),\n\t\t\t\t\tpacingSecondsEl = pacingEl.querySelector( '.seconds-value' );\n\n\t\t\t\t\tvar timings = null;\n\t\t\t\t\tgetTimings( function ( _timings ) {\n\n\t\t\t\t\t\ttimings = _timings;\n\t\t\t\t\t\tif (_timings !== null) {\n\t\t\t\t\t\t\tpacingTitleEl.style.removeProperty('display');\n\t\t\t\t\t\t\tpacingEl.style.removeProperty('display');\n\t\t\t\t\t\t}\n\n\t\t\t\t\t\t// Update once directly\n\t\t\t\t\t\t_updateTimer();\n\n\t\t\t\t\t\t// Then update every second\n\t\t\t\t\t\tsetInterval( _updateTimer, 1000 );\n\n\t\t\t\t\t} );\n\n\n\t\t\t\t\tfunction _resetTimer() {\n\n\t\t\t\t\t\tif (timings == null) {\n\t\t\t\t\t\t\tstart = new Date();\n\t\t\t\t\t\t\t_updateTimer();\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse {\n\t\t\t\t\t\t\t// Reset timer to beginning of current slide\n\t\t\t\t\t\t\tgetTimeAllocated( timings, function ( slideEndTimingSeconds ) {\n\t\t\t\t\t\t\t\tvar slideEndTiming = slideEndTimingSeconds * 1000;\n\t\t\t\t\t\t\t\tcallRevealApi( 'getSlidePastCount', [], function ( currentSlide ) {\n\t\t\t\t\t\t\t\t\tvar currentSlideTiming = timings[currentSlide] * 1000;\n\t\t\t\t\t\t\t\t\tvar previousSlidesTiming = slideEndTiming - currentSlideTiming;\n\t\t\t\t\t\t\t\t\tvar now = new Date();\n\t\t\t\t\t\t\t\t\tstart = new Date(now.getTime() - previousSlidesTiming);\n\t\t\t\t\t\t\t\t\t_updateTimer();\n\t\t\t\t\t\t\t\t} );\n\t\t\t\t\t\t\t} );\n\t\t\t\t\t\t}\n\n\t\t\t\t\t}\n\n\t\t\t\t\ttimeEl.addEventListener( 'click', function() {\n\t\t\t\t\t\t_resetTimer();\n\t\t\t\t\t\treturn false;\n\t\t\t\t\t} );\n\n\t\t\t\t\tfunction _displayTime( hrEl, minEl, secEl, time) {\n\n\t\t\t\t\t\tvar sign = Math.sign(time) == -1 ? \"-\" : \"\";\n\t\t\t\t\t\ttime = Math.abs(Math.round(time / 1000));\n\t\t\t\t\t\tvar seconds = time % 60;\n\t\t\t\t\t\tvar minutes = Math.floor( time / 60 ) % 60 ;\n\t\t\t\t\t\tvar hours = Math.floor( time / ( 60 * 60 )) ;\n\t\t\t\t\t\thrEl.innerHTML = sign + zeroPadInteger( hours );\n\t\t\t\t\t\tif (hours == 0) {\n\t\t\t\t\t\t\thrEl.classList.add( 'mute' );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse {\n\t\t\t\t\t\t\thrEl.classList.remove( 'mute' );\n\t\t\t\t\t\t}\n\t\t\t\t\t\tminEl.innerHTML = ':' + zeroPadInteger( minutes );\n\t\t\t\t\t\tif (hours == 0 && minutes == 0) {\n\t\t\t\t\t\t\tminEl.classList.add( 'mute' );\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse {\n\t\t\t\t\t\t\tminEl.classList.remove( 'mute' );\n\t\t\t\t\t\t}\n\t\t\t\t\t\tsecEl.innerHTML = ':' + zeroPadInteger( seconds );\n\t\t\t\t\t}\n\n\t\t\t\t\tfunction _updateTimer() {\n\n\t\t\t\t\t\tvar diff, hours, minutes, seconds,\n\t\t\t\t\t\tnow = new Date();\n\n\t\t\t\t\t\tdiff = now.getTime() - start.getTime();\n\n\t\t\t\t\t\tclockEl.innerHTML = now.toLocaleTimeString( 'en-US', { hour12: true, hour: '2-digit', minute:'2-digit' } );\n\t\t\t\t\t\t_displayTime( hoursEl, minutesEl, secondsEl, diff );\n\t\t\t\t\t\tif (timings !== null) {\n\t\t\t\t\t\t\t_updatePacing(diff);\n\t\t\t\t\t\t}\n\n\t\t\t\t\t}\n\n\t\t\t\t\tfunction _updatePacing(diff) {\n\n\t\t\t\t\t\tgetTimeAllocated( timings, function ( slideEndTimingSeconds ) {\n\t\t\t\t\t\t\tvar slideEndTiming = slideEndTimingSeconds * 1000;\n\n\t\t\t\t\t\t\tcallRevealApi( 'getSlidePastCount', [], function ( currentSlide ) {\n\t\t\t\t\t\t\t\tvar currentSlideTiming = timings[currentSlide] * 1000;\n\t\t\t\t\t\t\t\tvar timeLeftCurrentSlide = slideEndTiming - diff;\n\t\t\t\t\t\t\t\tif (timeLeftCurrentSlide < 0) {\n\t\t\t\t\t\t\t\t\tpacingEl.className = 'pacing behind';\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\telse if (timeLeftCurrentSlide < currentSlideTiming) {\n\t\t\t\t\t\t\t\t\tpacingEl.className = 'pacing on-track';\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\telse {\n\t\t\t\t\t\t\t\t\tpacingEl.className = 'pacing ahead';\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t_displayTime( pacingHoursEl, pacingMinutesEl, pacingSecondsEl, timeLeftCurrentSlide );\n\t\t\t\t\t\t\t} );\n\t\t\t\t\t\t} );\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Sets up the speaker view layout and layout selector.\n\t\t\t\t */\n\t\t\t\tfunction setupLayout() {\n\n\t\t\t\t\tlayoutDropdown = document.querySelector( '.speaker-layout-dropdown' );\n\t\t\t\t\tlayoutLabel = document.querySelector( '.speaker-layout-label' );\n\n\t\t\t\t\t// Render the list of available layouts\n\t\t\t\t\tfor( var id in SPEAKER_LAYOUTS ) {\n\t\t\t\t\t\tvar option = document.createElement( 'option' );\n\t\t\t\t\t\toption.setAttribute( 'value', id );\n\t\t\t\t\t\toption.textContent = SPEAKER_LAYOUTS[ id ];\n\t\t\t\t\t\tlayoutDropdown.appendChild( option );\n\t\t\t\t\t}\n\n\t\t\t\t\t// Monitor the dropdown for changes\n\t\t\t\t\tlayoutDropdown.addEventListener( 'change', function( event ) {\n\n\t\t\t\t\t\tsetLayout( layoutDropdown.value );\n\n\t\t\t\t\t}, false );\n\n\t\t\t\t\t// Restore any currently persisted layout\n\t\t\t\t\tsetLayout( getLayout() );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Sets a new speaker view layout. The layout is persisted\n\t\t\t\t * in local storage.\n\t\t\t\t */\n\t\t\t\tfunction setLayout( value ) {\n\n\t\t\t\t\tvar title = SPEAKER_LAYOUTS[ value ];\n\n\t\t\t\t\tlayoutLabel.innerHTML = 'Layout' + ( title ? ( ': ' + title ) : '' );\n\t\t\t\t\tlayoutDropdown.value = value;\n\n\t\t\t\t\tdocument.body.setAttribute( 'data-speaker-layout', value );\n\n\t\t\t\t\t// Persist locally\n\t\t\t\t\tif( supportsLocalStorage() ) {\n\t\t\t\t\t\twindow.localStorage.setItem( 'reveal-speaker-layout', value );\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Returns the ID of the most recently set speaker layout\n\t\t\t\t * or our default layout if none has been set.\n\t\t\t\t */\n\t\t\t\tfunction getLayout() {\n\n\t\t\t\t\tif( supportsLocalStorage() ) {\n\t\t\t\t\t\tvar layout = window.localStorage.getItem( 'reveal-speaker-layout' );\n\t\t\t\t\t\tif( layout ) {\n\t\t\t\t\t\t\treturn layout;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\n\t\t\t\t\t// Default to the first record in the layouts hash\n\t\t\t\t\tfor( var id in SPEAKER_LAYOUTS ) {\n\t\t\t\t\t\treturn id;\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t\tfunction supportsLocalStorage() {\n\n\t\t\t\t\ttry {\n\t\t\t\t\t\tlocalStorage.setItem('test', 'test');\n\t\t\t\t\t\tlocalStorage.removeItem('test');\n\t\t\t\t\t\treturn true;\n\t\t\t\t\t}\n\t\t\t\t\tcatch( e ) {\n\t\t\t\t\t\treturn false;\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t\tfunction zeroPadInteger( num ) {\n\n\t\t\t\t\tvar str = '00' + parseInt( num );\n\t\t\t\t\treturn str.substring( str.length - 2 );\n\n\t\t\t\t}\n\n\t\t\t\t/**\n\t\t\t\t * Limits the frequency at which a function can be called.\n\t\t\t\t */\n\t\t\t\tfunction debounce( fn, ms ) {\n\n\t\t\t\t\tvar lastTime = 0,\n\t\t\t\t\t\ttimeout;\n\n\t\t\t\t\treturn function() {\n\n\t\t\t\t\t\tvar args = arguments;\n\t\t\t\t\t\tvar context = this;\n\n\t\t\t\t\t\tclearTimeout( timeout );\n\n\t\t\t\t\t\tvar timeSinceLastCall = Date.now() - lastTime;\n\t\t\t\t\t\tif( timeSinceLastCall > ms ) {\n\t\t\t\t\t\t\tfn.apply( context, args );\n\t\t\t\t\t\t\tlastTime = Date.now();\n\t\t\t\t\t\t}\n\t\t\t\t\t\telse {\n\t\t\t\t\t\t\ttimeout = setTimeout( function() {\n\t\t\t\t\t\t\t\tfn.apply( context, args );\n\t\t\t\t\t\t\t\tlastTime = Date.now();\n\t\t\t\t\t\t\t}, ms - timeSinceLastCall );\n\t\t\t\t\t\t}\n\n\t\t\t\t\t}\n\n\t\t\t\t}\n\n\t\t\t})();\n\n\t\t<\/script>\n\t</body>\n</html>"),!n)return void alert("Speaker view popup failed to open. Please make sure popups are allowed and reopen the speaker view.");!function(){const i=e.getConfig().url,s="string"==typeof i?i:window.location.protocol+"//"+window.location.host+window.location.pathname+window.location.search;t=setInterval((function(){n.postMessage(JSON.stringify({namespace:"reveal-notes",type:"connect",state:e.getState(),url:s}),"*")}),500),window.addEventListener("message",r)}()}}function s(t){let i=e.getCurrentSlide(),s=i.querySelectorAll("aside.notes"),r=i.querySelector(".current-fragment"),a={namespace:"reveal-notes",type:"state",notes:"",markdown:!1,whitespace:"normal",state:e.getState()};if(i.hasAttribute("data-notes")&&(a.notes=i.getAttribute("data-notes"),a.whitespace="pre-wrap"),r){let t=r.querySelector("aside.notes");t?(a.notes=t.innerHTML,a.markdown="string"==typeof t.getAttribute("data-markdown"),s=null):r.hasAttribute("data-notes")&&(a.notes=r.getAttribute("data-notes"),a.whitespace="pre-wrap",s=null)}s&&s.length&&(s=Array.from(s).filter((t=>null===t.closest(".fragment"))),a.notes=s.map((t=>t.innerHTML)).join("\n"),a.markdown=s[0]&&"string"==typeof s[0].getAttribute("data-markdown")),n.postMessage(JSON.stringify(a),"*")}function r(i){if(function(t){try{return window.location.origin===t.source.location.origin}catch(t){return!1}}(i))try{let s=JSON.parse(i.data);s&&"reveal-notes"===s.namespace&&"connected"===s.type?(clearInterval(t),a()):s&&"reveal-notes"===s.namespace&&"call"===s.type&&function(t,i,s){let r=e[t].apply(e,i);n.postMessage(JSON.stringify({namespace:"reveal-notes",type:"return",result:r,callId:s}),"*")}(s.methodName,s.arguments,s.callId)}catch(t){}}function a(){e.on("slidechanged",s),e.on("fragmentshown",s),e.on("fragmenthidden",s),e.on("overviewhidden",s),e.on("overviewshown",s),e.on("paused",s),e.on("resumed",s),e.on("previewiframe",s),e.on("previewimage",s),e.on("previewvideo",s),e.on("closeoverlay",s),s()}return{id:"notes",init:function(t){e=t,/receiver/i.test(window.location.search)||(null!==window.location.search.match(/(\?|\&)notes/gi)?i():window.addEventListener("message",(t=>{if(!n&&"string"==typeof t.data){let i;try{i=JSON.parse(t.data)}catch(t){}i&&"reveal-notes"===i.namespace&&"heartbeat"===i.type&&(e=t.source,n&&!n.closed?n.focus():(n=e,window.addEventListener("message",r),a()))}var e})),e.addKeyBinding({keyCode:83,key:"S",description:"Speaker notes view"},(function(){i()})))},open:i}}}));
 </script>
-<script>Reveal.initialize({width:1280,height:720,margin:0.04,center:false,hash:true,hashOneBasedIndex:false,respondToHashChanges:true,controls:true,progress:true,slideNumber:'c/t',transition:'none',pdfSeparateFragments:false,plugins:[RevealOfflineKaTeX,RevealNotes]});
+<script>Reveal.initialize({width:1280,height:720,margin:0.04,center:false,hash:true,hashOneBasedIndex:false,respondToHashChanges:true,scrollActivationWidth:null,controls:true,progress:true,slideNumber:'c/t',transition:'none',pdfSeparateFragments:false,plugins:[RevealOfflineKaTeX,RevealNotes]});
 /* Reveal handles viewport scaling. Fit inherited dense content within its slide. */
 function fitSlideContents() {
   document.querySelectorAll('section.slide.present > .slide-content').forEach(body => {
     body.style.transform = '';
-    if (['1','2','4','5','6','7'].includes(body.parentElement.dataset.chapter)) return;
+    if (body.parentElement.dataset.kind === 'standalone' || ['1','2','4','5','6','7'].includes(body.parentElement.dataset.chapter)) return;
     body.querySelectorAll('.position-block').forEach(block => {
       const inner = block.querySelector('.position-content');
       inner.style.transform = '';
@@ -1604,6 +1712,151 @@ function fitSlideContents() {
 Reveal.on('ready', fitSlideContents);
 Reveal.on('slidechanged', fitSlideContents);
 document.fonts.ready.then(fitSlideContents);
+
+
 </script>
 </body>
 </html>
+
+<!--
+reveal
+Copyright (C) 2011-2024 Hakim El Hattab, http://hakim.se, and reveal.js contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+katex
+The MIT License (MIT)
+
+Copyright (c) 2013-2020 Khan Academy and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+noto-cjk
+Noto Sans CJK SC — Regular and Bold
+© 2014-2021 Adobe (http://www.adobe.com/).
+
+This Font Software is licensed under the SIL Open Font License,
+Version 1.1.
+
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to
+provide a free and open framework in which fonts may be shared and
+improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software
+components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to,
+deleting, or substituting -- in part or in whole -- any of the
+components of the Original Version, by changing formats or by porting
+the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed,
+modify, redistribute, and sell modified and unmodified copies of the
+Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in
+Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the
+corresponding Copyright Holder. This restriction only applies to the
+primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created using
+the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
