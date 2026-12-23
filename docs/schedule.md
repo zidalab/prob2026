@@ -70,7 +70,7 @@ nav_order: 2
 
 | **日期** | **章节** | **作业（无新作业）** |
 | :--- | :--- | :--- |
-| 12月30日 | 总结与复习 <br>  [**课件**{: .label .label-blue }](../assets/docs/Review.pdf) | **HW 6 due**{: .label .label-red } [**LaTeX模板**{: .label .label-template }](../assets/docs/assignment-6-template.tex) |
+| 12月30日 | 总结与复习 <br>  [**课件**{: .label .label-blue }](../assets/docs/Review.pdf) [**HTML版**{: .label .label-blue }](../assets/lecture_note_HTML/Final-Review.html) | **HW 6 due**{: .label .label-red } [**LaTeX模板**{: .label .label-template }](../assets/docs/assignment-6-template.tex) |
 
 ## 期末考试
 
