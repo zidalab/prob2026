@@ -76,4 +76,4 @@ nav_order: 2
 
 | **日期** | **内容** | **备注** |
 | :--- | :--- | :--- |
-| 1月6日 | [**试题类型**{: .label .label-blue }](../assets/docs/Final_sample.pdf) | **时间地点待定** |
+| 1月12日 | [**试题类型**{: .label .label-blue }](../assets/docs/Final_sample.pdf) | **1月12日14:30-16:30/四方楼北306** |
