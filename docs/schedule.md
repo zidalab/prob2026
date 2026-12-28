@@ -11,7 +11,7 @@ nav_order: 2
     <span class="course-kicker">2026 Course Timeline</span>
     <p>课件、要点、练习与作业节点集中列在下方。</p>
   </div>
-  <a class="course-action" href="http://172.20.144.1:3000/">作业提交</a>
+  <a class="course-action" href="http://172.21.18.27:3000/">作业提交</a>
 </div>
 
 ## 第一章 概率论的基本概念
