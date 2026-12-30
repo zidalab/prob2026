@@ -177,8 +177,7 @@ body { background:#fff; }
 <div class="reveal"><div class="slides"><section class="slide" id="final-review-01" data-type="title" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/00-overview.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
 <h2>概率论与数理统计 · 期末总复习</h2>
-<div class="slide-content "><p>Probability Theory and Mathematical Statistics</p>
-<p>李自达 · 副教授</p>
+<div class="slide-content "><p>李自达 · 副教授</p>
 <p>深圳大学</p>
 <p>2026 年秋季学期</p>
 <style>
@@ -202,6 +201,7 @@ body { background:#fff; }
 .reveal .slide:is(#final-review-25, #final-review-36) .component { font-size: 24px; }
 .reveal .slide#final-review-28 .slide-content table :is(th, td) { padding-block: 3px; }
 .reveal .slide#final-review-38 .slide-content :is(p, li) { margin-bottom: 0; }
+.reveal .slide#final-review-58 .course-plot { max-height: 260px; width: auto; }
 .reveal .slide#final-review-03 .slide-content svg {
   display: block;
   width: 100%;
@@ -227,14 +227,13 @@ body { background:#fff; }
 <section class="slide" id="final-review-02" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/00-overview.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
 <h2>Outline / 目录</h2>
-<div class="slide-content "><ol>
-<li><a href="#/final-review-04">Ch1. 概率论的基本概念</a></li>
-<li><a href="#/final-review-15">Ch2. 随机变量及其分布</a></li>
-<li><a href="#/final-review-29">Ch3. 多维随机变量及其分布</a></li>
-<li><a href="#/final-review-39">Ch4. 随机变量的数字特征</a></li>
-<li><a href="#/final-review-53">Ch5. 大数定律与中心极限定理</a></li>
-<li><a href="#/final-review-57">Ch6-7. 抽样分布与参数估计</a></li>
-</ol>
+<div class="slide-content "><p>Ch1. 概率论的基本概念</p>
+<p>Ch2. 随机变量及其分布</p>
+<p>Ch3. 多维随机变量及其分布</p>
+<p>Ch4. 随机变量的数字特征</p>
+<p>Ch5. 大数定律与中心极限定理</p>
+<p>Ch6. 抽样分布</p>
+<p>Ch7. 参数估计</p>
 </div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
@@ -300,10 +299,10 @@ body { background:#fff; }
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
 <h2>Ch1. 概率论的基本概念</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">随机试验与事件</div><ul>
-<li>随机试验vs确定性事件：1月6日下雨 vs 1月6日考试</li>
+<li>随机试验vs确定性事件：1月12日下雨 vs 1月12日考试</li>
 <li>样本空间 $S$：所有可能结果（掷骰子）</li>
 <li>基本事件/必然事件/不可能事件</li>
-<li>事件运算：$A\cup B,\;A\cap B,\;A^c$</li>
+<li>事件运算：$A\cup B,\;A\cap B,\;\bar A$</li>
 </ul>
 </div><div class="component component-definition definition"><div class="component-label label">事件运算</div><ul>
 <li>和事件：$A\cup B$：$A$ 或 $B$ 发生</li>
@@ -519,7 +518,7 @@ $$P(AB)=P(B|A)P(A)=P(A|B)P(B)$$</li>
 </ul>
 </div><p><strong>典型例题</strong></p>
 <p>一盒中有 3 件一等品、1 件二等品。设 $A$ 为“第一次取到一等品”，$B$ 为“第二次取到一等品”（不放回）。则</p>
-<p>$$P(B|A)=\frac{P(AB)}{P(A)}=\frac{6/12}{9/12}=\frac{2}{3}.$$</p>
+<p>$$P(B|A)=\frac{P(AB)}{P(A)}=\frac{3/4 \times 2/3 }{3/4}=\frac{6/12}{3/4}=\frac{2}{3}.$$</p>
 </div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
@@ -595,11 +594,11 @@ $$P(B_1|A) = \frac{P(A|B_1)P(B_1)}{P(A)} = \frac{0.02 \times 0.15}{0.0125} = \fr
 </ul>
 </div><div class="fragment" data-fragment-index="1"><ul>
 <li><strong>Step 1</strong>: 系统失效 = 三台机器同时失效。
-$$P(\text{失效}) = P(\bar{M_1})P(\bar{M_2})P(\bar{M_3}) = (0.1)^3 = 0.001$$</li>
+$$P\{\text{失效}\} = P(\bar{M_1})P(\bar{M_2})P(\bar{M_3}) = (0.1)^3 = 0.001$$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="2"><ul>
 <li><strong>Step 2</strong>:
-$$P(\text{正常}) = 1 - P(\text{失效}) = 1 - 0.001 = 0.999$$</li>
+$$P\{\text{正常}\} = 1 - P\{\text{失效}\} = 1 - 0.001 = 0.999$$</li>
 </ul>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -702,8 +701,28 @@ $$\lim_{x\to-\infty}F(x)=0,\quad \lim_{x\to+\infty}F(x)=1.$$</li>
 <li>离散型：阶梯状；连续型：连续可导，导数为密度。</li>
 </ul>
 </div><p><strong>例</strong> 若 $X\sim B(2,0.5)$，则</p>
+<div class="columns"><div class="column"><p><strong>概率分布律</strong></p>
+<table>
+<thead>
+<tr>
+<th>$x$</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P\{X=x\}$</td>
+<td>0.25</td>
+<td>0.50</td>
+<td>0.25</td>
+</tr>
+</tbody>
+</table>
+</div><div class="column"><p><strong>分布函数</strong></p>
 <p>$$F(x)=\begin{cases} 0, &amp; x&lt;0,\\ 0.25, &amp; 0\le x&lt;1,\\ 0.75, &amp; 1\le x&lt;2,\\ 1, &amp; x\ge 2. \end{cases}$$</p>
-</div>
+</div></div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
 <section class="slide" id="final-review-22" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/02-ch2.md">
@@ -733,8 +752,8 @@ $$F(x)=\int_{-\infty}^x f(t)\,dt,$$</p>
 <h2>三类重要连续分布</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">均匀、指数、正态</div><p><strong>均匀分布 $U(a,b)$</strong></p>
 <p>$$f(x)=\frac{1}{b-a},\ a&lt;x&lt;b,\qquad F(x)=\begin{cases} 0,&amp; x&lt;a\\ \dfrac{x-a}{b-a},&amp; a\le x&lt;b\\ 1,&amp; x\ge b \end{cases}$$</p>
-<p><strong>指数分布 $Exp(\lambda)$</strong></p>
-<p>$$f(x)=\lambda e^{-\lambda x},\ x&gt;0,\qquad F(x)=\begin{cases} 0,&amp; x\le 0\\ 1-e^{-\lambda x},&amp; x&gt;0 \end{cases}$$</p>
+<p><strong>指数分布 $E(\theta)$</strong></p>
+<p>$$f(x)=\theta e^{-\theta x},\ x&gt;0,\qquad F(x)=\begin{cases} 0,&amp; x\le 0\\ 1-e^{-\theta x},&amp; x&gt;0 \end{cases}$$</p>
 <p>无记忆性：$P\{X&gt;s+t\mid X&gt;s\}=P\{X&gt;t\}$</p>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -829,13 +848,13 @@ $$f_Y(y)=f_X\!\bigl(g^{-1}(y)\bigr)\left|\frac{d}{dy}g^{-1}(y)\right|.$$</p>
 <td></td>
 <td>二项分布</td>
 <td>$B(n, p)$</td>
-<td>$P(X=k) = C_n^k p^k (1-p)^{n-k}$</td>
+<td>$P\{X=k\} = C_n^k p^k (1-p)^{n-k}$</td>
 </tr>
 <tr>
 <td></td>
 <td>泊松分布</td>
 <td>$P(\lambda)$</td>
-<td>$P(X=k) = \frac{\lambda^k}{k!}e^{-\lambda}$ (稀有事件)</td>
+<td>$P\{X=k\} = \frac{\lambda^k}{k!}e^{-\lambda}$ (稀有事件)</td>
 </tr>
 <tr>
 <td></td>
@@ -852,8 +871,8 @@ $$f_Y(y)=f_X\!\bigl(g^{-1}(y)\bigr)\left|\frac{d}{dy}g^{-1}(y)\right|.$$</p>
 <tr>
 <td></td>
 <td>指数分布</td>
-<td>$E(\lambda)$</td>
-<td>$f(x) = \lambda e^{-\lambda x}$ ($x&gt;0$)，<strong>无记忆性</strong></td>
+<td>$E(\theta)$</td>
+<td>$f(x) = \theta e^{-\theta x}$ ($x&gt;0$)，<strong>无记忆性</strong></td>
 </tr>
 <tr>
 <td></td>
@@ -863,8 +882,8 @@ $$f_Y(y)=f_X\!\bigl(g^{-1}(y)\bigr)\left|\frac{d}{dy}g^{-1}(y)\right|.$$</p>
 </tr>
 </tbody>
 </table>
-<div class="component component-note note"><div class="component-label label">特别注意: 连续型的单点概率</div><p>对于连续型随机变量，任意一点的概率为0，即 $P(X=a) = 0$。</p>
-<p>因此 $P(a \le X \le b) = P(a &lt; X &lt; b)$。</p>
+<div class="component component-note note"><div class="component-label label">特别注意: 连续型的单点概率</div><p>对于连续型随机变量，任意一点的概率为0，即 $P\{X=a\} = 0$。</p>
+<p>因此 $P(a \le X \le b) = P\{a &lt; X &lt; b\}$。</p>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
@@ -1012,18 +1031,18 @@ $$f(x,y)=f_X(x)f_Y(y),\ \forall x,y.$$</p>
 <section class="slide" id="final-review-38" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/03-ch3.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
 <h2>Ch3. 练习题 (概率计算)</h2>
-<div class="slide-content "><div class="component component-example example"><div class="component-label label">课堂练习 Ex 3.1 (选自 Chap3-Test)</div><p>设 $X, Y$ 相互独立，且都服从指数分布 $E(\lambda)$ (即 $f(x)=\lambda e^{-\lambda x}, x&gt;0$)。</p>
-<p>求 $P(X &lt; Y)$。</p>
+<div class="slide-content "><div class="component component-example example"><div class="component-label label">课堂练习 Ex 3.1 (选自 Chap3-Test)</div><p>设 $X, Y$ 相互独立，且都服从指数分布 $E(\theta)$ (即 $f(x)=\theta e^{-\theta x}, x&gt;0$)。</p>
+<p>求 $P\{X &lt; Y\}$。</p>
 </div><div class="fragment" data-fragment-index="0"><p><strong>Solution:</strong></p>
 </div><div class="fragment" data-fragment-index="0"><ul>
-<li><strong>联合密度</strong>: 由于独立， $f(x,y) = f_X(x)f_Y(y) = \lambda^2 e^{-\lambda(x+y)} \quad (x&gt;0, y&gt;0)$</li>
+<li><strong>联合密度</strong>: 由于独立， $f(x,y) = f_X(x)f_Y(y) = \theta^2 e^{-\theta(x+y)} \quad (x&gt;0, y&gt;0)$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="1"><ul>
 <li><strong>积分区域</strong>: $D = \{(x,y) | 0 &lt; x &lt; y &lt; +\infty \}$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="2"><ul>
 <li><strong>计算</strong>:
-$$\begin{aligned} P(X&lt;Y) &amp;= \iint_{D} \lambda^2 e^{-\lambda(x+y)} dxdy \\ &amp;= \int_0^{+\infty} \lambda e^{-\lambda y} \left( \int_0^y \lambda e^{-\lambda x} dx \right) dy \\ &amp;= \int_0^{+\infty} \lambda e^{-\lambda y} (1 - e^{-\lambda y}) dy = \dots = \frac{1}{2} \end{aligned}$$</li>
+$$\begin{aligned} P\{X&lt;Y\} &amp;= \iint_{D} \theta^2 e^{-\theta(x+y)} dxdy \\ &amp;= \int_0^{+\infty} \theta e^{-\theta y} \left( \int_0^y \theta e^{-\theta x} dx \right) dy \\ &amp;= \int_0^{+\infty} \theta e^{-\theta y} (1 - e^{-\theta y}) dy = \dots = \frac{1}{2} \end{aligned}$$</li>
 </ul>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -1038,7 +1057,7 @@ $$E(X)=\sum_k x_k p_k.$$</li>
 <li>直观意义：样本均值在大样本下趋近 $E(X)$。</li>
 </ul>
 </div><p><strong>例：新生儿评分</strong></p>
-<p>$$\begin{array}{c|ccccccccccc} X &amp; 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 &amp; 9 &amp; 10\\ \hline P(X) &amp; 0.002 &amp; 0.001 &amp; 0.002 &amp; 0.005 &amp; 0.020 &amp; 0.040 &amp; 0.180 &amp; 0.370 &amp; 0.250 &amp; 0.120 &amp; 0.010 \end{array}$$</p>
+<p>$$\begin{array}{c|ccccccccccc} X &amp; 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 &amp; 9 &amp; 10\\ \hline P\{X=x\} &amp; 0.002 &amp; 0.001 &amp; 0.002 &amp; 0.005 &amp; 0.020 &amp; 0.040 &amp; 0.180 &amp; 0.370 &amp; 0.250 &amp; 0.120 &amp; 0.010 \end{array}$$</p>
 <p>$$E(X)=\sum x_k p_k=7.15.$$</p>
 </div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -1052,8 +1071,8 @@ $$E(X)=\int_{-\infty}^{+\infty} x f(x)\,dx.$$</li>
 <li>与离散型一样，期望是“加权平均”的连续版本。</li>
 </ul>
 </div><p><strong>例：指数分布</strong></p>
-<p>若 $f(x)=\lambda e^{-\lambda x},\ x&gt;0$，则</p>
-<p>$$E(X)=\int_0^{\infty}x\lambda e^{-\lambda x}\,dx=\frac{1}{\lambda}.$$</p>
+<p>若 $f(x)=\theta e^{-\theta x},\ x&gt;0$，则</p>
+<p>$$E(X)=\int_0^{\infty}x\theta e^{-\theta x}\,dx=\frac{1}{\theta}.$$</p>
 </div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
@@ -1205,7 +1224,7 @@ $$\operatorname{Cov}(aX+b,cY+d)=ac\,\operatorname{Cov}(X,Y);$$</li>
 </tr>
 </tbody>
 </table>
-<div class="component component-note note"><div class="component-label label">独立 vs. 不相关</div><p><strong>独立</strong>：$X,Y$ 的联合分布分解，离散型 $P(X=x_i,Y=y_j)=P(X=x_i)P(Y=y_j)$， 连续型 $f(x,y)=f_X(x)f_Y(y)$。</p>
+<div class="component component-note note"><div class="component-label label">独立 vs. 不相关</div><p><strong>独立</strong>：$X,Y$ 的联合分布分解，离散型 $P\{X=x_i,Y=y_j\}=P\{X=x_i\}P\{Y=y_j\}$， 连续型 $f(x,y)=f_X(x)f_Y(y)$。</p>
 <p><strong>不相关</strong>：$\operatorname{Cov}(X,Y)=0$，只刻画线性关系。</p>
 <p><strong>关系</strong>：独立 $\Rightarrow$ 不相关；不相关 $\not\Rightarrow$ 独立（仍可能存在非线性关系）。</p>
 </div></div>
@@ -1213,11 +1232,12 @@ $$\operatorname{Cov}(aX+b,cY+d)=ac\,\operatorname{Cov}(X,Y);$$</li>
 </section>
 <section class="slide" id="final-review-51" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/04-ch4.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
-<h2>常用分布的期望与方差</h2>
+<h2>常用分布的分布律、密度、期望与方差</h2>
 <div class="slide-content "><table>
 <thead>
 <tr>
 <th><strong>分布</strong></th>
+<th><strong>分布律或概率密度</strong></th>
 <th><strong>期望 $E(X)$</strong></th>
 <th><strong>方差 $D(X)$</strong></th>
 </tr>
@@ -1225,36 +1245,43 @@ $$\operatorname{Cov}(aX+b,cY+d)=ac\,\operatorname{Cov}(X,Y);$$</li>
 <tbody>
 <tr>
 <td>0-1分布 $Bernoulli(p)$</td>
+<td>$P\{X=k\}=p^k(1-p)^{1-k}$，$k=0,1$</td>
 <td>$p$</td>
 <td>$p(1-p)$</td>
 </tr>
 <tr>
 <td>二项分布 $B(n,p)$</td>
+<td>$P\{X=k\}=\binom nk p^k(1-p)^{n-k}$，$k=0,\ldots,n$</td>
 <td>$np$</td>
 <td>$np(1-p)$</td>
 </tr>
 <tr>
 <td>泊松分布 $Poisson(\lambda)$</td>
+<td>$P\{X=k\}=\dfrac{\lambda^k}{k!}e^{-\lambda}$，$k=0,1,\ldots$</td>
 <td>$\lambda$</td>
 <td>$\lambda$</td>
 </tr>
 <tr>
 <td>均匀分布 $U(a,b)$</td>
+<td>$f(x)=\dfrac{1}{b-a}$，$a&lt;x&lt;b$</td>
 <td>$\dfrac{a+b}{2}$</td>
 <td>$\dfrac{(b-a)^2}{12}$</td>
 </tr>
 <tr>
-<td>指数分布 $Exp(\lambda)$</td>
-<td>$\dfrac{1}{\lambda}$</td>
-<td>$\dfrac{1}{\lambda^2}$</td>
+<td>指数分布 $E(\theta)$</td>
+<td>$f(x)=\theta e^{-\theta x}$，$x&gt;0$</td>
+<td>$\dfrac{1}{\theta}$</td>
+<td>$\dfrac{1}{\theta^2}$</td>
 </tr>
 <tr>
 <td>正态分布 $N(\mu,\sigma^2)$</td>
+<td>$f(x)=\dfrac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$，$x\in\mathbb{R}$</td>
 <td>$\mu$</td>
 <td>$\sigma^2$</td>
 </tr>
 </tbody>
 </table>
+<p>连续型分布的密度在所列范围以外为 $0$。</p>
 </div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
@@ -1284,7 +1311,7 @@ $$\begin{aligned} D(2X - 3Y) &amp;= 2^2 D(X) + (-3)^2 D(Y) \quad (\text{因独�
 <h2>大数定律</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">核心结论</div><ul>
 <li>依概率收敛：$Y_n\xrightarrow{P}c$ 当且仅当
-$$\forall \varepsilon&gt;0,\ \lim_{n\to\infty}P(|Y_n-c|&lt;\varepsilon)=1.$$</li>
+$$\forall \varepsilon&gt;0,\ \lim_{n\to\infty}P\{|Y_n-c|&lt;\varepsilon\}=1.$$</li>
 <li>频率稳定性：$\nu_n(A)=\dfrac{n(A)}{n}$ 随 $n$ 增大趋于常数。</li>
 <li>弱大数定律（辛钦）：
 $$\overline{X}_n=\frac{1}{n}\sum_{k=1}^n X_k \xrightarrow{P}\mu.$$</li>
@@ -1302,10 +1329,6 @@ $$\overline{X}_n=\frac{1}{n}\sum_{k=1}^n X_k \xrightarrow{P}p.$$</li>
 $$Z_n=\frac{S_n-n\mu}{\sigma\sqrt{n}}\overset{\text{近似地}}{\sim}N(0,1)$$</li>
 <li>样本均值形式：
 $$\frac{\overline{X}_n-\mu}{\sigma/\sqrt{n}}\overset{\text{近似地}}{\sim}N(0,1).$$</li>
-<li>李雅普诺夫中心极限定理：若满足相应矩条件，则
-$$\frac{S_n-\sum\mu_k}{B_n}\overset{\text{近似地}}{\sim}N(0,1).$$</li>
-<li>棣莫弗–拉普拉斯：
-$$X\sim B(n,p)\Rightarrow P\!\left(X\le np+x\sqrt{np(1-p)}\right)\approx\Phi(x).$$</li>
 </ul>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -1317,10 +1340,10 @@ $$X\sim B(n,p)\Rightarrow P\!\left(X\le np+x\sqrt{np(1-p)}\right)\approx\Phi(x).
 <li>均匀分布求和近似：$X_i\sim U(0,10)$，$n=20$。
 $$E(X_i)=5,\quad D(X_i)=\frac{(10-0)^2}{12}=\frac{25}{3}.$$
 $$E(S_{20})=100,\quad D(S_{20})=20\cdot\frac{25}{3}=\frac{500}{3},\quad \sigma_{S_{20}}=\sqrt{\frac{500}{3}}.$$
-$$P(S_{20}&gt;105)\approx P\!\left(Z&gt;\frac{105-100}{\sqrt{500/3}}\right) =P(Z&gt;0.387)\approx 0.348.$$</li>
+$$P\{S_{20}&gt;105\}\approx P\!\left\{Z&gt;\frac{105-100}{\sqrt{500/3}}\right\} =P\{Z&gt;0.387\}\approx 0.348.$$</li>
 <li>大规模二项分布正态近似：$X\sim B(90000,1/3)$。
 $$\mu=np=30000,\quad \sigma^2=np(1-p)=20000,\quad \sigma=\sqrt{20000}.$$
-$$\begin{aligned} P(29500&lt;X&lt;30500) &amp;\approx P\!\left(\frac{29500-30000}{\sigma}&lt;Z&lt;\frac{30500-30000}{\sigma}\right)\\ &amp;=P(-3.536&lt;Z&lt;3.536)\approx 0.9995. \end{aligned}$$</li>
+$$\begin{aligned} P\{29500&lt;X&lt;30500\} &amp;\approx P\!\left\{\frac{29500-30000}{\sigma}&lt;Z&lt;\frac{30500-30000}{\sigma}\right\}\\ &amp;=P\{-3.536&lt;Z&lt;3.536\}\approx 0.9995. \end{aligned}$$</li>
 </ul>
 </div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -1340,7 +1363,7 @@ $$\text{即 } \frac{\bar{X} - 100}{10} \sim N(0, 1)$$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="2"><ul>
 <li><strong>计算</strong>:
-$$P(\bar{X} &gt; 110) = P\left(\frac{\bar{X}-100}{10} &gt; \frac{110-100}{10}\right) = P(Z &gt; 1)$$
+$$P\{\bar{X} &gt; 110\} = P\left(\frac{\bar{X}-100}{10} &gt; \frac{110-100}{10}\right) = P\{Z &gt; 1\}$$
 $$= 1 - \Phi(1) \approx 1 - 0.84 = 0.16$$</li>
 </ul>
 </div></div>
@@ -1368,7 +1391,7 @@ $$= 1 - \Phi(1) \approx 1 - 0.84 = 0.16$$</li>
 <li>样本量大时，外廓近似总体密度曲线。</li>
 <li>用于判断总体形态（单峰、对称、偏态等）。</li>
 </ul>
-</div></div>
+</div><svg class="course-plot" viewBox="0 0 1000 440" role="img" aria-label="头颅宽度（mm）：频率直方图" xmlns="http://www.w3.org/2000/svg"><title>头颅宽度（mm）：频率直方图</title><rect width="1000" height="440" fill="white"/><g font-family="LectureSans,Microsoft YaHei,sans-serif" font-size="28" fill="#152d3b"><text x="110" y="38" font-weight="600">头颅宽度（mm）：频率直方图</text><line x1="110" y1="350" x2="960" y2="350" stroke="#dbe5e8"/><text x="95" y="358" text-anchor="end">0.000</text><line x1="110" y1="282.5" x2="960" y2="282.5" stroke="#dbe5e8"/><text x="95" y="290.5" text-anchor="end">0.023</text><line x1="110" y1="215" x2="960" y2="215" stroke="#dbe5e8"/><text x="95" y="223" text-anchor="end">0.046</text><line x1="110" y1="147.5" x2="960" y2="147.5" stroke="#dbe5e8"/><text x="95" y="155.5" text-anchor="end">0.070</text><line x1="110" y1="80" x2="960" y2="80" stroke="#dbe5e8"/><text x="95" y="88" text-anchor="end">0.093</text><rect x="110" y="343.0662557781202" width="121.42857142857142" height="6.933744221879806" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 124.5–129.5；频数 1；密度 0.0023809523809523807</title></rect><rect x="231.42857142857142" y="322.2650231124807" width="121.42857142857142" height="27.73497688751928" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 129.5–134.5；频数 4；密度 0.009523809523809523</title></rect><rect x="352.85714285714283" y="280.6625577812018" width="121.42857142857144" height="69.33744221879817" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 134.5–139.5；频数 10；密度 0.023809523809523808</title></rect><rect x="474.2857142857143" y="121.18644067796609" width="121.42857142857139" height="228.8135593220339" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 139.5–144.5；频数 33；密度 0.07857142857142857</title></rect><rect x="595.7142857142857" y="183.59013867488443" width="121.42857142857144" height="166.40986132511557" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 144.5–149.5；频数 24；密度 0.05714285714285714</title></rect><rect x="717.1428571428571" y="287.59630200308163" width="121.42857142857144" height="62.40369799691837" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 149.5–154.5；频数 9；密度 0.02142857142857143</title></rect><rect x="838.5714285714286" y="329.1987673343606" width="121.42857142857144" height="20.801232665639418" fill="#e0efec" stroke="#007a78" stroke-width="2"><title>组限 154.5–159.5；频数 3；密度 0.007142857142857143</title></rect><text x="110" y="405" text-anchor="middle">124.5</text><text x="231.42857142857142" y="405" text-anchor="middle">129.5</text><text x="352.85714285714283" y="405" text-anchor="middle">134.5</text><text x="474.2857142857143" y="405" text-anchor="middle">139.5</text><text x="595.7142857142857" y="405" text-anchor="middle">144.5</text><text x="717.1428571428571" y="405" text-anchor="middle">149.5</text><text x="838.5714285714286" y="405" text-anchor="middle">154.5</text><text x="960" y="405" text-anchor="middle">159.5</text></g></svg></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
 </section>
 <section class="slide" id="final-review-59" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/06-ch6.md">
@@ -1469,24 +1492,24 @@ $$L(\theta)=\prod_{i=1}^n f(x_i;\theta).$$</li>
 <section class="slide" id="final-review-65" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/06-ch6.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
 <h2>Ch7. 练习题 (最大似然估计)</h2>
-<div class="slide-content "><div class="component component-example example"><div class="component-label label">课堂练习 Ex 7.1 (指数分布参数估计)</div><p>设总体 $X \sim E(\lambda)$，密度为 $f(x) = \lambda e^{-\lambda x} (x&gt;0)$。</p>
-<p>样本为 $x_1, \dots, x_n$。求 $\lambda$ 的最大似然估计。</p>
+<div class="slide-content "><div class="component component-example example"><div class="component-label label">课堂练习 Ex 7.1 (指数分布参数估计)</div><p>设总体 $X \sim E(\theta)$，密度为 $f(x) = \theta e^{-\theta x} (x&gt;0)$。</p>
+<p>样本为 $x_1, \dots, x_n$。求 $\theta$ 的最大似然估计。</p>
 </div><div class="fragment" data-fragment-index="0"><p><strong>Solution:</strong></p>
 </div><div class="columns"><div class="column"><div class="fragment" data-fragment-index="0"><ul>
 <li><strong>1. 似然函数</strong>:
-$$L(\lambda)=\prod_{i=1}^n \lambda e^{-\lambda x_i} =\lambda^n e^{-\lambda \sum x_i}$$</li>
+$$L(\theta)=\prod_{i=1}^n \theta e^{-\theta x_i} =\theta^n e^{-\theta \sum x_i}$$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="1"><ul>
 <li><strong>2. 取对数</strong>:
-$$\ln L=n\ln\lambda-\lambda\sum x_i$$</li>
+$$\ln L=n\ln\theta-\theta\sum x_i$$</li>
 </ul>
 </div></div><div class="column"><div class="fragment" data-fragment-index="2"><ul>
 <li><strong>3. 求导置零</strong>:
-$$\frac{d\ln L}{d\lambda}=\frac{n}{\lambda}-\sum x_i=0$$</li>
+$$\frac{d\ln L}{d\theta}=\frac{n}{\theta}-\sum x_i=0$$</li>
 </ul>
 </div><div class="fragment" data-fragment-index="3"><ul>
 <li><strong>4. 结果</strong>:
-$$\hat{\lambda}=\frac{n}{\sum x_i}=\frac{1}{\bar{x}}$$</li>
+$$\hat{\theta}=\frac{n}{\sum x_i}=\frac{1}{\bar{x}}$$</li>
 </ul>
 </div></div></div></div>
 <footer class="slide-footer"><span>李自达 (SZU) · 2026</span><span></span></footer>
@@ -1581,7 +1604,7 @@ $$S^2=\frac{1}{n-1}\sum_{i=1}^n (X_i-\bar{X})^2\ \text{无偏}.$$</li>
 <p><strong>第七章 参数估计</strong></p>
 <ul>
 <li>§1 点估计</li>
-<li>§2 基于截尾样本的最大似然估计</li>
+<li><strong>X</strong> §2 基于截尾样本的最大似然估计</li>
 <li>§3 估计量的评选标准</li>
 </ul>
 </div></div></div>
@@ -1589,13 +1612,12 @@ $$S^2=\frac{1}{n-1}\sum_{i=1}^n (X_i-\bar{X})^2\ \text{无偏}.$$</li>
 </section>
 <section class="slide" id="final-review-69" data-type="normal" data-chapter="standalone" data-kind="standalone" data-deck="final-review" data-source="content/decks/final-review/06-ch6.md">
 <div class="chapter-label">概率论与数理统计 · 期末总复习</div>
-<h2>重点概念汇总</h2>
+<h2>第四-七章重点概念汇总</h2>
 <div class="slide-content "><div class="component component-definition definition"><div class="component-label label">方差与协方差</div><ul>
 <li>方差：$D(X)=E(X^2)-E(X)^2$</li>
 <li>协方差：$\mathrm{Cov}(X,Y)=E(XY)-E(X)E(Y)$</li>
 <li>关键公式：$D(X+Y)=D(X)+D(Y)+2\,\mathrm{Cov}(X,Y)$</li>
 <li>相关系数：$\rho_{XY}=\dfrac{\mathrm{Cov}(X,Y)}{\sqrt{D(X)D(Y)}}\in[-1,1]$</li>
-<li>独立 $\Rightarrow$ 协方差为 $0$（不相关），不相关 $\nRightarrow$ 独立</li>
 </ul>
 </div><div class="component component-definition definition"><div class="component-label label">参数估计：矩估计与最大似然</div><ul>
 <li>矩估计：令样本矩 $A_k=\dfrac{1}{n}\sum_{i=1}^n X_i^k$ 等于理论矩$\mu_k$，解参数</li>
